@@ -79,8 +79,12 @@
     hideDock();
   }
 
+  var lastFallbackAt = 0;
   function speakFallback(btn) {
     if (!btn) return false;
+    var now = Date.now();
+    if (now - lastFallbackAt < 1000) return true;   /* one utterance per click: the error event and the rejected play() both land here */
+    lastFallbackAt = now;
     var say = btn.getAttribute("data-say");
     if (!say || !("speechSynthesis" in window)) return false;
     try {
