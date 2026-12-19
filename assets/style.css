@@ -210,6 +210,8 @@ b, strong { color: var(--ink); font-weight: 700; }
 /* ---------- الأقسام ---------- */
 .section { padding: 2rem 0 .6rem; }
 .section + .section { border-top: 1px solid var(--line-soft); }
+/* الأقسام اللي بره .wrap بتاخد نفس الهامش الجانبي عشان النص ما يلزقش في حرف الشاشة */
+main > .section { padding-inline: clamp(1.15rem, 4vw, 4rem); }
 .section__head { display: flex; gap: .7rem; align-items: center; margin-bottom: .3rem; }
 .section__num {
   width: 34px; height: 34px; flex: 0 0 34px;
