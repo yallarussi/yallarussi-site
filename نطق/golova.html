@@ -44,7 +44,7 @@
     <p class="eyebrow">كلمة واحدة</p>
     <h1>إزاي تنطق голова بالروسي</h1>
     <p class="lede">كلمة <span lang="ru" dir="ltr">голова</span> من الكلمات اللي بتتكرر في الشغل: بتظهر في 3 عبارة على الموقع، وكل عبارة فيها تسجيل حقيقي تقدر تسمعه. تحت الحروف واحد واحد، والنطق بالعربي، والعبارات اللي فيها الكلمة.</p>
-    <p class="meta-row"><button class="play" type="button" data-say="голова" aria-label="اسمع الكلمة بصوت الجهاز"><svg class="play__play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="play__pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z" fill="currentColor"/></svg></button>
+    <p class="meta-row"><button class="play" type="button" data-audio="/audio/w-golova.mp3" data-say="голова" aria-label="اسمع الكلمة: голова"><svg class="play__play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg><svg class="play__pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 5h3.4v14H7zM13.6 5H17v14h-3.4z" fill="currentColor"/></svg></button>
     <span>اسمعها بصوت الجهاز</span> · <a href="/pronounce">أداة النطق: اكتب أي كلمة</a></p>
   </div>
   <section class="section" id="pron">
@@ -79,9 +79,9 @@
     </ul>
   </section>
 </div></main>
-<script src="/assets/audio.js?v=fad5706f" defer></script>
+<script src="/assets/audio.js?v=132da24b" defer></script>
 <script src="/assets/app.js?v=adcc404f" defer></script>
-<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-say]');if(!b)return;if(!('speechSynthesis' in window))return;var u=new SpeechSynthesisUtterance(b.getAttribute('data-say'));u.lang='ru-RU';u.rate=.85;try{window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch(_){}});</script>
+<script>document.addEventListener('click',function(e){var b=e.target.closest('[data-say]:not([data-audio])');if(!b)return;if(!('speechSynthesis' in window))return;var u=new SpeechSynthesisUtterance(b.getAttribute('data-say'));u.lang='ru-RU';u.rate=.85;try{window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch(_){}});</script>
 <footer class="site-footer">
   <div class="site-footer__in">
     <p>يلا روسي · روسي عملي للمشتغلين في السياحة · للمصريين والمسافرين لروسيا</p>

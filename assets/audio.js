@@ -79,6 +79,19 @@
     hideDock();
   }
 
+  function speakFallback(btn) {
+    if (!btn) return false;
+    var say = btn.getAttribute("data-say");
+    if (!say || !("speechSynthesis" in window)) return false;
+    try {
+      var u = new SpeechSynthesisUtterance(say);
+      u.lang = "ru-RU"; u.rate = 0.85;
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(u);
+      return true;
+    } catch (e) { return false; }
+  }
+
   function playOne(btn, src) {
     stopAll();
     activeBtn = btn;
@@ -90,6 +103,7 @@
     var p = player.play();
     if (p && p.catch) {
       p.catch(function () {
+        if (speakFallback(btn)) { btn.setAttribute("aria-pressed", "false"); activeBtn = null; hideDock(); return; }
         btn.setAttribute("data-state", "missing");
         btn.setAttribute("aria-pressed", "false");
         btn.title = t("audioUnavailable", "الصوت مش متاح");
@@ -135,6 +149,12 @@
 
   player.addEventListener("error", function () {
     if (activeBtn) {
+      if (speakFallback(activeBtn)) {
+        activeBtn.setAttribute("aria-pressed", "false");
+        activeBtn = null; hideDock();
+        if (queue) nextInQueue();
+        return;
+      }
       activeBtn.setAttribute("data-state", "missing");
       activeBtn.setAttribute("aria-pressed", "false");
       activeBtn.title = t("audioUnavailable", "الصوت مش متاح");
