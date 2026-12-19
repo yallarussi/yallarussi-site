@@ -3,11 +3,8 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
-  Permissions-Policy: geolocation=(), microphone=(), camera=()
-  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://bauval.org https://abscloud.org https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://bauval.org https://abscloud.org https://cloudflareinsights.com; frame-src https:; font-src 'self'; base-uri 'self'; form-action 'self'
-
-/%D9%85%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D9%86%D8%B7%D9%82
   Permissions-Policy: geolocation=(), microphone=(self), camera=()
+  Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' https://bauval.org https://abscloud.org https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; media-src 'self'; connect-src 'self' https://bauval.org https://abscloud.org https://cloudflareinsights.com; frame-src https:; font-src 'self'; base-uri 'self'; form-action 'self'
 
 /audio/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
