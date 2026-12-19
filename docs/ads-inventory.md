@@ -27,3 +27,12 @@ stay, as Basel wants the site monetised.
 
 The pronunciation coach page (`/مدرب-النطق`) ships with no ad markup at all, by design: it
 uses the microphone and an overlay would break it.
+
+## 20 Dec 2026 (later): all Adsterra units off, temporarily
+
+Adsterra serves gambling and dating creatives on these pages, which blocks an AdSense
+application. Per main's instruction, every Adsterra unit is now off: the 300x250 banner
+(`div.ad-slot`), the native in-feed units (`li.ad-native`), the popunder, and the ad-domain
+preconnect hints. `bauval.org` is out of the CSP in `_headers`. Basel has not decided on
+AdSense yet; when he does, the ad slots have to be re-added to the page files, because the
+ad markup lives in each page's HTML rather than in a shared template.
