@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yallarussi.com/sitemap.xml
+Sitemap: https://yallarussi.com/sitemap-words.xml

@@ -1,0 +1,33 @@
+name: Deploy to Cloudflare Pages
+
+# The one way yallarussi.com gets deployed. Pushing to main publishes the tree
+# in the repo root to the Pages project; nothing is uploaded by hand.
+#
+# Requires the repository secret CLOUDFLARE_API_TOKEN with Account > Cloudflare
+# Pages > Edit on account 8c551e84b4d76e31e0f0634dee2ad4a7.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Publish to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: 8c551e84b4d76e31e0f0634dee2ad4a7
+          command: pages deploy . --project-name=rossi-lel-shoghl --branch=main
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
