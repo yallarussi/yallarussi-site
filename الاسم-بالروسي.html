@@ -89,7 +89,7 @@
                placeholder="مثال: Aleksandr أو اليكساندر" aria-describedby="tool-hint">
         <button class="tool__btn" id="go" type="button">حوّل</button>
       </div>
-      <p class="section__intro" id="tool-hint" style="font-size:.9rem;opacity:.75;margin:10px 0 0">بيشتغل مع العربي والإنجليزي والروسي. لو الاسم في الـ٣٠٠ اللي عندنا، بيجيب الحروف الروسية بالظبط.</p>
+      <p class="section__intro" id="tool-hint" style="font-size:.9rem;opacity:.75;margin:10px 0 0">الأداة فيها الأسماء الروسية بس (٣٠٠ اسم). اكتب الاسم زي ما بتقوله بالعربي («ألكسندر»، «ناستيا») أو بالإنجليزي زي الجواز. الأسماء العربية زي «أحمد» مش في القائمة.</p>
       <div class="tool__out" id="out" aria-live="polite"></div>
     </div>
   </section>
@@ -258,6 +258,37 @@
     return out;
   }
 
+  // Arabic spellings vary a lot (أ/ا, ي/ى, extra alef). Accept a close match when the
+  // first letter agrees and the edit distance is small, and never for short names.
+  function simOf(a, b) { var m = Math.max(a.length, b.length); return m ? 1 - distance(a, b) / m : 0; }
+  // Arabic spellings vary a lot (أ/ا، ي/ى، ڤ/ف، گ/ج، extra alef). Score every candidate by
+  // similarity and only auto-accept a clear winner; weaker ones come back as suggestions.
+  function nearArabic(list, key) {
+    if (key.length < 4) return null;
+    var best = null, bestSim = 0, second = 0;
+    for (var i = 0; i < list.length; i++) {
+      var n = list[i], k = normAr(n.ar);
+      if (!k || k.charAt(0) !== key.charAt(0)) continue;
+      if (Math.abs(key.length - k.length) > 3) continue;
+      var sim = simOf(key, k);
+      if (sim > bestSim) { second = bestSim; bestSim = sim; best = n; }
+      else if (sim > second) { second = sim; }
+    }
+    if (!best) return null;
+    return { name: best, sim: bestSim, second: second };
+  }
+  function arabicSuggestions(list, key) {
+    var out = [];
+    for (var i = 0; i < list.length; i++) {
+      var n = list[i], k = normAr(n.ar);
+      if (!k) continue;
+      var sim = simOf(key, k);
+      if (sim >= 0.55) out.push({ n: n, s: sim });
+    }
+    out.sort(function (a, b) { return b.s - a.s; });
+    return out.slice(0, 3).map(function (x) { return x.n; });
+  }
+
   function convert(input, index) {
     var raw = String(input || '').trim();
     if (!raw) return { state: 'empty' };
@@ -272,7 +303,12 @@
       var key = normAr(raw);
       var hitAr = index.byAr[key];
       if (hitAr) return { state: 'found', dir: 'ar', name: hitAr, also: othersFor(hitAr, index.byArAll[key]) };
-      return { state: 'unknown-ar', dir: 'ar', suggestions: closest(index.list, function (n) { return normAr(n.ar); }, key) };
+      var near = nearArabic(index.list, key);
+      if (near && near.sim >= 0.75 && near.sim - near.second >= 0.05) {
+        return { state: 'found', dir: 'ar', name: near.name, approx: true };
+      }
+      var arSug = arabicSuggestions(index.list, key);
+      return { state: 'unknown-ar', dir: 'ar', suggestions: arSug.length ? arSug : null };
     }
 
     var slugKey = normLat(raw);
@@ -347,7 +383,9 @@
     var r = YallaName.convert(q.value, idx);
     if (r.state === 'empty') { out.appendChild(el('p', 'out__note', 'اكتب اسم الأول.')); return; }
     if (r.state === 'found') {
-      showRu(r.name.ru, r.name.kind === 'dim' ? 'ده تصغير. الاسم الكامل: ' + r.name.parent : null);
+      var note = r.name.kind === 'dim' ? 'ده تصغير. الاسم الكامل: ' + r.name.parent : null;
+      if (r.approx) note = 'أقرب اسم عندنا، ومكتوب في القائمة بصيغة تانية. ' + (note || '');
+      showRu(r.name.ru, note);
       out.appendChild(el('p', 'out__ar', 'النطق بالعربي: ' + r.name.ar));
       out.appendChild(pageLink(r.name.slug));
       var more = chips(r.also, 'الاسم ده ممكن يكون كمان:');
@@ -362,9 +400,9 @@
       return;
     }
     if (r.state === 'unknown-ar') {
-      out.appendChild(el('p', 'out__warn', 'الاسم ده مش عندنا بالنطق العربي. جرّب تكتبه بالإنجليزي زي الجواز، أو اختار من دول:'));
-      var s2 = chips(r.suggestions, '');
-      if (s2) out.appendChild(s2);
+      out.appendChild(el('p', 'out__warn', 'الأداة فيها الأسماء الروسية بس، والاسم ده مش منها. اكتب اسم الضيف بالروسي أو بالإنجليزي زي الجواز.'));
+      var s2b = chips(r.suggestions, 'أو يمكن تقصد واحد من دول:');
+      if (s2b) out.appendChild(s2b);
       return;
     }
     out.appendChild(el('p', 'out__warn', 'مش لاقيين الاسم ده بالروسي عندنا. جرّب الاسم الأول لوحده، أو اختار من دول:'));
