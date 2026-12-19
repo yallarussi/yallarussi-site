@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+"""Daily check of the live site: every sitemap URL must answer 200."""
+import concurrent.futures as cf
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+
+BASE = "https://yallarussi.com"
+UA = {"User-Agent": "yallarussi-site-check/1.0"}
+
+
+def fetch(url, timeout=30):
+    req = urllib.request.Request(url, headers=UA)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status, r.read()
+    except Exception as e:  # noqa: BLE001 - any failure is a failure to report
+        return getattr(e, "code", 0), b""
+
+
+def status(url):
+    req = urllib.request.Request(url, headers=UA)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status
+    except Exception as e:  # noqa: BLE001
+        return getattr(e, "code", 0)
+
+
+def main():
+    code, body = fetch(BASE + "/sitemap.xml")
+    if code != 200:
+        print("sitemap unreachable:", code)
+        return 1
+    locs = [e.text for e in ET.fromstring(body).iter() if e.tag.endswith("loc")]
+    print("sitemap urls:", len(locs))
+
+    bad = []
+    with cf.ThreadPoolExecutor(max_workers=16) as ex:
+        for url, st in zip(locs, ex.map(status, locs)):
+            if st != 200:
+                bad.append((url, st))
+
+    print("non-200:", len(bad))
+    for url, st in bad[:20]:
+        print(" ", st, url)
+
+    if len(locs) < 1000:
+        print("sitemap looks short")
+        return 1
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
