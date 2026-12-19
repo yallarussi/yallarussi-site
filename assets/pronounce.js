@@ -15,13 +15,16 @@
   };
   var VOW = 'аеёиоуыэюя';
   /* القاموس: الشكل المنشور للكلمة beats the rule. بيتحمّل من data/translit-words.json */
-  var DICT = null, DICT_PHRASES = null;
+  var DICT = null, DICT_PHRASES = null, EXTRA = null;
   function dictLoad() {
     if (typeof fetch !== 'function') return;
     fetch('/data/translit-words.json').then(function (r) { return r.json(); })
       .then(function (d) { DICT = d || null; }).catch(function () { DICT = null; });
     fetch('/data/translit-phrases.json').then(function (r) { return r.json(); })
       .then(function (d) { DICT_PHRASES = d || null; }).catch(function () { DICT_PHRASES = null; });
+    /* إضافات المحرر: ملف ثابت، البناء مش بيعيد توليده */
+    fetch('/data/translit-extra.json').then(function (r) { return r.json(); })
+      .then(function (d) { EXTRA = d || null; }).catch(function () { EXTRA = null; });
   }
   var FATHA = '\u064E', DAMMA = '\u064F', KASRA = '\u0650', SUKUN = '\u0652';
 
@@ -100,6 +103,7 @@
         if (!/[\u0400-\u04FF]/.test(part)) return part;
         var key = part.toLowerCase();
         if (DICT && Object.prototype.hasOwnProperty.call(DICT, key)) return DICT[key];
+        if (EXTRA && Object.prototype.hasOwnProperty.call(EXTRA, key)) return EXTRA[key];
         return cyrWord(part);
       }).join('');
     }).join('');
