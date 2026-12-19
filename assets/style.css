@@ -644,3 +644,8 @@ body.has-dock { padding-bottom: calc(var(--tabbar-h) + 6.6rem); }
 .wod__mean { color: var(--ink-2); margin: 0 0 .8rem; }
 .wod__row { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; }
 .wod__row a { color: var(--gold); }
+
+/* ---------- البحث ---------- */
+.search { background: linear-gradient(180deg, var(--surface), var(--surface-2)); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 1.1rem 1.2rem; margin: 1rem 0 0; }
+.search .tool__row { display: flex; gap: .6rem; margin-top: .5rem; }
+.search .tool__input { flex: 1 1 auto; min-width: 0; }
