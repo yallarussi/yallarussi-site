@@ -1,0 +1,35 @@
+name: IndexNow
+
+# Announces every page yallarussi.com publishes to Bing, Yandex and the shared
+# IndexNow endpoint. Runs on each push to main, so a new page is submitted
+# minutes after it deploys, and can be run by hand to backfill.
+#
+# Requires the key file at the site root: <KEY>.txt containing exactly the key.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "new = URLs added in this push, all = every URL in the live sitemap"
+        type: choice
+        options: [new, all]
+        default: new
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Submit to IndexNow
+        env:
+          INDEXNOW_KEY: "763d04a5fbb99798a08eb917bef3fe37"
+          MODE: ${{ github.event.inputs.mode || 'new' }}
+        run: python3 scripts/indexnow.py
