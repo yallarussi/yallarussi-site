@@ -102,8 +102,9 @@
       return chunk.split(/([^\u0400-\u04FF]+)/).map(function (part) {
         if (!/[\u0400-\u04FF]/.test(part)) return part;
         var key = part.toLowerCase();
-        if (DICT && Object.prototype.hasOwnProperty.call(DICT, key)) return DICT[key];
+        /* إضافات المحرر قبل القاموس المولَّد: المكتوب بيد المحرر يحكم */
         if (EXTRA && Object.prototype.hasOwnProperty.call(EXTRA, key)) return EXTRA[key];
+        if (DICT && Object.prototype.hasOwnProperty.call(DICT, key)) return DICT[key];
         return cyrWord(part);
       }).join('');
     }).join('');
