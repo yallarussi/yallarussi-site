@@ -5,3 +5,6 @@ Sitemap: https://yallarussi.com/sitemap.xml
 Sitemap: https://yallarussi.com/sitemap-words.xml
 Sitemap: https://yallarussi.com/sitemap-phrases.xml
 Sitemap: https://yallarussi.com/sitemap-letters.xml
+Sitemap: https://yallarussi.com/sitemap-letters-en.xml
+Sitemap: https://yallarussi.com/sitemap-grammar.xml
+Sitemap: https://yallarussi.com/sitemap-numbers.xml
