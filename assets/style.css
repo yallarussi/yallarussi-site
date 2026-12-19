@@ -238,6 +238,8 @@ main > .section { padding-inline: clamp(1.15rem, 4vw, 4rem); }
 
 /* ---------- كروت الصفحات ---------- */
 .cards { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: .8rem; }
+/* القوائم الطويلة (صفحات كل العبارات وكل الكلمات) بتترسم بالجزء الظاهر بس */
+.cards--links li { content-visibility: auto; contain-intrinsic-size: auto 56px; }
 .cards__head { font-size: 1.05rem; color: var(--muted); font-weight: 700; margin: 1.8rem 0 0; }
 .card {
   display: block; text-decoration: none; color: inherit;
