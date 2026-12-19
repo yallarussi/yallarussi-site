@@ -37,6 +37,8 @@
   }
 
   function showPill() {
+    /* a page can opt out: the home page keeps its hero card clear */
+    if (document.documentElement.hasAttribute("data-no-install-pill")) return;
     if (dismissedRecently()) return;
     if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return;
     if (document.getElementById('yr-install')) return;
