@@ -367,7 +367,7 @@ tbody tr:last-child td { border-bottom: 0; }
 }
 .play-all svg { width: 13px; height: 13px; }
 .play-all:hover { border-color: var(--accent); color: #fff; }
-.play-all[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.play-all[aria-pressed="true"] { background: var(--accent-btn, #C9451F); border-color: var(--accent-btn, #C9451F); color: #fff; }
 
 /* ---------- كارت الحرف ---------- */
 .phrase--letter { display: block; }
@@ -488,7 +488,7 @@ tbody tr:last-child td { border-bottom: 0; }
   border: 1px solid var(--line); background: var(--paper-2); color: var(--ink);
   -webkit-tap-highlight-color: transparent;
 }
-.drill__start { background: linear-gradient(160deg, var(--accent-dk), var(--accent)); border-color: transparent; color: #fff; box-shadow: 0 10px 24px -12px rgba(228,87,46,.9); }
+.drill__start { background: var(--accent-btn, #C9451F); border-color: transparent; color: #fff; box-shadow: 0 10px 24px -12px rgba(228,87,46,.9); }
 .drill__start:hover { filter: brightness(1.07); }
 .drill__next { background: linear-gradient(160deg, #2A8E7E, var(--teal)); border-color: transparent; color: #04110F; }
 .drill__replay { display: inline-flex; align-items: center; gap: .4rem; }
