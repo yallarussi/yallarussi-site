@@ -547,7 +547,10 @@ tbody tr:last-child td { border-bottom: 0; }
   .site-header__in { padding: .5rem .7rem; gap: .35rem; }
   .brand { font-size: .92rem; gap: .4rem; }
   .brand__mark { width: 30px; height: 30px; flex: 0 0 30px; font-size: .74rem; border-radius: 10px; }
-  .nav { gap: 0; }
+  /* Header on phones: brand and language switches on the first row, the nav on
+     its own full-width row, so no link is clipped. */
+  .site-header__in { flex-wrap: wrap; row-gap: .3rem; }
+  .nav { gap: 0; order: 3; flex: 1 0 100%; flex-wrap: wrap; overflow-x: visible; row-gap: .2rem; }
   .nav a { font-size: .74rem; padding: .36rem .44rem; }
   /* English header on phones: the four nav links take their own full-width row
      under the brand, so nothing is clipped and the row does not squeeze. */
