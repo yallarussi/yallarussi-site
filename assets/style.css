@@ -548,6 +548,7 @@ tbody tr:last-child td { border-bottom: 0; }
   .brand__mark { width: 30px; height: 30px; flex: 0 0 30px; font-size: .74rem; border-radius: 10px; }
   .nav { gap: 0; }
   .nav a { font-size: .74rem; padding: .36rem .44rem; }
+  html[lang="en"] .nav { flex-wrap: wrap; overflow-x: visible; row-gap: .25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
