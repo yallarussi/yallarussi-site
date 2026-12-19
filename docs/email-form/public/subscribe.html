@@ -1,0 +1,58 @@
+<!-- فورم الاشتراك — يتحط في الرئيسية وآخر ٢٠ صفحة مهمة. حقل واحد وزرار واحد. -->
+<form class="sub" action="/api/subscribe" method="post" data-sub>
+  <label class="sub__label" for="sub-email">كلمة روسية كل أسبوع على إيميلك</label>
+  <div class="sub__row">
+    <input class="sub__input" id="sub-email" name="email" type="email" inputmode="email"
+           autocomplete="email" placeholder="إيميلك" required aria-describedby="sub-note">
+    <button class="sub__btn" type="submit">اشترك</button>
+  </div>
+  <p class="sub__note" id="sub-note">رسالة واحدة في الأسبوع: كلمة بالنطق والصوت، وأهم صفحة جديدة. مفيش إعلانات، ومفيش مشاركة لإيميلك، والإلغاء بضغطة. <a href="/privacy">الخصوصية</a></p>
+  <p class="sub__msg" role="status" aria-live="polite"></p>
+</form>
+<style>
+.sub{margin:26px 0 0;padding:16px;border:1px solid var(--line);border-radius:var(--r-md);background:var(--paper-2)}
+.sub__label{display:block;font-weight:800;font-size:1rem;margin:0 0 10px}
+.sub__row{display:flex;gap:8px;align-items:stretch}
+.sub__input{flex:1 1 auto;min-width:0;padding:.8rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:var(--surface);color:var(--ink);font:inherit;font-size:1rem;direction:ltr;text-align:left}
+.sub__input::placeholder{color:var(--muted);direction:rtl;text-align:right}
+.sub__input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.sub__btn{flex:0 0 auto;padding:.8rem 1.1rem;border-radius:12px;border:0;background:var(--accent);color:#fff;
+  font:inherit;font-weight:800;font-size:.98rem;cursor:pointer;min-height:46px}
+.sub__btn:disabled{opacity:.6;cursor:default}
+.sub__note{font-size:.78rem;color:var(--muted);line-height:1.7;margin:10px 0 0}
+.sub__note a{color:var(--muted)}
+.sub__msg{font-size:.88rem;margin:8px 0 0;font-weight:700}
+.sub__msg[data-ok="1"]{color:var(--teal)}
+.sub__msg[data-ok="0"]{color:var(--bad)}
+@media (max-width:380px){.sub{padding:14px}.sub__row{flex-direction:column}.sub__btn{width:100%}}
+</style>
+<script>
+(function () {
+  var f = document.currentScript.previousElementSibling;
+  if (!f || !f.matches('[data-sub]')) f = document.querySelector('form[data-sub]');
+  if (!f) return;
+  var msg = f.querySelector('.sub__msg'), btn = f.querySelector('.sub__btn'), input = f.querySelector('.sub__input');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = (input.value || '').trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+      msg.textContent = 'الإيميل مش مظبوط، راجعه.'; msg.dataset.ok = '0'; input.focus(); return;
+    }
+    btn.disabled = true; msg.textContent = 'بنسجّل…'; msg.dataset.ok = '';
+    fetch('/api/subscribe', {
+      method: 'POST', headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ email: email, source: location.pathname })
+    }).then(function (r) { return r.json(); }).then(function (d) {
+      if (d && d.ok) {
+        msg.textContent = 'بص على إيميلك: فيه لينك تأكيد واحد.'; msg.dataset.ok = '1';
+        f.querySelector('.sub__row').hidden = true;
+      } else {
+        msg.textContent = 'حصلت مشكلة، جرّب تاني.'; msg.dataset.ok = '0'; btn.disabled = false;
+      }
+    }).catch(function () {
+      msg.textContent = 'مفيش نت؟ جرّب تاني.'; msg.dataset.ok = '0'; btn.disabled = false;
+    });
+  });
+})();
+</script>
