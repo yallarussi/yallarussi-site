@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://bauval.org" crossorigin>
 <link rel="preconnect" href="https://abscloud.org" crossorigin>
 <link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
-<link rel="stylesheet" href="assets/style.css?v=0136973e">
+<link rel="stylesheet" href="assets/style.css?v=d0a6e866">
 
 <!-- seo:start -->
 <link rel="canonical" href="https://yallarussi.com/">
@@ -61,6 +61,7 @@
     <h1>روسي تتكلم بيه في الشغل، مش روسي للامتحان</h1>
     <p class="lede">عبارات روسية جاهزة للمصريين اللي بيشتغلوا في السياحة أو بيحضّروا للسفر لروسيا.
     كل عبارة بحروفها الروسية، ومعناها بالمصري، ونطقها بالعربي، وصوت تسمعه.</p>
+    <p class="hero__cta" style="margin-top:1rem"><a class="btn btn--primary" href="/%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A" style="display:inline-block;padding:.75rem 1.2rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:800;text-decoration:none">ابدأ من هنا: مسار الدروس (١٠ دروس)</a></p>
     <div class="hero__art"><svg viewBox="0 0 200 170" fill="none" aria-hidden="true" focusable="false"><text x="150" y="62" font-family="Noto Serif, Georgia, serif" font-size="58" fill="currentColor" opacity=".55">Я</text><text x="96" y="120" font-family="Noto Serif, Georgia, serif" font-size="46" fill="currentColor" opacity=".38">Ж</text><text x="40" y="72" font-family="Noto Serif, Georgia, serif" font-size="40" fill="currentColor" opacity=".28">Д</text><text x="24" y="150" font-family="Noto Serif, Georgia, serif" font-size="34" fill="currentColor" opacity=".2">Б</text></svg></div>
   </div>
 
@@ -351,7 +352,47 @@
         <p class="card__meta">١٦ مدخل · من غير صوت</p>
       </a>
     </li>
+    <li>
+      <a class="card" href="/%D8%AF%D8%B1%D9%88%D8%B3-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A">
+        <span class="card__kicker">ابدأ من هنا</span>
+        <p class="card__title">مسار الدروس: ١٠ دروس بالترتيب</p>
+        <p class="card__desc">من الحروف لحد المقابلة: كل درس فيه هدف، لينكات تفتحها، ٣ تمارين، ومقياس تعرف بيه إنك خلصته.</p>
+        <p class="card__meta">١٠ دروس · ٢٠ صفحة</p>
+      </a>
+    </li>
 </ul>
+  <section class="section" id="word-of-day" aria-labelledby="wod-h">
+    <div class="section__head"><h2 id="wod-h">كلمة اليوم</h2></div>
+    <div class="wod" id="wod" hidden>
+      <p class="wod__ru" id="wod-ru" lang="ru" dir="ltr"></p>
+      <p class="wod__tr" id="wod-tr"></p>
+      <p class="wod__mean" id="wod-mean"></p>
+      <div class="wod__row">
+        <button class="play" type="button" id="wod-play" aria-label="اسمع الكلمة"><svg class="play__play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
+        <a id="wod-link" href="#">صفحة الكلمة بالنطق</a>
+      </div>
+    </div>
+    <script>
+    (function(){
+      var W=[{"word":"не","translit":"نِي","meaning":"مش / لأ (نفي)","slug":"ne","path":"/نطق/ne","audio":"/audio/w-ne.mp3"},{"word":"это","translit":"أَتُو","meaning":"ده / دي","slug":"eto","path":"/نطق/eto","audio":"/audio/w-eto.mp3"},{"word":"есть","translit":"إِيسْتْ","meaning":"فيه (وكمان: ياكل)","slug":"est","path":"/نطق/est","audio":"/audio/w-est.mp3"},{"word":"вода","translit":"ڤَادَا","meaning":"مية","slug":"voda","path":"/نطق/voda","audio":"/audio/w-voda.mp3"},{"word":"счёт","translit":"سْتشُوتْ","meaning":"الحساب / الفاتورة","slug":"schyot","path":"/نطق/schyot","audio":"/audio/w-schyot.mp3"},{"word":"ключ","translit":"كْليُوتشْ","meaning":"مفتاح","slug":"klyuch","path":"/نطق/klyuch","audio":"/audio/w-klyuch.mp3"},{"word":"завтрак","translit":"زَاڤْتْرَاكْ","meaning":"الفطار","slug":"zavtrak","path":"/نطق/zavtrak","audio":"/audio/w-zavtrak.mp3"},{"word":"номер","translit":"نَامِيرْ","meaning":"الأوضة / الرقم","slug":"nomer","path":"/نطق/nomer","audio":"/audio/w-nomer.mp3"},{"word":"сколько","translit":"سْكَالْكُو","meaning":"بكام / كام","slug":"skolko","path":"/نطق/skolko","audio":"/audio/w-skolko.mp3"},{"word":"пожалуйста","translit":"پَاژَالُويْسْتَا","meaning":"لو سمحت / العفو","slug":"pozhaluysta","path":"/نطق/pozhaluysta","audio":"/audio/w-pozhaluysta.mp3"},{"word":"спасибо","translit":"سْپَاسِيبُو","meaning":"شكراً","slug":"spasibo","path":"/نطق/spasibo","audio":"/audio/w-spasibo.mp3"},{"word":"здравствуйте","translit":"زْدْرَاڤْسْتْڤُويْتِي","meaning":"أهلاً بيك","slug":"zdravstvuyte","path":"/نطق/zdravstvuyte","audio":"/audio/w-zdravstvuyte.mp3"},{"word":"хорошо","translit":"خَارَاشُو","meaning":"تمام","slug":"khorosho","path":"/نطق/khorosho","audio":"/audio/w-khorosho.mp3"},{"word":"сейчас","translit":"سِيتشَاسْ","meaning":"دلوقتي","slug":"seychas","path":"/نطق/seychas","audio":"/audio/w-seychas.mp3"},{"word":"можно","translit":"مَاژْنُو","meaning":"ممكن","slug":"mozhno","path":"/نطق/mozhno","audio":"/audio/w-mozhno.mp3"},{"word":"нужно","translit":"نُوژْنُو","meaning":"لازم","slug":"nuzhno","path":"/نطق/nuzhno","audio":"/audio/w-nuzhno.mp3"},{"word":"хочу","translit":"خَاتشُو","meaning":"عايز","slug":"khochu","path":"/نطق/khochu","audio":"/audio/w-khochu.mp3"},{"word":"дайте","translit":"دَايْتِي","meaning":"إديني","slug":"dayte","path":"/نطق/dayte","audio":"/audio/w-dayte.mp3"},{"word":"вот","translit":"ڤُوتْ","meaning":"ده / خد","slug":"vot","path":"/نطق/vot","audio":"/audio/w-vot.mp3"},{"word":"где","translit":"گْدِي","meaning":"فين","slug":"gde","path":"/نطق/gde","audio":"/audio/w-gde.mp3"},{"word":"что","translit":"تشْتُو","meaning":"إيه","slug":"chto","path":"/نطق/chto","audio":"/audio/w-chto.mp3"},{"word":"почему","translit":"پَاتشِمُو","meaning":"ليه","slug":"pochemu","path":"/نطق/pochemu","audio":"/audio/w-pochemu.mp3"},{"word":"время","translit":"ڤْرِيميَا","meaning":"الوقت","slug":"vremya","path":"/نطق/vremya","audio":"/audio/w-vremya.mp3"},{"word":"деньги","translit":"دِينْگِي","meaning":"الفلوس","slug":"dengi","path":"/نطق/dengi","audio":"/audio/w-dengi.mp3"},{"word":"карта","translit":"كَارْتَا","meaning":"الكارت","slug":"karta","path":"/نطق/karta","audio":"/audio/w-karta.mp3"},{"word":"чек","translit":"تشِكْ","meaning":"الإيصال","slug":"chek","path":"/نطق/chek","audio":"/audio/w-chek.mp3"},{"word":"багаж","translit":"بَاگَاژْ","meaning":"الشنط","slug":"bagazh","path":"/نطق/bagazh","audio":"/audio/w-bagazh.mp3"},{"word":"комната","translit":"كَامْنَاتَا","meaning":"الأوضة","slug":"komnata","path":"/نطق/komnata","audio":"/audio/w-komnata.mp3"},{"word":"чай","translit":"تشَايْ","meaning":"الشاي","slug":"chay","path":"/نطق/chay","audio":"/audio/w-chay.mp3"},{"word":"кофе","translit":"كَافِي","meaning":"القهوة","slug":"kofe","path":"/نطق/kofe","audio":"/audio/w-kofe.mp3"}];
+      var d=new Date(); var day=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000);
+      var w=W[day % W.length];
+      var box=document.getElementById('wod');
+      document.getElementById('wod-ru').textContent=w.word;
+      document.getElementById('wod-tr').textContent=w.translit;
+      document.getElementById('wod-mean').textContent=w.meaning;
+      var a=document.getElementById('wod-link'); a.href=w.path;
+      var b=document.getElementById('wod-play');
+      b.setAttribute('data-audio',w.audio);
+      b.setAttribute('aria-label','اسمع: '+w.word);
+      b.addEventListener('click',function(){
+        try{ var au=new Audio(w.audio); au.play(); }catch(e){}
+      });
+      box.hidden=false;
+    })();
+    </script>
+  </section>
+
 
 
 

@@ -636,3 +636,11 @@ body.has-dock { padding-bottom: calc(var(--tabbar-h) + 6.6rem); }
 .ad-native { list-style: none; display: flex; justify-content: center; align-items: center; height: 250px; min-height: 250px; overflow: hidden; margin: 1rem 0; }
 .ad-native__in { width: 300px; max-width: 100%; height: 250px; display: flex; justify-content: center; align-items: center; overflow: hidden; }
 .ad-native iframe, .ad-native img { max-width: 100%; }
+
+/* ---------- كلمة اليوم ---------- */
+.wod { background: linear-gradient(180deg, var(--surface), var(--surface-2)); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 1.1rem 1.2rem; margin: 1rem 0 0; }
+.wod__ru { font-family: var(--font-ru); font-size: 1.8rem; margin: 0 0 .2rem; color: #fff; }
+.wod__tr { color: var(--accent-dk); font-weight: 700; margin: 0 0 .3rem; }
+.wod__mean { color: var(--ink-2); margin: 0 0 .8rem; }
+.wod__row { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; }
+.wod__row a { color: var(--gold); }
