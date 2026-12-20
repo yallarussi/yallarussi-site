@@ -127,7 +127,7 @@ jobs:
         run: |
           python3 scripts/ad-slot.py check dist \
             --key cdc55be282990331532c8097cbfca736 \
-            --exclude app,app.html,7-days
+            --exclude app,app.html,7-days,7-days.html
 
       - name: Publish to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
