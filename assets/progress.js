@@ -51,7 +51,7 @@
   /* تلاتة بس للمراجعة، الأقدم غلط الأول */
   function reviewList(max) {
     var st = read(), out = [];
-    Object.keys(st.rev).forEach(function (id) { out.push({ id: id, w: st.rev[id].w || 1, t: st.rev[id].t || 0 }); });
+    Object.keys(st.rev).forEach(function (id) { out.push({ id: id, w: (typeof st.rev[id].w === 'number' ? st.rev[id].w : 1), t: st.rev[id].t || 0 }); });
     out.sort(function (a, b) { return (b.w - a.w) || (a.t - b.t); });
     return out.slice(0, max || 3);
   }
