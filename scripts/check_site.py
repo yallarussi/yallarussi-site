@@ -45,10 +45,31 @@ def main():
     for url, st in bad[:20]:
         print(" ", st, url)
 
+    # The deploy publishes the repo root, so these internal paths must not answer.
+    # If one of them comes back, the site is leaking repo files and this fails.
+    private = [
+        "/docs/deploy-runbook.md",
+        "/docs/transliteration-convention.md",
+        "/README.md",
+        "/.assetsignore",
+        "/.gitignore",
+        "/.github/workflows/deploy.yml",
+        "/scripts/check_site.py",
+    ]
+    leaked = []
+    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+        for path, st in zip(private, ex.map(status, [BASE + p for p in private])):
+            if st != 404:
+                leaked.append((path, st))
+
+    print("internal paths answering:", len(leaked))
+    for path, st in leaked:
+        print(" ", st, path)
+
     if len(locs) < 1000:
         print("sitemap looks short")
         return 1
-    return 1 if bad else 0
+    return 1 if (bad or leaked) else 0
 
 
 if __name__ == "__main__":
