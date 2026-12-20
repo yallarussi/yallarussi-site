@@ -24,6 +24,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Check the phrase numbers against the data
+        # The counts on the home page and the all-phrases links are derived from
+        # data/phrases.json and the phrase pages themselves. A page that carries a
+        # typed number drifts the first time a phrase is added, so the deploy stops
+        # when the page and the data disagree.
+        run: python3 scripts/phrase_count.py --check
+
       - name: Validate the tree before publishing
         # A broken tree must fail here, before wrangler runs, so production stays
         # on the previous good deployment instead of being replaced by a bad one.
