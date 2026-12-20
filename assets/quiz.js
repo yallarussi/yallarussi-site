@@ -70,10 +70,13 @@
       btn.addEventListener('click', open);
       host.appendChild(btn);
     }
-    var mq = window.matchMedia('(max-width:640px)');
-    function place() { if (!btn) return; var w = mq.matches ? document.body : host; if (btn.parentNode !== w) w.appendChild(btn); }
-    place();
-    if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
+    /* الزرار العائم بيتحرّك لوحده؛ الزرار اللي الصفحة حاطّاه بيفضل في مكانه */
+    if (!given && btn) {
+      var mq = window.matchMedia('(max-width:640px)');
+      var place = function () { var w = mq.matches ? document.body : host; if (btn.parentNode !== w) w.appendChild(btn); };
+      place();
+      if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
+    }
 
     panel = document.createElement('div');
     panel.className = 'yr-q-panel'; panel.hidden = true;
