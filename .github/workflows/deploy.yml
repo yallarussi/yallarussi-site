@@ -114,9 +114,10 @@ jobs:
       - name: Check the sitemaps the live site advertises
         # Runs after the deploy, so it checks what is actually served rather than
         # what was built: every sitemap robots.txt names answers 200 and carries at
-        # least one URL, and every URL in every sitemap answers 200 instead of
-        # redirecting. A sitemap that is advertised and empty is a site telling
-        # search engines it has nothing.
+        # least one URL, and a sample of the URLs answers 200 instead of redirecting.
+        # A sample, not the whole site: on 2026-12-20 the full crawl on every deploy
+        # pushed the account past Cloudflare's daily request cap and took the MintKash
+        # workers down with it. The daily sweep runs separately with --full.
         run: python3 scripts/check_sitemaps.py
 
       - name: Check the ad unit on the tree that is about to ship

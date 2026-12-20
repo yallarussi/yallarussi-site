@@ -106,13 +106,23 @@ def main():
         if c != 200:
             problems.append("unlisted %s is on the list but answers HTTP %s" % (name, c))
 
-    # the URLs: deduplicated, every one must answer 200 with no redirect
+    # The URLs. A sample by default, never the whole site on every deploy: a check
+    # that costs more than it protects is harm. On 2026-12-20 the full crawl of
+    # 3,128 URLs per deploy pushed the account past Cloudflare's daily request cap
+    # and took the MintKash workers down with it. A hundred URLs spread across the
+    # families finds the same defects; pass --full for the daily sweep.
     seen, uniq = set(), []
     for u in urls:
         if u not in seen:
             seen.add(u)
             uniq.append(u)
-    print("checking %d unique urls" % len(uniq))
+    full = "--full" in sys.argv
+    if not full and len(uniq) > 100:
+        step = len(uniq) / 100.0
+        uniq = [uniq[int(i * step)] for i in range(100)]
+        print("sampling %d of %d urls (--full for all)" % (len(uniq), len(seen)))
+    else:
+        print("checking %d unique urls" % len(uniq))
 
     bad = []
     with cf.ThreadPoolExecutor(max_workers=24) as ex:
