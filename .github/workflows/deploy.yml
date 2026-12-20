@@ -24,6 +24,45 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Validate the tree before publishing
+        # A broken tree must fail here, before wrangler runs, so production stays
+        # on the previous good deployment instead of being replaced by a bad one.
+        run: |
+          python3 - <<'PY'
+          import os, re, sys, json, urllib.parse
+          import xml.etree.ElementTree as ET
+          bad=[]
+          html=[os.path.join(r,f) for r,d,fs in os.walk('.') if '.git' not in r and 'docs' not in r and 'scripts' not in r for f in fs if f.endswith('.html')]
+          pat=re.compile(r'href="[^"]*\.html')
+          for p in html:
+              t=open(p,encoding='utf-8').read()
+              if '</html>' not in t: bad.append('unterminated page: '+p)
+              if pat.search(t): bad.append('link to a .html that will 308: '+p)
+          try:
+              d=json.load(open('data/phrases.json',encoding='utf-8'))
+              if d.get('count')!=len(d.get('phrases',[])): bad.append('phrases.json count %s != %d rows'%(d.get('count'),len(d.get('phrases',[]))))
+              if d.get('word_count')!=len(d.get('words',[])): bad.append('phrases.json word_count mismatch')
+          except Exception as e:
+              bad.append('phrases.json unreadable: %s'%e)
+          def exists(path):
+              for cand in (path, path.rstrip('/')+'.html', path.rstrip('/')+'/index.html'):
+                  if os.path.isfile(cand.lstrip('/')): return True
+              return False
+          try:
+              locs=[e.text for e in ET.parse('sitemap.xml').getroot().iter() if e.tag.endswith('loc')]
+              for u in locs:
+                  path=urllib.parse.unquote(urllib.parse.urlparse(u).path)
+                  if not exists(path): bad.append('sitemap url with no file: '+u)
+          except Exception as e:
+              bad.append('sitemap.xml unreadable: %s'%e)
+          print('pages checked:',len(html),'sitemap urls checked:',len(locs) if 'locs' in dir() else 0)
+          if bad:
+              print('FAILED with %d problems:'%len(bad))
+              for b in bad[:20]: print(' ',b)
+              sys.exit(1)
+          print('tree ok')
+          PY
+
       - name: Publish to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
