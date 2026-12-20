@@ -78,7 +78,7 @@ def count_catalogue():
 # (file, pattern, which number) - the pattern captures the digits to replace
 RULES = [
     ("index.html", re.compile(r"([٠-٩]+)(?= عبارة مسموعة)"), "phrases"),
-    ("index.html", re.compile(r"([٠-٩]+)(?= عبارة مقسّمة على ١٦ قسم)"), "catalogue"),
+    ("index.html", re.compile(r"([٠-٩]+)(?= (?:منهم ليهم صفحة، )?مقسّمة على ١٦ قسم)"), "catalogue"),
     ("index.html", re.compile(r"(?<=كل العبارات الروسية: )([٠-٩]+)(?= عبارة)"), "catalogue"),
     ("أهم-١٠٠-عبارة-روسية.html", re.compile(r"(?<=كل العبارات الروسية: )([٠-٩]+)(?= عبارة)"), "catalogue"),
     ("تدريب-الروسي.html", re.compile(r"(?<=كل العبارات الروسية: )([٠-٩]+)(?= عبارة)"), "catalogue"),
