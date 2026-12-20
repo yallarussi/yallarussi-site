@@ -42,7 +42,7 @@
   function shuffle(a) {
     for (var i = a.length - 1; i > 0; i--) {
       var j = Math.floor(Math.random() * (i + 1));
-      var t = a[i]; a[i] = a[j]; a[j] = t;
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
     }
     return a;
   }
@@ -137,16 +137,16 @@
   });
 
   stage.addEventListener("click", function (ev) {
-    var t = ev.target;
-    var opt = t.closest("[data-opt]");
+    var el = ev.target;
+    var opt = el.closest("[data-opt]");
     if (opt) { answer(parseInt(opt.getAttribute("data-opt"), 10)); return; }
-    if (t.closest("[data-replay]")) { play(current.src); return; }
-    if (t.closest("[data-next]")) {
+    if (el.closest("[data-replay]")) { play(current.src); return; }
+    if (el.closest("[data-next]")) {
       qi++;
       if (qi >= queue.length) { finish(); } else { showQuestion(); }
       return;
     }
-    if (t.closest("[data-again]")) {
+    if (el.closest("[data-again]")) {
       right = 0; wrong = 0; qi = 0;
       buildQueue();
       showQuestion();

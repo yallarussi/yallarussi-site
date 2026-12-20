@@ -168,14 +168,14 @@
   });
 
   document.addEventListener("click", function (e) {
-    var t = e.target;
-    if (dockStop && (t === dockStop || (t.closest && t.closest("[data-dock-stop]")))) {
+    var el = e.target;
+    if (dockStop && (el === dockStop || (el.closest && el.closest("[data-dock-stop]")))) {
       e.preventDefault(); stopAll(); return;
     }
-    var sp = t.closest ? t.closest("[data-speed]") : null;
+    var sp = el.closest ? el.closest("[data-speed]") : null;
     if (sp) { e.preventDefault(); setSpeed(parseFloat(sp.getAttribute("data-speed")) || 1); return; }
 
-    var btn = t.closest ? t.closest("[data-audio]") : null;
+    var btn = el.closest ? el.closest("[data-audio]") : null;
     if (btn) {
       e.preventDefault();
       if (btn.getAttribute("data-state") === "missing") return;
@@ -183,7 +183,7 @@
       playOne(btn, btn.getAttribute("data-audio"));
       return;
     }
-    var all = t.closest ? t.closest("[data-playlist]") : null;
+    var all = el.closest ? el.closest("[data-playlist]") : null;
     if (all) {
       e.preventDefault();
       if (all.getAttribute("aria-pressed") === "true") { stopAll(); return; }

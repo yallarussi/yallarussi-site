@@ -34,8 +34,8 @@
   if (tabs.length) {
     var here = currentKey();
     for (var i = 0; i < tabs.length; i++) {
-      var t = tabs[i];
-      if (t.getAttribute("data-tab") === "home" && here === "") t.setAttribute("aria-current", "page");
+      var tab = tabs[i];
+      if (tab.getAttribute("data-tab") === "home" && here === "") tab.setAttribute("aria-current", "page");
     }
     if (location.hash === "#drill") {
       for (var j = 0; j < tabs.length; j++) if (tabs[j].getAttribute("data-tab") === "drill") tabs[j].setAttribute("aria-current", "page");
