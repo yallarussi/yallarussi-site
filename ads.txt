@@ -1,0 +1,5 @@
+# ads.txt for yallarussi.com
+#
+# No seller is declared here yet: the Adsterra account has no publisher line to
+# publish, and inventing one would be worse than an empty file. When Adsterra
+# issues the line, add it below exactly as they give it.
