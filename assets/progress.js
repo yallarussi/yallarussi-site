@@ -35,11 +35,18 @@
   }
 
   /* العبارة الغلط تتحفظ؛ صح مرتين على التوالي تطلع */
+  /* مسار الصوت لازم يبقى مطلق: الصفحات على /7-days/day-N، فـ"audio/x.mp3" بيروح ٤٠٤ */
+  function absAudio(a) {
+    if (!a) return a;
+    if (a.charAt(0) === '/' || /^https?:/i.test(a)) return a;
+    return '/' + a;
+  }
+
   function record(id, right, info) {
     if (!id) return;
     var st = read();
     var r = st.rev[id] || { w: 0, ok: 0, t: 0 };
-    if (info) { if (info.ru) r.ru = info.ru; if (info.ar) r.ar = info.ar; if (info.audio) r.audio = info.audio; }
+    if (info) { if (info.ru) r.ru = info.ru; if (info.ar) r.ar = info.ar; if (info.audio) r.audio = absAudio(info.audio); }
     if (right) { r.ok = (r.ok || 0) + 1; }
     else { r.w = (r.w || 0) + 1; r.ok = 0; }
     r.t = Date.now();
@@ -100,7 +107,7 @@
     var st = read();
     list.forEach(function (x) {
       var s = st.rev[x.id];
-      if (s && s.ru) byId[x.id] = { id: x.id, ru: s.ru, ar: s.ar || '', audio: s.audio || null };
+      if (s && s.ru) byId[x.id] = { id: x.id, ru: s.ru, ar: s.ar || '', audio: absAudio(s.audio) || null };
     });
     var items = list.filter(function (x) { return byId[x.id]; });
     if (!items.length) return;
@@ -115,7 +122,7 @@
       b.type = 'button';
       b.setAttribute('aria-pressed', 'false');
       b.setAttribute('aria-label', 'اسمع النطق: ' + p.ru);
-      if (p.audio) b.setAttribute('data-audio', p.audio);
+      if (p.audio) b.setAttribute('data-audio', absAudio(p.audio));
       b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>';
       var d = el('div');
       var ru = el('p', 'yr-rev__ru', p.ru); ru.lang = 'ru'; ru.dir = 'ltr';
