@@ -28,11 +28,13 @@ stay, as Basel wants the site monetised.
 The pronunciation coach page (`/مدرب-النطق`) ships with no ad markup at all, by design: it
 uses the microphone and an overlay would break it.
 
-## 20 Dec 2026 (later): all Adsterra units off, temporarily
+## 20 Dec 2026 (evening): the 300x250 banner is back
 
-Adsterra serves gambling and dating creatives on these pages, which blocks an AdSense
-application. Per main's instruction, every Adsterra unit is now off: the 300x250 banner
-(`div.ad-slot`), the native in-feed units (`li.ad-native`), the popunder, and the ad-domain
-preconnect hints. `bauval.org` is out of the CSP in `_headers`. Basel has not decided on
-AdSense yet; when he does, the ad slots have to be re-added to the page files, because the
-ad markup lives in each page's HTML rather than in a shared template.
+Restored on 3,068 pages: the Adsterra 300x250 banner (`div.ad-slot`, key
+`cdc55be282990331532c8097cbfca736`, served from `bauval.org/22/`). `bauval.org` is back in the
+`Content-Security-Policy-Report-Only` header in `_headers`.
+
+Still off: the popunder (`abscloud.org`, unit 32965324) and the native in-feed banner
+(`li.ad-native`, unit 32965606). The 300x250 banner is unit 32965325, website 6295200.
+Pages built after 20 Dec 01:16 (the three content pages, the letters hub, the coach page and
+the five Arabic sections) never had ad markup and still have none.
