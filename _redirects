@@ -1,12 +1,3 @@
-# Internal files must not be public. The deploy publishes the repo root and
-# .assetsignore is not honoured by the Pages upload, so these paths are
-# blocked here instead. scripts/check_site.py fails if any of them answers.
-/docs/* /404.html 404
-/README.md /404.html 404
-/.assetsignore /404.html 404
-/.gitignore /404.html 404
-/.github/* /404.html 404
-/scripts/* /404.html 404
 /en/how-to-say-hello-formal-in-russian /en/how-to-say-hello-in-russian 301
 /tr/rusca-merhaba-nasil-denir /tr/rusca-merhaba-resmi-nasil-denir 301
 /أسماء /الأسماء-الروسية 301
