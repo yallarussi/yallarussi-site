@@ -47,6 +47,15 @@ line of defence, and `scripts/check_site.py` fails if any of them ever answers.
   registration now passes `updateViaCache: 'none'`, so browsers bypass the HTTP
   cache when they check the script; the header itself can only be fixed with a
   zone Cache Rule that bypasses cache for `/sw.js`, which needs zone edit.
+- **Contact addresses are obfuscated at the edge, on purpose.** Cloudflare Scrape Shield
+  rewrites every `mailto:` link into `<span class="__cf_email__">[email protected]</span>`
+  plus a same-origin decode script
+  (`/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js`), so the address
+  renders and the link works in any browser running JavaScript. Only a reader with
+  scripts disabled sees the placeholder text. Turning the setting off would put the
+  literal address in the HTML, at the cost of exposing a public address to scrapers.
+  Left on deliberately on 2026-12-20 after checking four pages in a browser. Do not
+  "fix" this by disabling Scrape Shield; it is a zone-wide setting.
 - **No `ads.txt`.** None exists and nothing references one. Add it at launch of
   any ad network that requires it, served as `text/plain` from the root, with the
   publisher line that network gives us.
