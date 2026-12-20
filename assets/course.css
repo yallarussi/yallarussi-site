@@ -1,10 +1,10 @@
 /* يلا روسي — تقدّم الكورس والكروت. مفيش اعتماديات. */
-.yr-bar{display:none;align-items:center;gap:.6rem;justify-content:space-between;flex-wrap:wrap;
+.yr-install-bar{display:none;align-items:center;gap:.6rem;justify-content:space-between;flex-wrap:wrap;
   padding:.55rem .9rem;margin:0 auto 1rem;max-width:64rem;border-radius:.7rem;font-size:.95rem;
   background:#141a26;border:1px solid #26303f;color:#dfe6f0}
-.yr-bar[data-show="1"]{display:flex}
-.yr-bar button{font:inherit;background:#a63d2a;color:#fff;border:0;border-radius:.5rem;padding:.35rem .8rem;cursor:pointer}
-.yr-bar--off{background:#2a1d14;border-color:#4a3320;color:#f0d9c0}
+.yr-install-bar[data-show="1"]{display:flex}
+.yr-install-bar button{font:inherit;background:#a63d2a;color:#fff;border:0;border-radius:.5rem;padding:.35rem .8rem;cursor:pointer}
+.yr-install-bar--off{background:#2a1d14;border-color:#4a3320;color:#f0d9c0}
 .yr-progress{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:.2rem 0 1rem}
 .yr-progress__track{flex:1 1 12rem;height:.55rem;background:#1b2230;border-radius:99px;overflow:hidden;min-width:8rem}
 .yr-progress__fill{height:100%;background:linear-gradient(90deg,#a63d2a,#d4713a);width:0}

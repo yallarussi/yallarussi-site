@@ -44,11 +44,17 @@
   function buildBar() {
     if (bar) return bar;
     bar = document.createElement('div');
-    bar.className = 'yr-bar';
+    bar.className = 'yr-install-bar';
     bar.setAttribute('role', 'status');
     bar.innerHTML = '<span data-yr-text></span><button type="button" data-yr-install hidden>ثبّت التطبيق</button>';
-    var main = document.querySelector('main') || document.body;
-    main.insertBefore(bar, main.firstChild);
+    /* على صفحة يوم من مسار السبعة أيام، البلوك بيتحط بعد التدريب مش قبله:
+       عرض التثبيت ميقفش بين الزائر وأول عبارة. */
+    var drill = document.querySelector('.day-drill');
+    if (drill && drill.parentNode) drill.parentNode.insertBefore(bar, drill.nextSibling);
+    else {
+      var main = document.querySelector('main') || document.body;
+      main.insertBefore(bar, main.firstChild);
+    }
     barText = bar.querySelector('[data-yr-text]');
     barBtn = bar.querySelector('[data-yr-install]');
     barBtn.addEventListener('click', function () {
@@ -62,7 +68,7 @@
     buildBar();
     var off = !navigator.onLine;
     bar.dataset.show = '1';
-    bar.classList.toggle('yr-bar--off', off);
+    bar.classList.toggle('yr-install-bar--off', off);
     barText.textContent = off
       ? 'إنت من غير نت. الدروس اللي فتحتها قبل كده شغالة، والصوت محفوظ.'
       : 'التطبيق بيشتغل من غير نت بعد أول زيارة.';
