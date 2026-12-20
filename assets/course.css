@@ -1,0 +1,24 @@
+/* يلا روسي — تقدّم الكورس والكروت. مفيش اعتماديات. */
+.yr-bar{display:none;align-items:center;gap:.6rem;justify-content:space-between;flex-wrap:wrap;
+  padding:.55rem .9rem;margin:0 auto 1rem;max-width:64rem;border-radius:.7rem;font-size:.95rem;
+  background:#141a26;border:1px solid #26303f;color:#dfe6f0}
+.yr-bar[data-show="1"]{display:flex}
+.yr-bar button{font:inherit;background:#a63d2a;color:#fff;border:0;border-radius:.5rem;padding:.35rem .8rem;cursor:pointer}
+.yr-bar--off{background:#2a1d14;border-color:#4a3320;color:#f0d9c0}
+.yr-progress{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:.2rem 0 1rem}
+.yr-progress__track{flex:1 1 12rem;height:.55rem;background:#1b2230;border-radius:99px;overflow:hidden;min-width:8rem}
+.yr-progress__fill{height:100%;background:linear-gradient(90deg,#a63d2a,#d4713a);width:0}
+.yr-progress__txt{font-size:.9rem;color:#9fb0c6;white-space:nowrap}
+.yr-done{font:inherit;background:#1d3a2a;color:#bdf0d0;border:1px solid #2f5a41;border-radius:.55rem;
+  padding:.45rem .9rem;cursor:pointer}
+.yr-done[data-done="1"]{background:#2f5a41;color:#eafff2}
+.yr-cards{display:grid;gap:.8rem;margin-top:.6rem}
+.yr-card{background:#141a26;border:1px solid #26303f;border-radius:.8rem;padding:1rem;text-align:center}
+.yr-card__ru{font-size:1.35rem;margin:.2rem 0 .5rem;direction:ltr}
+.yr-card__ans{display:none;margin-top:.6rem;font-size:1.05rem;color:#cfe0f0}
+.yr-card[data-open="1"] .yr-card__ans{display:block}
+.yr-card__acts{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;margin-top:.8rem}
+.yr-card__acts button{font:inherit;border-radius:.5rem;padding:.4rem .9rem;cursor:pointer;border:1px solid #33405a;background:#1b2230;color:#dfe6f0}
+.yr-card__acts button[data-k="good"]{background:#1d3a2a;border-color:#2f5a41;color:#bdf0d0}
+.yr-card__acts button[data-k="again"]{background:#3a1d1d;border-color:#5a2f2f;color:#f0bdbd}
+.yr-empty{color:#9fb0c6;font-size:.95rem}
