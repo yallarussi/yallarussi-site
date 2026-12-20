@@ -63,10 +63,35 @@ jobs:
           print('tree ok')
           PY
 
+      - name: Build the staging directory
+        # A copy, never a move: the working tree stays exactly as committed.
+        # The Pages uploader ignores .assetsignore (measured 2026-12-20: 5866 files
+        # uploaded, including .github/ and README.md), so the repo's internal paths
+        # are left out of the directory that gets uploaded at all.
+        run: |
+          set -e
+          rm -rf dist && mkdir dist
+          tar -c --exclude=./.git --exclude=./dist --exclude=./docs --exclude=./scripts \
+                  --exclude=./.github --exclude=./README.md --exclude=./.assetsignore \
+                  --exclude=./.gitignore . | tar -x -C dist
+          for p in docs scripts .github README.md .assetsignore .gitignore .git; do
+            if [ -e "dist/$p" ]; then
+              echo "refusing to publish: $p is in the staging directory"
+              exit 1
+            fi
+          done
+          for p in index.html _headers _redirects _worker.js data/phrases.json sitemap.xml; do
+            if [ ! -e "dist/$p" ]; then
+              echo "refusing to publish: $p is missing from the staging directory"
+              exit 1
+            fi
+          done
+          echo "files to upload: $(find dist -type f | wc -l)"
+
       - name: Publish to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: 8c551e84b4d76e31e0f0634dee2ad4a7
-          command: pages deploy . --project-name=rossi-lel-shoghl --branch=main
+          command: pages deploy dist --project-name=rossi-lel-shoghl --branch=main
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
