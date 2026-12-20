@@ -24,6 +24,14 @@
 
   function today() { return Math.floor(Date.now() / DAY); }
 
+  /* مسار الكورس على الموقع: /من-الصفر-إلى-المحادثة والدرس-1 … الدرس-14.
+     بنشتقّه من العنوان الحالي بدل ما نفترضه، عشان يشتغل من الفهرس ومن الدرس. */
+  function courseBase() {
+    var p = location.pathname.replace(/\/+$/, '');
+    return p.replace(/\/الدرس-\d+$/, '');
+  }
+  function lessonUrl(n) { return courseBase() + '/الدرس-' + n; }
+
   /* ---------- service worker ---------- */
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
@@ -132,8 +140,8 @@
     box.className = 'box';
     var resume = '';
     var lastNo = (S.last && S.last.n >= 1 && S.last.n <= 14) ? S.last.n : 0;
-    if (lastNo) resume = '<p>وقفت عند <b>الدرس ' + lastNo + '</b>. <a href="lesson-' + (lastNo < 10 ? '0' + lastNo : lastNo) + '.html">كمّل من هنا</a></p>';
-    else resume = '<p>لسه ما بدأتش. <a href="lesson-01.html">ابدأ من الدرس ١</a></p>';
+    if (lastNo) resume = '<p>وقفت عند <b>الدرس ' + lastNo + '</b>. <a href="' + lessonUrl(lastNo) + '">كمّل من هنا</a></p>';
+    else resume = '<p>لسه ما بدأتش. <a href="' + lessonUrl(1) + '">ابدأ من الدرس ١</a></p>';
     var line = n ? ('خلصت ' + n + ' من ١٤ درس') : 'التقدّم بيتسجّل هنا أول ما تخلّص درس';
     box.innerHTML = '<h2>تقدّمك</h2>' +
       '<div class="yr-progress"><div class="yr-progress__track"><div class="yr-progress__fill" style="width:' + Math.round(100 * n / 14) + '%"></div></div>' +
