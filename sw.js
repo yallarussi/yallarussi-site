@@ -4,7 +4,7 @@
    - ملفات الواجهة والخطوط: قديم-مع-تجديد في الخلفية.
    لا يلمس أي طلب بره الموقع (الإعلانات والتحليلات بتعدي زي ما هي).
 */
-var VERSION = 'yr-v1.0.2';
+var VERSION = 'yr-v1.0.3';
 var CORE = 'yr-core-' + VERSION;
 var PAGES = 'yr-pages-' + VERSION;
 var ASSETS = 'yr-assets-' + VERSION;
@@ -26,7 +26,10 @@ var CORE_FILES = [
   '/icons/icon-192.png',
   '/icons/icon-512.png',
   '/data/phrases.json',
-  '/data/packs.json'
+  '/data/packs.json',
+  '/data/search-index.json',
+  '/assets/search.js',
+  '/assets/search.css'
 ];
 
 self.addEventListener('install', function (e) {
