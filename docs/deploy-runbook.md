@@ -1,0 +1,36 @@
+# Deploy runbook — yallarussi.com
+
+## The one way it deploys
+
+Push to `main` on github.com/yallarussi/yallarussi-site. `.github/workflows/deploy.yml`
+runs `wrangler pages deploy . --project-name=rossi-lel-shoghl --branch=main` on
+account `8c551e84b4d76e31e0f0634dee2ad4a7`. Nothing is uploaded by hand, and an
+ad-hoc upload must never be used: on 2026-12-20 four ad-hoc uploads replaced the
+repo's deployment, shipped a directory-style tree that turned every URL into a
+308 with a trailing slash, and dropped `/data/*` and all seven sitemaps.
+
+A push that fails the validation step never reaches wrangler, so no new
+deployment is created and production keeps serving the previous one. Uploads are
+atomic: a deployment only goes live once every asset has uploaded.
+
+## Cache
+
+- HTML: `max-age=0, must-revalidate`. A deploy that changes only HTML needs no purge.
+- `/audio/*`, `/assets/*`, `/og.png`: `max-age=604800` (seven days). A deploy that
+  changes any of them must purge those exact paths on zone
+  `6b74eef29a2a5b037eb82ba0ceed5944`, using the vault entry
+  "Cloudflare API token - cache purge" (Cache Purge only, all zones).
+- `/data/*`: `max-age=14400`.
+- `cf-cache-status: DYNAMIC` on an HTML page is the shape, not a failed purge.
+
+## Known gaps
+
+- **`/sw.js` does not obey `_headers`.** The file asks for `no-cache` and the edge
+  answers `max-age=14400` (the zone's browser TTL) for every other path tested
+  `_headers` wins, so this is specific to the service-worker script. The
+  registration now passes `updateViaCache: 'none'`, so browsers bypass the HTTP
+  cache when they check the script; the header itself can only be fixed with a
+  zone Cache Rule that bypasses cache for `/sw.js`, which needs zone edit.
+- **No `ads.txt`.** None exists and nothing references one. Add it at launch of
+  any ad network that requires it, served as `text/plain` from the root, with the
+  publisher line that network gives us.
