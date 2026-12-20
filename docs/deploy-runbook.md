@@ -29,6 +29,29 @@ either — the deploy succeeds and the paths keep answering `200`, while `301`
 rules in the same file work fine. `_worker.js` answers 404 for them as a second
 line of defence, and `scripts/check_site.py` fails if any of them ever answers.
 
+## Sitemaps: what prevents and what only reports
+
+Two checks, and they are not the same kind of thing.
+
+- **The tree check prevents.** It runs before wrangler, over the committed tree: every
+  sitemap named in `robots.txt` exists and carries at least one URL, every
+  `sitemap*.xml` in the tree is either named in `robots.txt` or on an explicit
+  unlisted list that records why it is exempt, and every URL in every sitemap maps
+  to a file. A bad sitemap never reaches the upload. (2026-12-20: 8 sitemaps,
+  5,748 URLs. Before this it read only `sitemap.xml`, so a page that was never
+  listed — or a sitemap that was advertised and empty — passed silently.)
+- **The live check only reports.** `scripts/check_sitemaps.py` runs after the
+  publish, because it verifies what is actually served: it fetches `robots.txt`,
+  follows each sitemap it names, fails on any that is empty or not 200, then
+  requests every URL without following redirects, so a 301 counts as a failure.
+  A failure here turns the run red *after* the deploy is live. It is a monitor,
+  not a guard, and calling it a guard would be the same mistake the checks above
+  were built to stop.
+
+The unlisted list is the part of either check that can quietly undo it, so every
+entry carries its reason in the code. Today it holds one: `sitemap-en.xml`, whose
+URLs are all already in `sitemap.xml` and which exists for Search Console.
+
 ## Cache
 
 - HTML: `max-age=0, must-revalidate`. A deploy that changes only HTML needs no purge.
