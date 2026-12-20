@@ -23,6 +23,9 @@
     fetch('/data/translit-phrases.json').then(function (r) { return r.json(); })
       .then(function (d) { DICT_PHRASES = d || null; }).catch(function () { DICT_PHRASES = null; });
     /* إضافات المحرر: ملف ثابت، البناء مش بيعيد توليده */
+    fetch('/data/phrases-audio.json').then(function (r) { return r.json(); })
+      .then(function (d) { AUDIO_IDS = {}; (d.ids || []).forEach(function (i) { AUDIO_IDS[i] = 1; }); })
+      .catch(function () { AUDIO_IDS = {}; });
     fetch('/data/translit-extra.json').then(function (r) { return r.json(); })
       .then(function (d) { EXTRA = d || null; }).catch(function () { EXTRA = null; });
   }
@@ -174,6 +177,7 @@
   var DATA = null, loading = null;
   var INDEX = null;
   var audioEl = new Audio();
+  var AUDIO_IDS = null;   /* ids that have a recording; filled from /data/phrases-audio.json */
   audioEl.preload = 'none';
   var ruVoice = null;
 
@@ -319,7 +323,7 @@
     hits.forEach(function (h) {
       var p = DATA.phrases[h.i];
       html += '<li class="yr-hit">' +
-        '<button class="yr-play" type="button" data-audio="/audio/' + esc(p[0]) + '.mp3" aria-label="اسمع التسجيل">' + playSvg() + '</button>' +
+        (AUDIO_IDS && AUDIO_IDS[p[0]] ? '<button class="yr-play" type="button" data-audio="/audio/' + esc(p[0]) + '.mp3" aria-label="اسمع التسجيل">' + playSvg() + '</button>' : '') +
         '<div><p class="yr-hit__ru">' + esc(p[1]) + '</p>' +
         (p[2] ? '<p class="yr-hit__tr">' + esc(p[2]) + '</p>' : '') +
         (p[3] ? '<p class="yr-hit__mean">' + esc(p[3]) + '</p>' : '') +
