@@ -47,14 +47,8 @@
     bar.className = 'yr-install-bar';
     bar.setAttribute('role', 'status');
     bar.innerHTML = '<span data-yr-text></span><button type="button" data-yr-install hidden>ثبّت التطبيق</button>';
-    /* على صفحة يوم من مسار السبعة أيام، البلوك بيتحط بعد التدريب مش قبله:
-       عرض التثبيت ميقفش بين الزائر وأول عبارة. */
-    var drill = document.querySelector('.day-drill');
-    if (drill && drill.parentNode) drill.parentNode.insertBefore(bar, drill.nextSibling);
-    else {
-      var main = document.querySelector('main') || document.body;
-      main.insertBefore(bar, main.firstChild);
-    }
+    var main = document.querySelector('main') || document.body;
+    main.insertBefore(bar, main.firstChild);
     barText = bar.querySelector('[data-yr-text]');
     barBtn = bar.querySelector('[data-yr-install]');
     barBtn.addEventListener('click', function () {

@@ -102,7 +102,7 @@
 
   function load() {
     if (DAY) {
-      data = DAY.map(function (x) { return { ar: x.ar, ru: x.ru, tr: x.tr, page: '__day', url: x.url || '' }; });
+      data = DAY.map(function (x) { return { id: x.id || null, ar: x.ar, ru: x.ru, tr: x.tr, audio: x.audio || null, page: '__day', url: x.url || '' }; });
       data.forEach(function (e) { (byPage[e.page] = byPage[e.page] || []).push(e); });
       start();
       return;
@@ -161,6 +161,9 @@
       });
       wrongSections[q.e.page] = (wrongSections[q.e.page] || 0) + 1;
     } else right++;
+    try {
+      window.dispatchEvent(new CustomEvent('yr:answer', { detail: { id: q.e.id || null, right: ok, ru: q.e.ru, ar: q.e.ar, tr: q.e.tr, audio: q.e.audio || null } }));
+    } catch (e) {}
 
     var after = body.querySelector('.yr-q-after');
     after.innerHTML =
@@ -194,6 +197,9 @@
     panel.querySelector('.yr-q-count').textContent = 'النتيجة';
     body.querySelector('.yr-q-again').addEventListener('click', start);
     try { localStorage.setItem(KEY, JSON.stringify({ score: right, total: qs.length, ts: Date.now() })); } catch (e) {}
+    if (DAY) {
+      try { window.dispatchEvent(new CustomEvent('yr:daydone', { detail: { day: window.YR_DAY_NUM || null, score: right, total: qs.length } })); } catch (e) {}
+    }
   }
 
   function esc(s) { return (s || '').toString().replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }

@@ -4,7 +4,7 @@
    - ملفات الواجهة والخطوط: قديم-مع-تجديد في الخلفية.
    لا يلمس أي طلب بره الموقع (الإعلانات والتحليلات بتعدي زي ما هي).
 */
-var VERSION = 'yr-v1.0.6';
+var VERSION = 'yr-v1.0.9';
 var CORE = 'yr-core-' + VERSION;
 var PAGES = 'yr-pages-' + VERSION;
 var ASSETS = 'yr-assets-' + VERSION;
@@ -33,6 +33,8 @@ var CORE_FILES = [
   '/assets/quiz.js',
   '/assets/quiz.css',
   '/assets/path.css',
+  '/assets/progress.css',
+  '/assets/progress.js',
   '/7-days',
   '/7-days/day-1',
   '/7-days/day-2',
