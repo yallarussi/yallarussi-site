@@ -120,8 +120,11 @@ jobs:
         # workers down with it. The daily sweep runs separately with --full.
         run: python3 scripts/check_sitemaps.py
 
-      - name: Check the library index and cards against the rendered pages
-        run: python3 scripts/gate_index_cards.py dist
+      - name: Check every index page has an id on every phrase
+        run: python3 scripts/gate_pages.py dist
+
+      - name: Check the index matches the rendered pages section by section
+        run: python3 scripts/check-index.py data/search-index.json --dir dist
 
       - name: Check every asset path resolves from the page it is on
         run: python3 scripts/check_asset_paths.py dist
