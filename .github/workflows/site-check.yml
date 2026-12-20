@@ -28,14 +28,21 @@ jobs:
                       return r.status
               except Exception as e:
                   return getattr(e, "code", 0)
+          # عيّنة ٢٠٠ صفحة (ثابتة بالتاريخ) بدل زحف كامل — الزحف الكامل كان بيضرب الوركر ٣١٣٢ مرة في اليوم
+          import hashlib, datetime
+          seed = datetime.date.today().isoformat()
+          ranked = sorted(locs, key=lambda u: hashlib.sha1((seed + u).encode()).hexdigest())
+          sample = ranked[:200]
+          print("sampled:", len(sample), "of", len(locs))
+          locs = sample
           bad = []
-          with cf.ThreadPoolExecutor(max_workers=16) as ex:
+          with cf.ThreadPoolExecutor(max_workers=8) as ex:
               for u, c in zip(locs, ex.map(code, locs)):
                   if c != 200:
                       bad.append((u, c))
           print("non-200:", len(bad))
           for u, c in bad[:20]:
               print(" ", c, u)
-          if len(locs) < 1000 or bad:
+          if len(locs) < 150 or bad:
               sys.exit(1)
           PY

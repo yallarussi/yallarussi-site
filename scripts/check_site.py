@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Daily check of the live site: every sitemap URL must answer 200."""
 import concurrent.futures as cf
-import sys
+import hashlib, datetime, os, sys
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -27,6 +27,16 @@ def status(url):
         return getattr(e, "code", 0)
 
 
+SAMPLE = 200
+
+
+def sample(urls):
+    """عيّنة ٢٠٠ ثابتة بالتاريخ بدل زحف كامل."""
+    seed = datetime.date.today().isoformat()
+    ranked = sorted(urls, key=lambda u: hashlib.sha1((seed + u).encode()).hexdigest())
+    return ranked[:SAMPLE]
+
+
 def main():
     code, body = fetch(BASE + "/sitemap.xml")
     if code != 200:
@@ -34,10 +44,13 @@ def main():
         return 1
     locs = [e.text for e in ET.fromstring(body).iter() if e.tag.endswith("loc")]
     print("sitemap urls:", len(locs))
+    full = "--full" in sys.argv
+    targets = locs if full else sample(locs)
+    print("checking:", len(targets), "(full)" if full else "(sample)")
 
     bad = []
-    with cf.ThreadPoolExecutor(max_workers=16) as ex:
-        for url, st in zip(locs, ex.map(status, locs)):
+    with cf.ThreadPoolExecutor(max_workers=8) as ex:
+        for url, st in zip(targets, ex.map(status, targets)):
             if st != 200:
                 bad.append((url, st))
 

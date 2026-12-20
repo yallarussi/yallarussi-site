@@ -1,3 +1,11 @@
+
+# ملفات الريبو الداخلية ممنوعة على الدومين — التسريبات دي كانت بتتخدم من نشر قديم
+/README.md /404.html 404
+/.assetsignore /404.html 404
+/.gitignore /404.html 404
+/scripts/* /404.html 404
+/docs/* /404.html 404
+/.github/* /404.html 404
 /en/how-to-say-hello-formal-in-russian /en/how-to-say-hello-in-russian 301
 /tr/rusca-merhaba-nasil-denir /tr/rusca-merhaba-resmi-nasil-denir 301
 /أسماء /الأسماء-الروسية 301
