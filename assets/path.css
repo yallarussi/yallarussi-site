@@ -1,0 +1,41 @@
+/* ============================================================
+   مسار السبعة أيام — ستايل مستقل، خفيف، للموبايل الأول
+   ============================================================ */
+.path-hero{padding:6px 0 2px}
+.path-hero h1{font-size:clamp(1.5rem,6vw,2.4rem);line-height:1.3;margin:.2rem 0 .6rem}
+.path-hero p{color:var(--ink-2);line-height:1.85;margin:0 0 14px;max-width:34rem}
+.path-cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:26rem;
+  padding:15px 20px;border-radius:14px;background:var(--accent,#a63d2a);color:#fff;font-weight:700;
+  font-size:1.02rem;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.path-cta:hover{filter:brightness(1.06)}
+.path-cta--ghost{background:transparent;color:var(--ink,#e9e6e1);border:1px solid var(--line,#3a3a3a);font-weight:600}
+.path-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.day-card{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;
+  padding:14px 14px;border:1px solid var(--line,#333);border-radius:14px;text-decoration:none;color:inherit}
+.day-card:hover{border-color:var(--accent,#a63d2a)}
+.day-card__n{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;
+  background:rgba(166,61,42,.14);color:var(--accent,#e0785f);font-weight:700;font-size:1.05rem}
+.day-card__t{font-weight:700;font-size:1rem;line-height:1.45;margin:0 0 3px}
+.day-card__m{color:var(--ink-2,#a9a49c);font-size:.86rem;line-height:1.6;margin:0}
+.day-card__meta{color:var(--ink-2,#a9a49c);font-size:.78rem;margin:5px 0 0}
+
+/* صفحة اليوم */
+.day-head{padding:4px 0 0}
+.day-head h1{font-size:clamp(1.3rem,5.4vw,2rem);line-height:1.35;margin:.15rem 0 .5rem}
+.day-head p{color:var(--ink-2,#a9a49c);line-height:1.8;margin:0 0 10px}
+.day-phrases{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.day-phrase{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center;
+  padding:10px 12px;border:1px solid var(--line,#333);border-radius:12px}
+.day-phrase__ru{font-size:1rem;font-weight:600;line-height:1.45;margin:0;direction:ltr;text-align:right}
+.day-phrase__tr{font-size:.8rem;color:var(--ink-2,#a9a49c);margin:2px 0 0;line-height:1.5}
+.day-phrase__ar{font-size:.86rem;color:var(--ink-2,#a9a49c);margin:2px 0 0;line-height:1.5}
+.day-phrase .play{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(166,61,42,.16);color:var(--accent,#e0785f);border:0;cursor:pointer}
+.day-phrase .play svg{width:18px;height:18px}
+.day-drill{margin:18px 0 0;padding:16px;border:1px solid var(--line,#333);border-radius:14px}
+.day-drill h2{font-size:1.02rem;margin:0 0 6px}
+.day-drill p{color:var(--ink-2,#a9a49c);font-size:.88rem;line-height:1.7;margin:0 0 12px}
+.day-nav{display:flex;gap:10px;justify-content:space-between;margin:22px 0 8px}
+.day-nav a{font-size:.86rem;color:var(--ink-2,#a9a49c);text-decoration:none}
+.day-nav a:hover{color:var(--accent,#e0785f)}
+@media (max-width:420px){.day-card{grid-template-columns:38px 1fr}.day-card__n{width:38px;height:38px}}

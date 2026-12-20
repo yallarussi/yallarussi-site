@@ -3,6 +3,8 @@
 (function () {
   'use strict';
   var IDX = '/data/search-index.json';
+  /* تدريب اليوم: الصفحة بتحطّ عباراتها بنفسها، فالاختبار يشتغل منها بدل الفهرس — ومحتاجش نت خالص */
+  var DAY = (window.YR_DAY_PHRASES && window.YR_DAY_PHRASES.length >= 4) ? window.YR_DAY_PHRASES : null;
   var KEY = 'yr.quiz.v1';
   var TOTAL = 10;
   /* ترتيب الأقسام من الأسهل للأصعب — الوزن بيقل كل ما نبعد */
@@ -56,13 +58,20 @@
   var btn, panel, body, openedOnce = false;
   function build() {
     var host = document.querySelector('.site-header__in') || document.querySelector('header') || document.body;
-    btn = document.createElement('button');
-    btn.type = 'button'; btn.className = 'yr-q-btn';
-    btn.innerHTML = '<span aria-hidden="true">✓</span><span>اختبار سريع</span>';
-    btn.addEventListener('click', open);
-    host.appendChild(btn);
+    var given = document.querySelector('[data-yr-quiz-open]');
+    if (!given && window.YR_QUIZ_NO_FAB) { btn = null; }
+    else if (given) {
+      btn = given;
+      btn.addEventListener('click', open);
+    } else {
+      btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'yr-q-btn';
+      btn.innerHTML = '<span aria-hidden="true">✓</span><span>اختبار سريع</span>';
+      btn.addEventListener('click', open);
+      host.appendChild(btn);
+    }
     var mq = window.matchMedia('(max-width:640px)');
-    function place() { var w = mq.matches ? document.body : host; if (btn.parentNode !== w) w.appendChild(btn); }
+    function place() { if (!btn) return; var w = mq.matches ? document.body : host; if (btn.parentNode !== w) w.appendChild(btn); }
     place();
     if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
 
@@ -89,6 +98,12 @@
   function close() { panel.hidden = true; document.body.classList.remove('yr-q-lock'); if (btn) btn.focus(); }
 
   function load() {
+    if (DAY) {
+      data = DAY.map(function (x) { return { ar: x.ar, ru: x.ru, tr: x.tr, page: '__day', url: x.url || '' }; });
+      data.forEach(function (e) { (byPage[e.page] = byPage[e.page] || []).push(e); });
+      start();
+      return;
+    }
     return fetch(IDX, { credentials: 'same-origin' })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) {
@@ -165,10 +180,12 @@
     else if (right >= 7) line = 'كويس. ';
     else if (right >= 4) line = 'مقبول، ومحتاج مراجعة. ';
     else line = 'لسه في البداية، وده طبيعي. ';
+    if (DAY) line = right >= 9 ? 'ممتاز — اليوم ده خلص. ' : (right >= 7 ? 'كويس، ومراجعة سريعة وهيبقى تمام. ' : (right >= 4 ? 'مقبول، وراجع العبارات تاني قبل اليوم اللي بعده. ' : 'لسه في البداية، وده طبيعي — راجع العبارات العشرة تاني. '));
     var sec = worst ? (secTitle[worst] || dec(worst)) : null;
+    if (DAY) { worst = window.YR_DAY_LINK || null; sec = window.YR_DAY_TITLE || 'عبارات النهاردة'; }
     var html = '<div class="yr-q-end"><p class="yr-q-score">' + ar(right) + ' من ' + ar(qs.length) + '</p>' +
-      '<p class="yr-q-note">' + line + (sec ? 'أكتر غلط كان في قسم «' + esc(sec) + '».' : '') + '</p>' +
-      (worst ? '<a class="yr-q-link yr-q-link--sec" href="' + worst + '">راجع قسم «' + esc(sec) + '»</a>' : '') +
+      '<p class="yr-q-note">' + line + (!DAY && sec ? 'أكتر غلط كان في قسم «' + esc(sec) + '».' : '') + '</p>' +
+      (worst ? '<a class="yr-q-link yr-q-link--sec" href="' + worst + '">' + (DAY ? 'راجع عبارات اليوم' : 'راجع قسم «' + esc(sec) + '»') + '</a>' : '') +
       '<button type="button" class="yr-q-next yr-q-again">جرّب تاني</button></div>';
     body.innerHTML = html;
     panel.querySelector('.yr-q-count').textContent = 'النتيجة';
