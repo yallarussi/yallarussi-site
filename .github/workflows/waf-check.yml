@@ -1,0 +1,35 @@
+name: waf-check
+
+# مؤقت: بيتأكد إن التوكن اللي بينشر عنده صلاحية WAF على الزون.
+# بيطبع كود الاستجابة بس — التوكن مش بيطلع في أي مخرَج.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read the WAF entrypoint ruleset
+        run: |
+          set -e
+          Z=6b74eef29a2a5b037eb82ba0ceed5944
+          code=$(curl -s -o /tmp/r.json -w '%{http_code}' \
+            "https://api.cloudflare.com/client/v4/zones/$Z/rulesets/phases/http_request_firewall_custom/entrypoint" \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN")
+          echo "ruleset GET status: $code"
+          python3 - <<'PY'
+          import json
+          try:
+              d=json.load(open('/tmp/r.json'))
+              print('success:', d.get('success'))
+              print('errors:', json.dumps(d.get('errors'))[:300])
+              r=d.get('result') or {}
+              print('rules:', len(r.get('rules') or []))
+          except Exception as e:
+              print('unparsable:', e)
+          PY
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
