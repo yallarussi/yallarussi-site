@@ -399,7 +399,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .tabbar {
   position: fixed; inset-inline: 0; bottom: 0; z-index: 70;
   height: var(--tabbar-h);
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  display: grid; grid-template-columns: repeat(4, 1fr);
   background: rgba(14,18,26,.96);
   backdrop-filter: saturate(150%) blur(14px);
   border-top: 1px solid var(--line);
