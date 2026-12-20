@@ -6,7 +6,7 @@
 (function () {
   "use strict";
   var KEY = 'yr.progress.v1';
-  var TOTAL = 7;
+  var TOTAL = (window.YR_PATH_TOTAL && parseInt(window.YR_PATH_TOTAL, 10)) || 7;
 
   function read() {
     try {
@@ -73,7 +73,7 @@
     var box = el('div', 'yr-prog');
     var left = el('div');
     var t = el('p', 'yr-prog__t');
-    t.textContent = n >= TOTAL ? 'خلصت السبعة أيام كلهم' : ('إنت في اليوم ' + AR(nd));
+    t.textContent = n >= TOTAL ? 'خلّصت المسار كله' : ('إنت في اليوم ' + AR(nd));
     var m = el('p', 'yr-prog__m');
     m.textContent = n >= TOTAL ? ('خلّصت ' + AR(n) + ' من ' + AR(TOTAL)) : ('خلّصت ' + AR(n) + ' من ' + AR(TOTAL) + ' — فاضلك ' + AR(TOTAL - n));
     left.appendChild(t); left.appendChild(m);
