@@ -14,7 +14,7 @@
     'الروسية-للتسوق','الروسية-للطبيب-والصيدلية','الروسية-للطوارئ-والشرطة','الروسية-لمقابلة-الشغل',
     'الروسية-لما-تحصل-مشكلة','الروسية-للسكن-والإيجار','الروسية-للموبايل-والإنترنت',
     'الروسية-للفيزا-والوصول','الروسية-في-الجامعة','قواعد-الروسي-الأساسية'];
-  var data = null, byPage = {}, secTitle = {}, loading = null;
+  var data = null, ALL = null, byPage = {}, secTitle = {}, loading = null;
   var qs = [], qi = 0, right = 0, wrongSections = {};
 
   /* الموقع بيستخدم أرقام عربية-هندية (١٤، ٣٠) — الاختبار يمشي على نفس القاعدة */
@@ -94,7 +94,7 @@
   function open() {
     if (!panel) build();
     panel.hidden = false; document.body.classList.add('yr-q-lock');
-    if (data) { start(); return; }
+    if (data) { applySection(); start(); return; }
     body.innerHTML = '<p class="yr-q-note">بيجهّز الأسئلة…</p>';
     if (!loading) loading = load();
   }
@@ -117,12 +117,28 @@
           return { ar: e[0], ru: e[1], tr: e[2], page: pages[e[3]], url: pages[e[3]] + '#' + e[4] };
         });
         data.forEach(function (e) { (byPage[e.page] = byPage[e.page] || []).push(e); });
+        ALL = data.slice();
+        applySection();
         start();
       })
       .catch(function () {
         body.innerHTML = '<p class="yr-q-note">الاختبار محتاج يحمّل الأسئلة مرة واحدة، وإنت مش متصل دلوقتي. ' +
           'جرّب تاني أول ما النت يرجع — وبعد كده هيشتغل من غير نت.</p>';
       });
+  }
+
+  /* المكتبة: نفس الاختبار بس مقفول على قسم واحد */
+  function applySection() {
+    var want = window.YR_SECTION || null;
+    if (!ALL) return;
+    if (!want) { data = ALL.slice(); }
+    else {
+      var w = dec(want);
+      data = ALL.filter(function (e) { return dec(e.page) === w; });
+      if (data.length < 4) data = ALL.slice();     /* قسم صغير أوي: ارجع للكل بدل ما تطلع أسئلة ناقصة */
+    }
+    byPage = {};
+    data.forEach(function (e) { (byPage[e.page] = byPage[e.page] || []).push(e); });
   }
 
   function start() {
@@ -203,6 +219,15 @@
   }
 
   function esc(s) { return (s || '').toString().replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
+
+  /* المكتبة بتنادي openSection بمسار القسم */
+  window.YRQuiz = {
+    openSection: function (path) {
+      window.YR_SECTION = path || null;
+      if (panel && !panel.hidden && data) { applySection(); start(); return; }
+      open();
+    }
+  };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
   else build();

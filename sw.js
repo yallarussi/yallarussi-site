@@ -4,7 +4,7 @@
    - ملفات الواجهة والخطوط: قديم-مع-تجديد في الخلفية.
    لا يلمس أي طلب بره الموقع (الإعلانات والتحليلات بتعدي زي ما هي).
 */
-var VERSION = 'yr-v1.0.12';
+var VERSION = 'yr-v1.0.13';
 var CORE = 'yr-core-' + VERSION;
 var PAGES = 'yr-pages-' + VERSION;
 var ASSETS = 'yr-assets-' + VERSION;
@@ -45,7 +45,9 @@ var CORE_FILES = [
   '/7-days/day-7',
   '/7-days/day-8',
   '/7-days/day-9',
-  '/7-days/day-10'
+  '/7-days/day-10',
+  '/library',
+  '/assets/library.css'
 ];
 
 self.addEventListener('install', function (e) {
