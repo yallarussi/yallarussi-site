@@ -5,6 +5,9 @@
   var IDX = '/data/search-index.json';
   /* تدريب اليوم: الصفحة بتحطّ عباراتها بنفسها، فالاختبار يشتغل منها بدل الفهرس — ومحتاجش نت خالص */
   var DAY = (window.YR_DAY_PHRASES && window.YR_DAY_PHRASES.length >= 4) ? window.YR_DAY_PHRASES : null;
+  /* وضع السمع: الصوت هو السؤال، والنص الروسي مخفي لحد الإجابة */
+  var LISTEN = window.YR_LISTEN === true;
+  var AMAP = null, APLAYER = null;
   var KEY = 'yr.quiz.v1';
   var TOTAL = 10;
   /* ترتيب الأقسام من الأسهل للأصعب — الوزن بيقل كل ما نبعد */
@@ -47,7 +50,7 @@
       if (siblings.length < 3) continue;
       used[e.ru] = 1;
       var opts = shuffle(siblings.slice()).slice(0, 3);
-      var dir = out.length % 2 === 0 ? 'ar2ru' : 'ru2ar';
+      var dir = LISTEN ? 'ru2ar' : (out.length % 2 === 0 ? 'ar2ru' : 'ru2ar');
       var all = shuffle([e].concat(opts));
       out.push({ e: e, dir: dir, options: all, answer: e.ru });
     }
@@ -107,14 +110,17 @@
       start();
       return;
     }
-    return fetch(IDX, { credentials: 'same-origin' })
+    var pre = LISTEN && !AMAP
+      ? fetch('/data/audio-map.json', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : {}; }).then(function (m) { AMAP = m || {}; }).catch(function () { AMAP = {}; })
+      : Promise.resolve();
+    return pre.then(function () { return fetch(IDX, { credentials: 'same-origin' }); })
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) {
         var pages = j.p || [];
         /* s = [عنوان طويل، عنوان قصير، المسار] — المسار هو العنصر التالت */
         (j.s || []).forEach(function (x, i) { if (pages[i]) secTitle[pages[i]] = x[1] || x[0]; });
         data = j.e.filter(function (e) { return e[0] && e[1]; }).map(function (e) {
-          return { ar: e[0], ru: e[1], tr: e[2], page: pages[e[3]], url: pages[e[3]] + '#' + e[4] };
+          return { id: e[4], ar: e[0], ru: e[1], tr: e[2], page: pages[e[3]], url: pages[e[3]] + '#' + e[4] };
         });
         data.forEach(function (e) { (byPage[e.page] = byPage[e.page] || []).push(e); });
         ALL = data.slice();
@@ -150,9 +156,18 @@
   function render() {
     var q = qs[qi];
     panel.querySelector('.yr-q-count').textContent = 'سؤال ' + ar(qi + 1) + ' من ' + ar(qs.length);
-    var prompt = q.dir === 'ar2ru'
-      ? '<p class="yr-q-ask">إيه الروسي بتاع:</p><p class="yr-q-ar" lang="ar">' + esc(q.e.ar) + '</p>'
-      : '<p class="yr-q-ask">إيه معنى:</p><p class="yr-q-ru" lang="ru" dir="ltr">' + esc(q.e.ru) + '</p>';
+    var prompt;
+    if (LISTEN) {
+      /* مفيش نص روسي هنا — الصوت هو السؤال */
+      prompt = '<p class="yr-q-ask">اسمع العبارة واختار معناها:</p>' +
+        '<button type="button" class="yr-q-listen" aria-label="اسمع العبارة تاني">' +
+        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>' +
+        '<span>اسمع تاني</span></button>';
+    } else {
+      prompt = q.dir === 'ar2ru'
+        ? '<p class="yr-q-ask">إيه الروسي بتاع:</p><p class="yr-q-ar" lang="ar">' + esc(q.e.ar) + '</p>'
+        : '<p class="yr-q-ask">إيه معنى:</p><p class="yr-q-ru" lang="ru" dir="ltr">' + esc(q.e.ru) + '</p>';
+    }
     body.innerHTML = prompt + '<div class="yr-q-opts"></div><div class="yr-q-after"></div>';
     var opts = body.querySelector('.yr-q-opts');
     q.options.forEach(function (o) {
@@ -163,6 +178,31 @@
       b.addEventListener('click', function () { answer(o, b); });
       opts.appendChild(b);
     });
+    if (LISTEN) {
+      var lp = body.querySelector('.yr-q-listen');
+      if (lp) lp.addEventListener('click', function () { playQ(q); });
+      playQ(q);
+    }
+  }
+
+  /* تشغيل صوت العبارة — بيتشغّل لوحده أول ما السؤال يظهر، والإعادة بلا حد */
+  function playQ(q) {
+    var url = audioFor(q.e);
+    if (!url) return;
+    try {
+      if (!APLAYER) APLAYER = new Audio();
+      APLAYER.pause();
+      APLAYER.currentTime = 0;
+      APLAYER.src = url;
+      window.__YR_PLAYER = APLAYER;
+      var p = APLAYER.play();
+      if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
+  function audioFor(e) {
+    if (e && e.audio) return e.audio.charAt(0) === '/' ? e.audio : '/' + e.audio;
+    if (AMAP && e && e.id) return AMAP[e.id] || null;
+    return null;
   }
 
   function answer(picked, el) {
