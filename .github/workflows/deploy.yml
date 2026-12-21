@@ -175,11 +175,11 @@ jobs:
         # البوابة بتفشل لو كلمة في «كلمة كلمة» مش موجودة بالحرف في السطر الكامل.
         run: python3 scripts/check_word_by_word.py dist
 
-      - name: No ad code anywhere in the tree
-        # القرار (٢١ ديسمبر): البراندات اللي كانت بتظهر مش مناسبة للموقع، والإيراد
-        # سنت واحد على ٤٤٧ ظهور. الكود اتشال من كل الصفحات، والبوابة بتمنع رجوعه.
+      - name: Every page that should carry the ad unit has it
+        # القرار (٢١ ديسمبر، أمر المالك): الإعلانات راجعة على كل الصفحات ما عدا صفحة المسار.
+        # البوابة بتمنع صفحة تفقد الوحدة من غير ما حد ياخد باله.
         # ads.txt بيفضل زي ما هو.
-        run: python3 scripts/check_no_ads.py dist
+        run: python3 scripts/ad-slot.py check dist --key cdc55be282990331532c8097cbfca736
 
       - name: Publish to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3

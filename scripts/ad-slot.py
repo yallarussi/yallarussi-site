@@ -30,7 +30,7 @@ def block(key):
             f'<script data-cfasync="false" src="https://bauval.org/22/{key}"></script>')
 
 
-EXCLUDE = []
+EXCLUDE = ['7-days.html', 'en/7-days.html']
 
 
 def pages(root):
