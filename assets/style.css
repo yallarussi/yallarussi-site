@@ -557,6 +557,13 @@ tbody tr:last-child td { border-bottom: 0; }
   html[lang="en"] .nav { order: 3; flex: 1 0 100%; flex-wrap: wrap; overflow-x: visible; row-gap: .2rem; }
 }
 
+@media (max-width: 640px) {
+  /* الزرارين العايمين (بحث + اختبار) فوق التاب بار: نسيب لهم مساحة كاملة
+     تحت المحتوى عشان آخر سطر في أي صفحة ميجيش تحتهم */
+  body { padding-bottom: calc(var(--tabbar-h) + 140px + env(safe-area-inset-bottom)); }
+  body.has-dock { padding-bottom: calc(var(--tabbar-h) + 140px + 6.6rem); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; }

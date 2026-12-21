@@ -37,9 +37,11 @@ body.yr-q-lock{overflow:hidden}
 .yr-q-end .yr-q-note{margin-bottom:12px}
 .yr-q-link--sec{display:block;margin-bottom:14px}
 @media (max-width:640px){.yr-q-panel{padding:0}.yr-q-sheet{max-width:100%;border-radius:0;max-height:100vh;height:100%}
- .yr-q-btn{position:fixed;inset-inline-start:14px;bottom:calc(var(--tabbar-h,66px) + env(safe-area-inset-bottom) + 16px);z-index:9990;background:var(--surface);border:1px solid var(--line-2);
-  box-shadow:var(--shadow);margin:0;padding:11px 16px}
- .yr-q-btn + .yr-s-btn{bottom:calc(var(--tabbar-h,66px) + env(safe-area-inset-bottom) + 76px)}}
+ .yr-q-btn{position:fixed;inset-inline-start:16px;bottom:calc(var(--tabbar-h,66px) + env(safe-area-inset-bottom) + 16px);z-index:9990;background:var(--surface);border:1px solid var(--line-2);
+  box-shadow:var(--shadow);margin:0;padding:0;width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+ .yr-q-btn>span:last-child{display:none}
+ .yr-q-btn>span[aria-hidden]{font-size:16px;line-height:1;color:var(--accent-dk)}
+}
 
 /* وضع السمع: زرار التشغيل الكبير — النص الروسي مخفي قبل الإجابة */
 .yr-q-listen{display:inline-flex;align-items:center;gap:10px;margin:6px auto 14px;padding:14px 22px;
