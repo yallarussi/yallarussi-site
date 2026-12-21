@@ -37,6 +37,23 @@
   }
 
   function showPill() {
+    /* The pill used to land on the first content block of a first visit. Wait for a
+       sign of reading — a scroll or a tap — or eight seconds, whichever comes first. */
+    var shown = false;
+    var go = function () {
+      if (shown) return;
+      shown = true;
+      window.removeEventListener('scroll', go);
+      window.removeEventListener('pointerdown', go);
+      realShow();
+    };
+    window.addEventListener('scroll', go, {passive: true, once: true});
+    window.addEventListener('pointerdown', go, {passive: true, once: true});
+    setTimeout(go, 8000);
+    return;
+  }
+
+  function realShow() {
     /* a page can opt out: the home page keeps its hero card clear */
     if (document.documentElement.hasAttribute("data-no-install-pill")) return;
     if (dismissedRecently()) return;

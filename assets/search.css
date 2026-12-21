@@ -3,7 +3,10 @@
 .yr-s-btn:hover{border-color:rgba(142,52,21,.7);color:var(--accent-dk)}
 .yr-s-btn svg{opacity:.9}
 @media (max-width:640px){
-  .yr-s-btn{position:fixed;inset-inline-start:16px;bottom:calc(var(--tabbar-h,66px) + env(safe-area-inset-bottom) + 76px);z-index:9990;
+  /* the floating button sat on top of the phrase card at 360px; the header and the
+     tab bar both carry search on a phone, so it is not shown there at all */
+  .yr-s-btn{display:none!important}
+  .yr-s-btn--off{position:fixed;inset-inline-start:16px;bottom:calc(var(--tabbar-h,66px) + env(safe-area-inset-bottom) + 76px);z-index:9990;
     background:var(--surface);border:1px solid var(--line-2);border-radius:50%;padding:0;width:48px;height:48px;
     display:grid;place-items:center;
     box-shadow:var(--shadow);margin:0;font-size:15px}
