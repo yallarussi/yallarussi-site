@@ -629,7 +629,9 @@ body.has-dock { padding-bottom: calc(var(--tabbar-h) + 6.6rem); }
   color: var(--muted);
   text-align: start;
 }
-.ad-slot { display: block; }
+/* الخانة مخفية لحد ما إعلان يرسم جواها فعلًا — مربع فاضي أسوأ من مفيش إعلان */
+.ad-slot { display: none; }
+.ad-slot.is-filled { display: block; }
 .ad-slot > div, .ad-inner { min-height: 0; height: 250px; width: 300px; max-width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden; margin: 0 auto; }
 .ad-slot iframe, .ad-inner iframe { width: 300px; height: 250px; max-width: 100%; border: 0; }
 .ad-slot img, .ad-slot ins { max-width: 100%; height: auto; }
