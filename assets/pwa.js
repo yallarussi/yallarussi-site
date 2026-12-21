@@ -89,10 +89,13 @@
        size change in the content, not just once. */
     if ('ResizeObserver' in window) {
       var ro = new ResizeObserver(schedule);
-      var cards = document.querySelectorAll(CARDS);
-      for (var j = 0; j < cards.length; j++) ro.observe(cards[j]);
-      var shell = document.querySelector('main') || document.body;
-      if (shell) ro.observe(shell);
+      /* Observe the page shell and every card: a wrapper like .phrases is wider
+         than the card inside it and grows on its own, so watching the cards alone
+         misses the change that pushes content under the pill. */
+      ro.observe(document.documentElement);
+      if (document.body) ro.observe(document.body);
+      var shells = document.querySelectorAll('main, ' + CARDS);
+      for (var j = 0; j < shells.length; j++) ro.observe(shells[j]);
     }
     window.addEventListener('load', check);
     document.addEventListener('load', check, true);
