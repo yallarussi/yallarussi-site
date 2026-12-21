@@ -24,6 +24,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Render the home page banner from its config
+        # The personal message on the Arabic home page is driven by data/banner.json.
+        # Rendering it here means a commit that only flips "enabled" still ships the
+        # right page, and the words themselves are never retyped by hand.
+        run: python3 scripts/banner.py
+
       - name: Check the phrase numbers against the data
         # The counts on the home page and the all-phrases links are derived from
         # data/phrases.json and the phrase pages themselves. A page that carries a
