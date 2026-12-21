@@ -6,6 +6,10 @@
 /scripts/* /404.html 404
 /docs/* /404.html 404
 /.github/* /404.html 404
+/rx/:slug /audio/m01.mp3 301
+/rx-splat/* /audio/m01.mp3 301
+/rx-to/:name /audio/:name 301
+/rx-mix/:n.mp3 /audio/m:0.mp3 301
 /en/how-to-say-hello-formal-in-russian /en/how-to-say-hello-in-russian 301
 /tr/rusca-merhaba-nasil-denir /tr/rusca-merhaba-resmi-nasil-denir 301
 /أسماء /الأسماء-الروسية 301
