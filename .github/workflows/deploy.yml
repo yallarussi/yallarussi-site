@@ -177,6 +177,13 @@ jobs:
             --key cdc55be282990331532c8097cbfca736 \
             --exclude app,app.html,7-days,7-days.html,about.html,privacy.html,terms.html,en/about.html,en/privacy.html,en/terms.html,tr/about.html,tr/privacy.html,tr/terms.html
 
+      - name: The live site is the tree that was just uploaded
+        # بعد النشر: صفحة لايف بتطابق ملفها في dist، وكل ملف بتحيل عليه صفحة لايف
+        # موجود في dist. ده بيمسك نشر من كلون قديم أو من مسار تاني — اللي بيسيب
+        # اللايف فيه ملفات مش في الريبو وأرقام إصدار قديمة في الصفحات.
+        # المقارنة بتشيل سكربت البيكن اللي Cloudflare بيحقنه (مش من الموقع).
+        run: python3 scripts/check_live_tree.py https://yallarussi.com dist 20
+
       - name: Publish to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
