@@ -608,16 +608,29 @@ body.has-dock { padding-bottom: calc(var(--tabbar-h) + 6.6rem); }
 
 /* ---------- خانة الإعلان ---------- */
 .ad-slot {
-  margin: 1.5rem 0 .2rem;
-  padding: .55rem;
-  border: 1px solid var(--line-soft);
-  border-radius: var(--r-lg);
-  background: var(--paper-2);
+  position: relative;
+  margin: 24px auto;
+  max-width: 316px;
+  padding: 8px;
+  border: 0;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--shadow);
   text-align: center;
-  overflow: hidden;
 }
-.ad-slot { display: flex; justify-content: center; align-items: center; height: 250px; min-height: 250px; overflow: hidden; padding: 0; }
-.ad-slot > div, .ad-inner { min-height: 0; height: 250px; width: 300px; max-width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden; }
+/* وسم الإعلان: سطر واحد هادي فوق الرسالة، ومش جزء منها */
+.ad-slot::before {
+  content: "إعلان";
+  display: block;
+  margin: 0 0 12px;
+  font-family: var(--font-dp);
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: start;
+}
+.ad-slot { display: block; }
+.ad-slot > div, .ad-inner { min-height: 0; height: 250px; width: 300px; max-width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden; margin: 0 auto; }
 .ad-slot iframe, .ad-inner iframe { width: 300px; height: 250px; max-width: 100%; border: 0; }
 .ad-slot img, .ad-slot ins { max-width: 100%; height: auto; }
 
