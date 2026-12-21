@@ -47,8 +47,9 @@
     bar.className = 'yr-install-bar';
     bar.setAttribute('role', 'status');
     bar.innerHTML = '<span data-yr-text></span><button type="button" data-yr-install hidden>ثبّت التطبيق</button>';
-    var main = document.querySelector('main') || document.body;
-    main.insertBefore(bar, main.firstChild);
+    /* الشريط تحت، فوق شريط التنقّل: أول حاجة الطالب بيشوفها في الدرس لازم تكون
+       الدرس، مش دعوة تركيب التطبيق. */
+    document.body.appendChild(bar);
     barText = bar.querySelector('[data-yr-text]');
     barBtn = bar.querySelector('[data-yr-install]');
     barBtn.addEventListener('click', function () {
@@ -58,10 +59,29 @@
     });
     return bar;
   }
+  var shown = false;
+  function showBar() {
+    shown = true;
+    document.body.classList.add('has-install-bar');
+    refresh();
+  }
+  function armShow() {
+    if (shown) return;
+    var t = setTimeout(showBar, 8000);
+    var go = function () {
+      clearTimeout(t);
+      window.removeEventListener('scroll', go);
+      window.removeEventListener('pointerdown', go);
+      showBar();
+    };
+    window.addEventListener('scroll', go, { passive: true });
+    window.addEventListener('pointerdown', go, { passive: true });
+  }
   function refresh() {
     buildBar();
     var off = !navigator.onLine;
-    bar.dataset.show = '1';
+    if (off) showBar();
+    bar.dataset.show = (off || shown) ? '1' : '0';
     bar.classList.toggle('yr-install-bar--off', off);
     barText.textContent = off
       ? 'إنت من غير نت. الدروس اللي فتحتها قبل كده شغالة، والصوت محفوظ.'
@@ -193,6 +213,6 @@
     card();
   }
 
-  function boot() { refresh(); renderLesson(); renderIndex(); }
+  function boot() { refresh(); armShow(); renderLesson(); renderIndex(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();

@@ -22,3 +22,9 @@
 .yr-card__acts button[data-k="good"]{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
 .yr-card__acts button[data-k="again"]{background:var(--bad-soft);border-color:var(--line-2);color:var(--bad)}
 .yr-empty{color:var(--muted);font-size:.95rem}
+
+/* الشريط تحت فوق شريط التنقّل — مش بيدفع المحتوى، ومش أول حاجة في الصفحة */
+.yr-install-bar{position:fixed;inset-inline:0;bottom:calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  z-index:80;max-width:64rem;margin:0 auto;border-radius:.7rem .7rem 0 0;
+  box-shadow:0 -6px 18px rgba(0,0,0,.07)}
+body.has-install-bar{padding-bottom:calc(var(--tabbar-h) + 5rem + env(safe-area-inset-bottom))}
