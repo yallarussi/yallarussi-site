@@ -46,7 +46,9 @@ for u in sample:
     if not os.path.exists(f):
         bad.append('%s: live page has no file in the tree' % path)
         continue
-    tree = open(f, encoding='utf-8', errors='replace').read()
+    # نفس السكربت بيتحقن على الحافة وممكن يكون جوه الصفحة كمان؛ بيتشال من
+    # الطرفين، وإلا صفحة فيها سكربت بتبان مختلفة عن نفسها.
+    tree = CF.sub('', open(f, encoding='utf-8', errors='replace').read())
     if live != tree:
         for _ in range(3):
             time.sleep(4)

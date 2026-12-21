@@ -89,7 +89,9 @@ def main():
     if not todo:
         return
 
-    if MODE != "all":
+    # mode=all too: a url in the sitemap is a claim, and a claim that answers 404
+    # tells the engines the site is broken. Wait for 200 before announcing.
+    if True:
         pending = list(todo)
         for attempt in range(6):
             pending = [u for u in pending if not is_live(u)]

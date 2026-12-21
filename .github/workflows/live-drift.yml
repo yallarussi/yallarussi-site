@@ -1,0 +1,23 @@
+name: live-drift
+
+# كل ساعة: اللايف مقابل الريبو، من غير أي علاقة بنشر.
+#
+# البوابات بتشتغل جوه الـdeploy، فأي رفع يدوي بالتوكن بيعدي من غيرها. الفحص ده
+# بيلاقي الفرق في مدة ساعة بدل ما يستنى الديبلوي الجاي — ولو اللايف مش الشجرة
+# بيفشل، وفشل الـworkflow بيوصل كإيميل لصاحب الريبو.
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare the live site with this repository
+        run: python3 scripts/check_live_tree.py https://yallarussi.com . 20
