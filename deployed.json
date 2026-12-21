@@ -1,8 +1,10 @@
 {
-  "commit": "3c3263ea5",
-  "deployed_at": "2026-12-21T13:56:00+02:00",
+  "commit": "3a9cb18d6",
+  "deployed_at": "2026-12-21T14:05:00+02:00",
   "by": "deploy lane",
-  "targets": ["yallarussi.com"],
+  "targets": [
+    "yallarussi.com"
+  ],
   "gates": {
     "gate_pages.py dist": "pass",
     "gate_seo.py dist": "pass",
@@ -12,5 +14,5 @@
     "check_sitemaps.py": "pass",
     "ad-slot.py check dist": "pass"
   },
-  "note": "The one-moment page pair (en + ar) carries the rich copy and 15 verified clips; the drill page stays without an ad unit."
+  "note": "One-moment page pair live with rich copy and 15 verified clips; the drill, library and offline pages now carry the guarded beacon (token aba3574b, inside the yr_ops check)."
 }
