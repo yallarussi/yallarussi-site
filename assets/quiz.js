@@ -69,6 +69,7 @@
     } else {
       btn = document.createElement('button');
       btn.type = 'button'; btn.className = 'yr-q-btn';
+      btn.setAttribute('aria-label', 'اختبار سريع');
       btn.innerHTML = '<span aria-hidden="true">✓</span><span>اختبار سريع</span>';
       btn.addEventListener('click', open);
       host.appendChild(btn);
