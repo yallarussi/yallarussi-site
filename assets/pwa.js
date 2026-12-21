@@ -53,6 +53,32 @@
     return;
   }
 
+  /* The pill is fixed above the tab bar, so it sits on top of whatever scrolls
+     under it: on a lesson page that is a phrase card, and the text behind it is
+     unreadable. Hide it the moment its box would touch a content card, and show
+     it again when the way is clear. */
+  function guardPill(el) {
+    var CARDS = '.phrase, .phrases, .card, article, .lesson-card';
+    var ticking = false;
+    function check() {
+      ticking = false;
+      var r = el.getBoundingClientRect();
+      var hit = false;
+      var nodes = document.querySelectorAll(CARDS);
+      for (var i = 0; i < nodes.length; i++) {
+        var q = nodes[i].getBoundingClientRect();
+        if (q.bottom < 0 || q.top > window.innerHeight) continue;
+        if (r.left < q.right && r.right > q.left && r.top < q.bottom && r.bottom > q.top) { hit = true; break; }
+      }
+      var dock = document.getElementById('dock');
+      if (dock && dock.classList.contains('is-open')) hit = true;
+      el.classList.toggle('is-hidden', hit);
+    }
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+    window.addEventListener('resize', check);
+    check();
+  }
+
   function realShow() {
     /* a page can opt out: the home page keeps its hero card clear */
     if (document.documentElement.hasAttribute("data-no-install-pill")) return;
@@ -73,6 +99,7 @@
       el.classList.remove('is-on');
       try { localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
     });
+    guardPill(el);
     var dock = document.getElementById('dock');
     if (dock && 'MutationObserver' in window) {
       new MutationObserver(function () {
