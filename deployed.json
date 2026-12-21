@@ -1,0 +1,16 @@
+{
+  "commit": "3c3263ea5",
+  "deployed_at": "2026-12-21T13:56:00+02:00",
+  "by": "deploy lane",
+  "targets": ["yallarussi.com"],
+  "gates": {
+    "gate_pages.py dist": "pass",
+    "gate_seo.py dist": "pass",
+    "check_audio_refs.py dist": "pass (29938 references)",
+    "check_asset_paths.py dist": "pass",
+    "check_js_shadow.py dist": "pass",
+    "check_sitemaps.py": "pass",
+    "ad-slot.py check dist": "pass"
+  },
+  "note": "The one-moment page pair (en + ar) carries the rich copy and 15 verified clips; the drill page stays without an ad unit."
+}
