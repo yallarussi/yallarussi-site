@@ -14,7 +14,6 @@
 <meta property="og:description" content="Every Russian number from 0 to 20 with the Cyrillic, an English pronunciation and audio. The numbers that come up in every shift and every price.">
 <link rel="preload" href="../assets/fonts/cairo-latin.woff2?v=11d6e76f" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/cairo-arabic.woff2?v=0b37de50" as="font" type="font/woff2" crossorigin>
-<link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
 <link rel="stylesheet" href="../assets/style.css?v=04cf95ae">
 <link rel="canonical" href="https://yallarussi.com/en/numbers-0-20">
 <link rel="alternate" hreflang="ar" href="https://yallarussi.com/numbers-0-20">
@@ -132,7 +131,19 @@
 </nav>
 <script>window.YR_I18N={"done": "Mark this page as done", "doneOn": "Done ✓", "notStarted": "Not started yet", "score": "Right {0} · Wrong {1}", "finished": "Finished: {0} of {1}", "q": "Question {0} of {1}", "listen": "Play the phrase", "choose": "Choose the meaning", "right": "Right. ", "wrong": "Not quite. The answer: ", "next": "Next question", "seeResult": "See result", "again": "Play again", "result": "Your score <span>{0} of {1}</span>", "good": "Nice work.", "mid": "Not bad, run through it again.", "bad": "Go back over the phrases, then try again.", "digits": false, "dockStop": "Stop audio", "playAll": "Play the whole section", "playAllStop": "Stop", "progress": "Finished {0} of {1}", "progressLabel": "Your progress", "audioUnavailable": "Audio unavailable", "toRussian": " · what is this number in Russian?", "toNumber": " · which number is this?", "chooseRussian": "Choose the Russian", "chooseNumber": "Choose the number", "listenNumber": "Play the number"};</script>
 <script src="../assets/app.js?v=0772ad24" defer></script>
-<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aba3574b4bc94c82934bc36409c963b1"}'></script>
+<!-- Cloudflare Web Analytics (guarded) - يستبدل السطر القديم بنفس التوكن -->
+<script>
+(function () {
+  try {
+    if (/(?:^|;\s*)yr_ops=1(?:;|$)/.test(document.cookie)) return; // زيارة أوبس: البيكن مايتحمّلش خالص
+  } catch (e) { /* الكوكيز مقفولة: نعدّ عادي */ }
+  var s = document.createElement('script');
+  s.type = 'module';
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', '{"token": "aba3574b4bc94c82934bc36409c963b1"}');
+  document.head.appendChild(s);
+})();
+</script>
 <script src="/assets/pwa.js?v=d7f52f58" defer></script>
 <script src="/assets/search.js?v=2b9a97bc" defer></script>
 </body>

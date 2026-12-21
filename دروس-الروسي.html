@@ -53,7 +53,19 @@
 .lesson__done{margin:8px 0 0;font-size:.9rem;border-right:2px solid rgba(63,164,106,.7);padding-right:8px}
 @media (max-width:420px){ .lesson{gap:10px} .lesson__n{flex:0 0 38px;height:38px;font-size:.9rem} }
 </style>
-  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aba3574b4bc94c82934bc36409c963b1"}'></script>
+  <!-- Cloudflare Web Analytics (guarded) - يستبدل السطر القديم بنفس التوكن -->
+<script>
+(function () {
+  try {
+    if (/(?:^|;\s*)yr_ops=1(?:;|$)/.test(document.cookie)) return; // زيارة أوبس: البيكن مايتحمّلش خالص
+  } catch (e) { /* الكوكيز مقفولة: نعدّ عادي */ }
+  var s = document.createElement('script');
+  s.type = 'module';
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', '{"token": "aba3574b4bc94c82934bc36409c963b1"}');
+  document.head.appendChild(s);
+})();
+</script>
   <script src="/assets/ads-guard.js?v=da9fb1c9" defer></script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"دروس الروسي","url":"https://yallarussi.com/دروس-الروسي","inLanguage":"ar","description":"مسار متدرج من ١٠ دروس: كل درس هدفه في سطر، اللينكات اللي تفتحها، ٣ تمارين، ومقياس واضح تعرف بيه إنك خلصته. من الحروف لحد الوقوف في موقف حقيقي."}</script>

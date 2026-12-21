@@ -14,7 +14,6 @@
 <meta property="og:description" content="إزاي تقول «فين الخروج؟» بالروسي: العبارة بحروفها الروسية، نطقها بالعربي، معناها بالمصري، وصوت تسمعه. من موقف «البوابة والطيارة» في الشغل.">
 <link rel="preload" href="assets/fonts/cairo-latin.woff2?v=11d6e76f" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cairo-arabic.woff2?v=0b37de50" as="font" type="font/woff2" crossorigin>
-<link rel="preconnect" href="https://static.cloudflareinsights.com" crossorigin>
 <link rel="stylesheet" href="assets/style.css?v=04cf95ae">
 <link rel="canonical" href="https://yallarussi.com/%D8%A5%D8%B2%D8%A7%D9%8A-%D8%A3%D9%82%D9%88%D9%84-%D9%81%D9%8A%D9%86-%D8%A7%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A">
 <link rel="alternate" hreflang="ar" href="https://yallarussi.com/%D8%A5%D8%B2%D8%A7%D9%8A-%D8%A3%D9%82%D9%88%D9%84-%D9%81%D9%8A%D9%86-%D8%A7%D9%84%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A">
@@ -124,7 +123,19 @@
   </a>
 </nav>
 <script src="assets/app.js?v=0772ad24" defer></script>
-<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aba3574b4bc94c82934bc36409c963b1"}'></script>
+<!-- Cloudflare Web Analytics (guarded) - يستبدل السطر القديم بنفس التوكن -->
+<script>
+(function () {
+  try {
+    if (/(?:^|;\s*)yr_ops=1(?:;|$)/.test(document.cookie)) return; // زيارة أوبس: البيكن مايتحمّلش خالص
+  } catch (e) { /* الكوكيز مقفولة: نعدّ عادي */ }
+  var s = document.createElement('script');
+  s.type = 'module';
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', '{"token": "aba3574b4bc94c82934bc36409c963b1"}');
+  document.head.appendChild(s);
+})();
+</script>
 <script src="/assets/pwa.js?v=d7f52f58" defer></script>
 <script src="/assets/search.js?v=2b9a97bc" defer></script>
 </body>

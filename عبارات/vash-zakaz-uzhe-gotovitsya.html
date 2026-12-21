@@ -27,7 +27,19 @@
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/icons/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
-  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aba3574b4bc94c82934bc36409c963b1"}'></script>
+  <!-- Cloudflare Web Analytics (guarded) - يستبدل السطر القديم بنفس التوكن -->
+<script>
+(function () {
+  try {
+    if (/(?:^|;\s*)yr_ops=1(?:;|$)/.test(document.cookie)) return; // زيارة أوبس: البيكن مايتحمّلش خالص
+  } catch (e) { /* الكوكيز مقفولة: نعدّ عادي */ }
+  var s = document.createElement('script');
+  s.type = 'module';
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', '{"token": "aba3574b4bc94c82934bc36409c963b1"}');
+  document.head.appendChild(s);
+})();
+</script>
   <script src="/assets/ads-guard.js?v=da9fb1c9" defer></script>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LearningResource","name":"طلبك بيتعمل حالاً بالروسي: Ваш заказ уже готовится.","description":"إزاي تقول «طلبك بيتعمل حالاً» بالروسي؟ العبارة Ваш заказ уже готовится.، نطقها بالعربي ڤَاشْ زَاكَاسْ أُوژِي گَاتُوڤِيتْسَا، ومعاها تسجيل صوتي وكلمة كلمة.","url":"https://yallarussi.com/عبارات/vash-zakaz-uzhe-gotovitsya","inLanguage":"ar","learningResourceType":"phrase","isPartOf":{"@type":"WebSite","name":"Yalla Russi","url":"https://yallarussi.com/"},"teaches":"Ваш заказ уже готовится."}</script>

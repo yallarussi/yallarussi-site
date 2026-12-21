@@ -52,7 +52,19 @@
 .day__done{margin:4px 0 0;font-size:.88rem;opacity:.7}
 @media (max-width:420px){ .day{gap:8px} .day__n{flex:0 0 54px;font-size:.82rem} }
 </style>
-  <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "aba3574b4bc94c82934bc36409c963b1"}'></script>
+  <!-- Cloudflare Web Analytics (guarded) - يستبدل السطر القديم بنفس التوكن -->
+<script>
+(function () {
+  try {
+    if (/(?:^|;\s*)yr_ops=1(?:;|$)/.test(document.cookie)) return; // زيارة أوبس: البيكن مايتحمّلش خالص
+  } catch (e) { /* الكوكيز مقفولة: نعدّ عادي */ }
+  var s = document.createElement('script');
+  s.type = 'module';
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', '{"token": "aba3574b4bc94c82934bc36409c963b1"}');
+  document.head.appendChild(s);
+})();
+</script>
   <script src="/assets/ads-guard.js?v=da9fb1c9" defer></script>
 </head><body>
 <a class="sr-only" href="#main">Skip</a>
