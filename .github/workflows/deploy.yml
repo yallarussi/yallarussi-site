@@ -54,10 +54,19 @@ jobs:
           bad=[]
           html=[os.path.join(r,f) for r,d,fs in os.walk('.') if '.git' not in r and 'docs' not in r and 'scripts' not in r for f in fs if f.endswith('.html')]
           pat=re.compile(r'href="[^"]*\.html')
+          # A link is resolved from the page's own folder, so a relative one breaks
+          # the moment the page sits one level down: /عبارات/index.html sent "about"
+          # to /عبارات/about (404) while /about answered 200. Root-relative only.
+          arel=re.compile(r'<a\b[^>]*?\shref="([^"]*)"', re.I)
           for p in html:
               t=open(p,encoding='utf-8').read()
               if '</html>' not in t: bad.append('unterminated page: '+p)
               if pat.search(t): bad.append('link to a .html that will 308: '+p)
+              for m in arel.finditer(t):
+                  u=m.group(1).strip()
+                  if not u or u.startswith(('/','#','data:','mailto:','tel:','javascript:')): continue
+                  if re.match(r'^(https?:)?//',u): continue
+                  bad.append('relative <a href> in %s: %s'%(p,u))
           try:
               d=json.load(open('data/phrases.json',encoding='utf-8'))
               if d.get('count')!=len(d.get('phrases',[])): bad.append('phrases.json count %s != %d rows'%(d.get('count'),len(d.get('phrases',[]))))

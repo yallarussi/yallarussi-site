@@ -16,8 +16,8 @@ atomic: a deployment only goes live once every asset has uploaded.
 The workflow publishes `dist/`, not the repo root. A step copies the tree into
 `dist/` without `.git`, `docs`, `scripts`, `.github`, `README.md`, `.assetsignore`
 or `.gitignore`, refuses to continue if any of them is present or if a required
-site file is missing, and prints `files to upload: N` (5844 at the time of
-writing; 5841 assets once Pages takes `_headers`, `_redirects` and `_worker.js`).
+site file is missing, and prints `files to upload: N` (5902 at the time of
+writing, with the worker gone; Pages then takes `_headers` and `_redirects`).
 That count is the thing to read in the log: if it goes back up, the copy stopped
 doing its job.
 
@@ -26,8 +26,10 @@ upload carried 5866 files including `.github/workflows/deploy.yml`, `README.md`
 and every file under `docs/`, so the ignore file is not applied by this upload
 path. Blocking those paths in `_redirects` with a `404` status does not work
 either — the deploy succeeds and the paths keep answering `200`, while `301`
-rules in the same file work fine. `_worker.js` answers 404 for them as a second
-line of defence, and `scripts/check_site.py` fails if any of them ever answers.
+rules in the same file work fine. The paths are left out of the upload entirely
+and also carry `404` rules in `_redirects`; `_worker.js` was a third layer and was
+removed on 2026-12-21 because it spent the account's Workers quota on every
+request. `scripts/check_site.py` fails if any of them ever answers.
 
 ## Sitemaps: what prevents and what only reports
 
