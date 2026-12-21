@@ -93,3 +93,6 @@
 
 # The phrase ids in /data/phrases.json are the anchor ids, not the audio file names.
 # These alias every new id onto the recording that already exists for that sentence.
+
+# NFC -> NFD test: one path, one line, nothing else in this deploy
+/%D8%A5%D8%B2%D8%A7%D9%8A-%D8%A3%D9%82%D9%88%D9%84-%D8%A7%D8%B3%D9%85%D9%83-%D8%A5%D9%8A%D9%87-%D8%A8%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A /%D8%A5%D8%B2%D8%A7%D9%8A-%D8%A3%D9%82%D9%88%D9%84-%D8%A7%D8%B3%D9%85%D9%83-%D8%A7%D9%95%D9%8A%D9%87-%D8%A8%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A 301
