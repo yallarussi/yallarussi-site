@@ -160,6 +160,12 @@ jobs:
       - name: Check every asset path resolves from the page it is on
         run: python3 scripts/check_asset_paths.py dist
 
+      - name: The description is not cut and the title is not over 60
+        # أوصاف /en/how-to-say-* كانت مقطوعة في نص كلمة على ١١٤٠ صفحة: «From the
+        # "Drinks" part of». البوابة بتفرّق بين وصف طويل (أكتر من ١٥٥) ووصف مقطوع
+        # (بينتهي بكلمة وصل أو بحرف واحد أو من غير نهاية جملة)، والاتنين بيفشلوا.
+        run: python3 scripts/gate_seo.py dist
+
       - name: Check the ad unit on the tree that is about to ship
         # Last step before the upload, and it runs on dist, not on the repo: a page
         # that lost its slot during a rebuild must stop the deploy, not be found on
