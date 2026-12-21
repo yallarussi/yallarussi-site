@@ -16,6 +16,9 @@
 /scripts/* /404.html 404
 /docs/* /404.html 404
 /.github/* /404.html 404
+/docs /404.html 404
+/scripts /404.html 404
+/.github /404.html 404
 /en/how-to-say-hello-formal-in-russian /en/how-to-say-hello-in-russian 301
 /tr/rusca-merhaba-nasil-denir /tr/rusca-merhaba-resmi-nasil-denir 301
 /أسماء /الأسماء-الروسية 301
