@@ -8,7 +8,7 @@
   inset-inline-start: .85rem;
   bottom: calc(var(--tabbar-h) + .75rem);
   display: none; align-items: center; gap: .5rem;
-  background: linear-gradient(180deg, #1B2231, #141A26);
+  background: linear-gradient(180deg, var(--surface), var(--surface));
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: .45rem .5rem .45rem .8rem;
@@ -34,7 +34,7 @@
 .yr-toast {
   position: fixed; z-index: 80; inset-inline: 50%; transform: translateX(50%);
   bottom: calc(var(--tabbar-h) + 1rem);
-  background: #1B2231; color: var(--ink); border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink); border: 1px solid var(--line);
   border-radius: 999px; padding: .45rem .95rem;
   font-family: var(--font-dp); font-size: .8rem; font-weight: 700;
   box-shadow: var(--shadow-lift); display: none;
@@ -78,7 +78,7 @@
 .yr-pack__title { font-family: var(--font-dp); font-size: .92rem; font-weight: 800; color: var(--ink); margin: 0; }
 .yr-pack__meta { font-family: var(--font-dp); font-size: .74rem; color: var(--muted); margin: .15rem 0 0; }
 .yr-pack__state { font-family: var(--font-dp); font-size: .74rem; font-weight: 700; color: var(--teal); }
-.yr-pack.is-done { border-color: rgba(69,184,166,.4); }
+.yr-pack.is-done { border-color: var(--line-2); }
 .yr-bar { grid-column: 1 / -1; height: 4px; border-radius: 99px; background: var(--line-soft); overflow: hidden; display: none; }
 .yr-bar.is-on { display: block; }
 .yr-bar i { display: block; height: 100%; width: 0%; background: var(--accent); transition: width .2s ease; }
@@ -92,7 +92,7 @@
   font-family: var(--font-ru); font-size: 1.35rem;
   padding: .85rem 1rem; min-height: 58px;
 }
-.yr-input:focus { outline: 2px solid rgba(228,87,46,.55); outline-offset: 1px; border-color: var(--accent); }
+.yr-input:focus { outline: 2px solid rgba(180,68,31,.55); outline-offset: 1px; border-color: var(--accent); }
 .yr-input::placeholder { color: var(--muted); font-family: var(--font-dp); font-size: .95rem; }
 .yr-chips { display: flex; gap: .4rem; flex-wrap: wrap; margin: .5rem 0 0; }
 .yr-chip {
@@ -137,7 +137,7 @@
 .yr-play {
   width: 42px; height: 42px; border-radius: 50%; flex: 0 0 auto;
   display: grid; place-items: center; cursor: pointer;
-  background: rgba(228,87,46,.16); border: 1px solid rgba(228,87,46,.45); color: var(--accent-dk);
+  background: rgba(180,68,31,.16); border: 1px solid rgba(180,68,31,.45); color: var(--accent-dk);
 }
 .yr-play svg { width: 18px; height: 18px; }
 .yr-empty { color: var(--muted); font-family: var(--font-dp); font-size: .9rem; }
