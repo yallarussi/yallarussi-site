@@ -77,7 +77,17 @@
     /* الزرار العائم بيتحرّك لوحده؛ الزرار اللي الصفحة حاطّاه بيفضل في مكانه */
     if (!given && btn) {
       var mq = window.matchMedia('(max-width:640px)');
-      var place = function () { var w = mq.matches ? document.body : host; if (btn.parentNode !== w) w.appendChild(btn); };
+      /* على الموبايل الزرار بينزل جوّه شريط التنقّل السفلي: زرار عايم كان بيغطي
+         رقم كارت «اليوم» عند ٣٦٠px. لو الصفحة مالهاش شريط، مفيش زرار عايم. */
+      var place = function () {
+        var bar = document.querySelector('.tabbar');
+        var w = mq.matches ? (bar || document.body) : host;
+        if (btn.parentNode !== w) w.appendChild(btn);
+        btn.style.display = (mq.matches && !bar) ? 'none' : '';
+        /* في الشريط المساحة ضيقة: «اختبار» بدل «اختبار سريع» (aria-label زي ما هو) */
+        var lab = btn.querySelector('span:last-child');
+        if (lab) lab.textContent = (mq.matches && bar) ? 'اختبار' : 'اختبار سريع';
+      };
       place();
       if (mq.addEventListener) mq.addEventListener('change', place); else if (mq.addListener) mq.addListener(place);
     }

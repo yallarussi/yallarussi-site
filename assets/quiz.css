@@ -49,3 +49,13 @@ body.yr-q-lock{overflow:hidden}
   font-size:1rem;font-weight:700;cursor:pointer}
 .yr-q-listen svg{width:22px;height:22px}
 .yr-q-listen:hover{filter:brightness(1.07)}
+
+/* الموبايل: «اختبار سريع» بقى بند في شريط التنقّل السفلي بدل زرار عايم فوق المحتوى */
+@media (max-width:640px){
+  .tabbar .yr-q-btn{position:static;inset:auto;width:auto;height:auto;margin:0;padding:0;
+    display:flex;flex-direction:column;align-items:center;gap:3px;background:transparent;
+    border:0;box-shadow:none;border-radius:0;font:inherit;font-size:11px;font-weight:600;
+    color:var(--muted);cursor:pointer}
+  .tabbar .yr-q-btn>span[aria-hidden]{font-size:19px;line-height:1;color:var(--accent-dk)}
+  .tabbar .yr-q-btn>span:last-child{display:inline}
+}
