@@ -170,16 +170,11 @@ jobs:
         # (بينتهي بكلمة وصل أو بحرف واحد أو من غير نهاية جملة)، والاتنين بيفشلوا.
         run: python3 scripts/gate_seo.py dist
 
-      - name: Check the ad unit on the tree that is about to ship
-        # Last step before the upload, and it runs on dist, not on the repo: a page
-        # that lost its slot during a rebuild must stop the deploy, not be found on
-        # the live site afterwards. The drill path (7-days), the install page and
-        # the legal pages (about/privacy/terms in all three languages) carry no ad,
-        # so they are excluded here and in every apply.
-        run: |
-          python3 scripts/ad-slot.py check dist \
-            --key cdc55be282990331532c8097cbfca736 \
-            --exclude app,app.html,7-days,7-days.html,about.html,privacy.html,terms.html,en/about.html,en/privacy.html,en/terms.html,tr/about.html,tr/privacy.html,tr/terms.html
+      - name: No ad code anywhere in the tree
+        # القرار (٢١ ديسمبر): البراندات اللي كانت بتظهر مش مناسبة للموقع، والإيراد
+        # سنت واحد على ٤٤٧ ظهور. الكود اتشال من كل الصفحات، والبوابة بتمنع رجوعه.
+        # ads.txt بيفضل زي ما هو.
+        run: python3 scripts/check_no_ads.py dist
 
       - name: Publish to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
