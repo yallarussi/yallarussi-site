@@ -1,4 +1,4 @@
-# عناوين أطول من ٦٠ حرف والزيادة فيها هي العبارة نفسها — قصّها بيقصّ العبارة.
+# عناوين أطول من ٦٠ حرف والزيادة فيها هي العبارة نفسها أو الجزء الروسي.
 # بوابة scripts/gate_seo.py بتقبلهم بالاسم؛ أي عنوان تاني فوق ٦٠ بيفشّل النشر.
 /en/greetings.html
 /en/guest-says-late-checkout.html
@@ -18,26 +18,5 @@
 /tr/waiters-sharm.html
 /الروسية-في-المطار-والجوازات.html
 /الروسية-للتعارف-والمجاملات.html
-/عبارات/bez-luka-i-bez-ostrogo-pozhaluysta.html
-/عبارات/est-li-u-vas-allergiya-na-chto-nibud.html
-/عبارات/goryachee-budet-cherez-pyatnadtsat-minut.html
-/عبارات/gotovitsya-dvadtsat-minut.html
-/عبارات/k-sozhaleniyu-etogo-blyuda-segodnya-net.html
-/عبارات/kakoy-avtobus-idyot-v-tsentr.html
-/عبارات/krasnyy-siniy-chyornyy-belyy-zelyonyy.html
-/عبارات/mne-nuzhen-bilet-tuda-i-obratno.html
-/عبارات/mne-nuzhna-spravka.html
-/عبارات/moi-silnye-storony-terpenie-i-skorost.html
-/عبارات/prinesite-eshchyo-polotentsa-pozhaluysta.html
-/عبارات/prozharte-pozhaluysta-poluchshe.html
-/عبارات/spasibo-chto-vybrali-nash-otel.html
-/عبارات/svezhevyzhatyy-sok-ili-iz-butylki.html
-/عبارات/u-menya-allergiya-na-penitsillin.html
-/عبارات/u-menya-bolit-golova-dayte-tabletku.html
-/عبارات/u-menya-tri-goda-opyta.html
-/عبارات/v-nomere-ne-rabotaet-konditsioner.html
-/عبارات/vam-bolshuyu-butylku-ili-malenkuyu.html
-/عبارات/zdravstvuyte-dobro-pozhalovat-v-otel.html
 /قواعد/chisla-s-padezhami.html
-/قواعد/padezh-roditelnyy.html
 /قواعد/rod.html
