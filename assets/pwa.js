@@ -77,9 +77,34 @@
       if (dock && dock.classList.contains('is-open')) hit = true;
       el.classList.toggle('is-hidden', hit);
     }
-    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+    function schedule() {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(check);
+    }
+    window.addEventListener('scroll', schedule, { passive: true });
     window.addEventListener('resize', check);
+    /* A card that grows after the first check (an image, a font, a late script)
+       pushes content under the pill and nothing would notice. Re-measure on any
+       size change in the content, not just once. */
+    if ('ResizeObserver' in window) {
+      var ro = new ResizeObserver(schedule);
+      var cards = document.querySelectorAll(CARDS);
+      for (var j = 0; j < cards.length; j++) ro.observe(cards[j]);
+      var shell = document.querySelector('main') || document.body;
+      if (shell) ro.observe(shell);
+    }
+    window.addEventListener('load', check);
+    document.addEventListener('load', check, true);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(check).catch(function () {});
+    var dock = document.getElementById('dock');
+    if (dock && 'MutationObserver' in window) {
+      new MutationObserver(check).observe(dock, { attributes: true, attributeFilter: ['class'] });
+    }
     check();
+    setTimeout(check, 400);
+    setTimeout(check, 1200);
+    setTimeout(check, 2500);
   }
 
   function realShow(force) {
@@ -105,12 +130,6 @@
       try { localStorage.setItem(DISMISS_KEY, String(Date.now())); } catch (e) {}
     });
     guardPill(el);
-    var dock = document.getElementById('dock');
-    if (dock && 'MutationObserver' in window) {
-      new MutationObserver(function () {
-        el.classList.toggle('is-hidden', dock.classList.contains('is-open'));
-      }).observe(dock, { attributes: true, attributeFilter: ['class'] });
-    }
   }
 
   if (FORCE_PILL) {
