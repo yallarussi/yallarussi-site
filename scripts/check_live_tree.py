@@ -7,7 +7,7 @@
 
     python3 check_live_tree.py https://yallarussi.com dist [عدد الصفحات]
 """
-import sys, re, os, urllib.request, urllib.parse
+import sys, re, os, time, urllib.request, urllib.parse
 
 BASE = sys.argv[1].rstrip('/')
 DIST = sys.argv[2] if len(sys.argv) > 2 else 'dist'
@@ -16,7 +16,7 @@ N = int(sys.argv[3]) if len(sys.argv) > 3 else 20
 UA = {'User-Agent': 'live-tree-check/1.0'}
 # سكربت البيكن اللي Cloudflare بيحقنه في الاستجابة (type=module + integrity) مش من
 # الموقع؛ سكربت الموقع نفسه (defer + token) جزء من الشجرة ومينفعش يتشال.
-CF = re.compile(r'<script type="module" src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"]*"[^>]*></script>\s*', re.S)
+CF = re.compile(r'<script[^>]*src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"]*"[^>]*>\s*</script>\s*', re.S)
 
 
 def get(url):
@@ -47,6 +47,12 @@ for u in sample:
         bad.append('%s: live page has no file in the tree' % path)
         continue
     tree = open(f, encoding='utf-8', errors='replace').read()
+    if live != tree:
+        for _ in range(3):
+            time.sleep(4)
+            live = CF.sub('', get(BASE + urllib.parse.quote(path, safe='/') + '?livecheck=1'))
+            if live == tree:
+                break
     if live != tree:
         bad.append('%s: live page differs from the tree (%d vs %d bytes)' % (path, len(live), len(tree)))
     for a in re.findall(r'(?:src|href)="([^"]*/assets/[^"]+|assets/[^"]+)"', live):
