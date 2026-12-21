@@ -126,6 +126,12 @@ jobs:
         # workers down with it. The daily sweep runs separately with --full.
         run: python3 scripts/check_sitemaps.py
 
+      - name: Keep _redirects inside the rules Pages applies
+        # Pages silently ignores everything past ~103 rules. A rule that is never
+        # applied reads like protection, so the file has a budget and the deploy
+        # stops when it is exceeded.
+        run: python3 scripts/check_redirects.py
+
       - name: Check every index page has an id on every phrase
         run: python3 scripts/gate_pages.py dist
 
