@@ -8,6 +8,9 @@
 
   var DISMISS_KEY = 'yr-install-dismissed';
   var deferredPrompt = null;
+  /* Testing only: ?forcePill=1 shows the pill without waiting for the browser's
+     install event, so a check can measure its box. It never ships as the default. */
+  var FORCE_PILL = /[?&]forcePill=1(&|$)/.test(location.search);
 
   /* ---------- تسجيل الـservice worker ---------- */
   if ('serviceWorker' in navigator) {
@@ -79,12 +82,14 @@
     check();
   }
 
-  function realShow() {
+  function realShow(force) {
     /* a page can opt out: the home page keeps its hero card clear */
-    if (document.documentElement.hasAttribute("data-no-install-pill")) return;
-    if (dismissedRecently()) return;
-    if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return;
-    if (document.getElementById('yr-install')) return;
+    if (!force) {
+      if (document.documentElement.hasAttribute("data-no-install-pill")) return;
+      if (dismissedRecently()) return;
+      if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) return;
+      if (document.getElementById('yr-install')) return;
+    }
     var el = makePill();
     el.classList.add('is-on');
     document.getElementById('yr-install-go').addEventListener('click', function () {
@@ -106,6 +111,11 @@
         el.classList.toggle('is-hidden', dock.classList.contains('is-open'));
       }).observe(dock, { attributes: true, attributeFilter: ['class'] });
     }
+  }
+
+  if (FORCE_PILL) {
+    if (document.readyState === 'complete') realShow(true);
+    else window.addEventListener('load', function () { realShow(true); });
   }
 
   window.addEventListener('beforeinstallprompt', function (e) {
