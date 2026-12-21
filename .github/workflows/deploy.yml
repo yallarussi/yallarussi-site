@@ -116,7 +116,7 @@ jobs:
               exit 1
             fi
           done
-          for p in index.html _headers _redirects _worker.js data/phrases.json sitemap.xml; do
+          for p in index.html _headers _redirects data/phrases.json sitemap.xml; do
             if [ ! -e "dist/$p" ]; then
               echo "refusing to publish: $p is missing from the staging directory"
               exit 1
