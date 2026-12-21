@@ -175,6 +175,12 @@ jobs:
         # البوابة بتفشل لو كلمة في «كلمة كلمة» مش موجودة بالحرف في السطر الكامل.
         run: python3 scripts/check_word_by_word.py dist
 
+      - name: Russian inside Arabic text carries its own direction
+        run: python3 scripts/gate_bidi.py dist/*.html
+
+      - name: The bidi wrapper changed direction, not content
+        run: python3 scripts/gate_bidi_integrity.py dist/*.html
+
       - name: Every phrase card's audio exists
         run: python3 scripts/check_audio_refs.py dist
 
