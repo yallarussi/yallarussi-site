@@ -75,7 +75,7 @@
       }
       var dock = document.getElementById('dock');
       if (dock && dock.classList.contains('is-open')) hit = true;
-      el.classList.toggle('is-hidden', hit);
+      el.classList.toggle('is-covered', hit);
     }
     function schedule() {
       if (ticking) return;

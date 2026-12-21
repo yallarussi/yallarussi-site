@@ -17,6 +17,9 @@
 }
 .yr-install.is-on { display: flex; }
 .yr-install.is-hidden { display: none !important; }
+/* hidden because a card is under it: keep the box, or the next check measures a
+   zero-size element, decides the way is clear, and the pill flickers back. */
+.yr-install.is-covered { opacity: 0; visibility: hidden; pointer-events: none; }
 .yr-install__text {
   font-family: var(--font-dp); font-size: .82rem; font-weight: 700;
   color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
