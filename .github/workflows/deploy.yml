@@ -62,6 +62,10 @@ jobs:
               t=open(p,encoding='utf-8').read()
               if '</html>' not in t: bad.append('unterminated page: '+p)
               if pat.search(t): bad.append('link to a .html that will 308: '+p)
+              # '>>' في آخر سطر: النص الزيادة بيقفل الـhead فالمتصفح بينقل اللي بعده
+              # للـbody، فتظهر علامات فوق الهيدر ووسوم og والـCSS تتدفن في الـbody.
+              if re.search(r'(?m)^<(?:link|meta)\b[^>]*>>\s*$', t):
+                  bad.append('stray > after a tag: '+p)
               for m in arel.finditer(t):
                   u=m.group(1).strip()
                   if not u or u.startswith(('/','#','data:','mailto:','tel:','javascript:')): continue
