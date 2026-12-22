@@ -84,3 +84,20 @@ URLs are all already in `sitemap.xml` and which exists for Search Console.
 - **No `ads.txt`.** None exists and nothing references one. Add it at launch of
   any ad network that requires it, served as `text/plain` from the root, with the
   publisher line that network gives us.
+
+## Slug language (recorded 2026-12-22)
+
+**Rule:** a page's slug is written in that page's own language. A Turkish page gets a Turkish slug.
+
+**Recorded debt — 13 Turkish letter pages built before this rule** (they carry the English letter name: `hard`, `soft`, `yo`, `yot`, `shch`, `zh`, `kh`, `ts`, `ch`, `sh`, `ya`, `yu`, `y`):
+
+```
+rusca-ch-harfi · rusca-kh-harfi · rusca-sh-harfi · rusca-shch-harfi
+rusca-ts-harfi · rusca-zh-harfi · rusca-y-harfi · rusca-ya-harfi
+rusca-yo-harfi · rusca-yot-harfi · rusca-yu-harfi
+rusca-hard-harfi · rusca-soft-harfi
+```
+
+**Do not change them now.** 13 redirects on pages that are hours old means re-indexing from zero, for a language-consistency issue nobody searches by. **Revisit after Search Console shows which letters actually earn impressions** — then rename only those, not all 13. Date to look: **2027-01-15** (after the January exam window closes).
+
+**Guard:** `scripts/check_slug_language.py` fails if the count goes above 13, so no new Turkish page is born with the same mistake. Add it to the deploy loop when the next batch is generated.
