@@ -204,3 +204,13 @@ jobs:
         # اللايف فيه ملفات مش في الريبو وأرقام إصدار قديمة في الصفحات.
         # المقارنة بتشيل سكربت البيكن اللي Cloudflare بيحقنه (مش من الموقع).
         run: python3 scripts/check_live_tree.py https://yallarussi.com dist 20
+
+      - name: English template gate (live)
+        # العيب بيبان في الـHTML اللي بيتخدم، مش في الشجرة. الفحص بعد النشر على صفحات
+        # اللايف نفسها: ٤٠ رابط من sitemap-en (how-to-say + russian-letter).
+        run: |
+          set -e
+          BASE="https://yallarussi.com"
+          URLS=$(curl -sS "$BASE/sitemap-en.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' \
+                 | grep -E '/en/(how-to-say-|russian-letter-)' | shuf -n 40 --random-source=<(yes))
+          python3 scripts/check-english.py --urls $URLS
