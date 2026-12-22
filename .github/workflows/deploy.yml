@@ -222,3 +222,8 @@ jobs:
           done
           echo "English template gate failed after 3 attempts"
           exit 1
+
+      - name: Preflight (live)
+        # تحقق بعد النشر على اللي بيتخدم فعلًا: الإعلان موجود مرة واحدة وظاهر، ads.txt مش ٤٠٤،
+        # البيكن موجود، والستايل بيتحمّل. أي فشل بيوقف الـworkflow.
+        run: python3 scripts/preflight.py yallarussi.com
