@@ -213,4 +213,12 @@ jobs:
           BASE="https://yallarussi.com"
           URLS=$(curl -sS "$BASE/sitemap-en.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' \
                  | grep -E '/en/(how-to-say-|russian-letter-)' | shuf -n 40 --random-source=<(yes))
-          python3 scripts/check-english.py --urls $URLS
+          # البوابة بتستنى الكاش: النشر بياخد ١٠–٣٠ ثانية قبل ما الـCDN يخدم الشجرة الجديدة،
+          # وبوابة بتفشل على كاش بتعلّم الناس إنها تتجاهلها. ٣ محاولات بفاصل ٣٠ ثانية.
+          for i in 1 2 3; do
+            if python3 scripts/check-english.py --urls $URLS; then exit 0; fi
+            echo "attempt $i failed — waiting 30s for the CDN"
+            sleep 30
+          done
+          echo "English template gate failed after 3 attempts"
+          exit 1

@@ -1,0 +1,160 @@
+{
+ "/en/how-to-say-all-right-in-russian": [
+  {
+   "target": "/en/greetings",
+   "anchor": "Greetings and small talk"
+  }
+ ],
+ "/en/russian-for-guide": [
+  {
+   "target": "/en/greetings",
+   "anchor": "Greetings and small talk"
+  }
+ ],
+ "/en/waiters-sharm": [
+  {
+   "target": "/en/greetings",
+   "anchor": "Greetings and small talk"
+  },
+  {
+   "target": "/en/hotel-reception",
+   "anchor": "Russian for hotel reception"
+  }
+ ],
+ "/en/guest-says-wi-fi-not-working": [
+  {
+   "target": "/en/how-to-say-one-moment-please-in-russian",
+   "anchor": "How to say \"One moment, please\" in Russian"
+  }
+ ],
+ "/en/guest-says-late-checkout": [
+  {
+   "target": "/en/how-to-say-one-moment-please-in-russian",
+   "anchor": "How to say \"One moment, please\" in Russian"
+  }
+ ],
+ "/en/hotel-reception": [
+  {
+   "target": "/en/how-to-say-one-moment-please-in-russian",
+   "anchor": "How to say \"One moment, please\" in Russian"
+  }
+ ],
+ "/en/how-to-say-when-do-i-pay-in-russian": [
+  {
+   "target": "/en/housing",
+   "anchor": "Housing and renting"
+  }
+ ],
+ "/en/how-to-say-does-that-include-electricity-in-russian": [
+  {
+   "target": "/en/housing",
+   "anchor": "Housing and renting"
+  }
+ ],
+ "/en/how-to-say-is-the-deposit-returned-in-russian": [
+  {
+   "target": "/en/housing",
+   "anchor": "Housing and renting"
+  }
+ ],
+ "/en/how-to-say-thank-you-very-much-in-russian": [
+  {
+   "target": "/en/how-to-say-thank-you-in-russian",
+   "anchor": "How to say \"Thank you\" in Russian"
+  },
+  {
+   "target": "/en/how-to-say-it-s-all-right-in-russian",
+   "anchor": "How to say \"It's all right\" in Russian"
+  }
+ ],
+ "/en/how-to-say-it-s-all-right-in-russian": [
+  {
+   "target": "/en/how-to-say-thank-you-in-russian",
+   "anchor": "How to say \"Thank you\" in Russian"
+  }
+ ],
+ "/en/how-to-say-don-t-mention-it-in-russian": [
+  {
+   "target": "/en/how-to-say-thank-you-in-russian",
+   "anchor": "How to say \"Thank you\" in Russian"
+  }
+ ],
+ "/en/phrases/": [
+  {
+   "target": "/en/",
+   "anchor": "Russian you speak at work, not Russian for an exam"
+  }
+ ],
+ "/en/30-day-plan": [
+  {
+   "target": "/en/",
+   "anchor": "Russian you speak at work, not Russian for an exam"
+  }
+ ],
+ "/en/lessons": [
+  {
+   "target": "/en/",
+   "anchor": "Russian you speak at work, not Russian for an exam"
+  }
+ ],
+ "/en/how-to-say-sorry-excuse-me-in-russian": [
+  {
+   "target": "/en/how-to-say-it-s-all-right-in-russian",
+   "anchor": "How to say \"It's all right\" in Russian"
+  }
+ ],
+ "/en/how-to-say-thank-you-in-russian": [
+  {
+   "target": "/en/how-to-say-it-s-all-right-in-russian",
+   "anchor": "How to say \"It's all right\" in Russian"
+  }
+ ],
+ "/en/how-to-say-a-room-with-a-sea-view-in-russian": [
+  {
+   "target": "/en/hotel-reception",
+   "anchor": "Russian for hotel reception"
+  }
+ ],
+ "/en/how-to-say-a-room-on-the-third-floor-in-russian": [
+  {
+   "target": "/en/hotel-reception",
+   "anchor": "Russian for hotel reception"
+  }
+ ],
+ "/en/how-to-say-sorry-for-the-inconvenience-in-russian": [
+  {
+   "target": "/en/russian-for-housekeeping",
+   "anchor": "Russian for housekeeping"
+  }
+ ],
+ "/en/how-to-say-we-ll-fix-it-right-now-in-russian": [
+  {
+   "target": "/en/russian-for-housekeeping",
+   "anchor": "Russian for housekeeping"
+  }
+ ],
+ "/en/how-to-say-i-can-change-your-room-in-russian": [
+  {
+   "target": "/en/russian-for-housekeeping",
+   "anchor": "Russian for housekeeping"
+  }
+ ],
+ "/en/how-to-say-i-work-here-in-russian": [
+  {
+   "target": "/en/how-to-say-do-you-work-here-in-russian",
+   "anchor": "How to say \"Do you work here?\" in Russian"
+  }
+ ],
+ "/en/how-to-say-i-am-from-egypt-in-russian": [
+  {
+   "target": "/en/how-to-say-do-you-work-here-in-russian",
+   "anchor": "How to say \"Do you work here?\" in Russian"
+  }
+ ],
+ "/en/how-to-say-pleased-to-meet-you-in-russian": [
+  {
+   "target": "/en/how-to-say-do-you-work-here-in-russian",
+   "anchor": "How to say \"Do you work here?\" in Russian"
+  }
+ ]
+}
