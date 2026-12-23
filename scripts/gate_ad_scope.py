@@ -29,6 +29,9 @@ has = 0
 missing = []
 should_not = 0
 leaked = []
+exempt = 0
+seen = set()
+in_scope = []
 for base, dirs, files in os.walk(root):
     dirs[:] = [d for d in dirs if d not in SKIP]
     for f in files:
@@ -36,11 +39,19 @@ for base, dirs, files in os.walk(root):
             continue
         p = os.path.join(base, f)
         rel = os.path.relpath(p, root).replace(os.sep, '/')
-        if rel.split('/')[0] in SKIP or rel in EXEMPT:
+        if rel.split('/')[0] in SKIP:
+            continue
+        in_scope.append(rel)
+        if rel in EXEMPT:
+            exempt += 1
             continue
         s = open(p, encoding='utf-8', errors='replace').read()
         n = s.count('bauval.org/22/' + KEY)
         dirty = n or 'atOptions' in s or 'class="ad-slot"' in s
+        if rel in seen:
+            print('FAIL: %s counted twice' % rel)
+            sys.exit(1)
+        seen.add(rel)
         if adslot.carries_ad(rel):
             should_have += 1
             if n == 1:
@@ -59,6 +70,14 @@ for r, n in missing[:10]:
     print('   wrong count (%d): %s' % (n, r))
 for r in leaked[:10]:
     print('   leaked: %s' % r)
+# The two groups must be a complete partition of the tree: every page in exactly one of them,
+# and the sum equal to the number of pages in scope. Without this, a page that falls into both
+# groups (or neither) hides silently, and the gate would pass the page it exists to catch.
+print('in scope: %d = should carry one: %d + should carry none: %d + exempt: %d'
+      % (len(in_scope), should_have, should_not, exempt))
+if should_have + should_not + exempt != len(in_scope) or len(seen) != should_have + should_not:
+    print('FAIL: the two groups do not add up to the tree')
+    sys.exit(1)
 if missing or leaked:
     print('FAIL: ad scope does not match the rule')
     sys.exit(1)
