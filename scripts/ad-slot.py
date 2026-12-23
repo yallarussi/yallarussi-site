@@ -46,6 +46,11 @@ NO_AD = [
     re.compile(r'^(en|tr)/alphabet\.html$'),
     re.compile(r'^en/russian-letter-[a-z]+\.html$'),
     re.compile(r'^tr/rusca-[a-z]+-harfi\.html$'),
+    # Old letter families, kept only as redirect stubs (_redirects 301s every one of them):
+    # the Arabic root pages /حرف-<letter>-بالروسي and the English /en/letters/<letter>.
+    # They are letter pages by type, so they carry no unit even though nothing serves them.
+    re.compile(r'^حرف-[a-z]+-بالروسي\.html$'),
+    re.compile(r'^en/letters/[a-z-]+\.html$'),
 ]
 
 
