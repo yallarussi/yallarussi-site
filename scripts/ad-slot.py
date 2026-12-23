@@ -35,6 +35,11 @@ EXCLUDE = ['7-days.html', 'en/7-days.html']
 # Pages that must never carry an ad unit (the brief: no ads on these page types).
 # Keep this as code, not as a one-off edit to 77 files: `apply` skips them, so a rebuild
 # cannot put the block back, and `check` fails if one of them ever has it.
+# The Arabic alphabet family lives under one Arabic segment: the index page and one
+# directory of 33 letters. Its children have Latin slugs (/a, /be, /ve ...), so match the
+# prefix, not the leaf, or a root-level content page called /a would be caught by accident.
+AR_LETTERS = 'الحروف-والأصوات-بالروسي'
+
 NO_AD = [
     re.compile(r'^(privacy|terms|about)\.html$'),
     re.compile(r'^(en|tr)/(privacy|terms|about)\.html$'),
@@ -46,6 +51,8 @@ NO_AD = [
 
 def carries_ad(rel):
     """False for the page types the brief keeps ad-free."""
+    if rel == AR_LETTERS + '.html' or rel.startswith(AR_LETTERS + '/'):
+        return False
     return not any(p.match(rel) for p in NO_AD)
 
 
