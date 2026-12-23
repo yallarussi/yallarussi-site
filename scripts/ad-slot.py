@@ -32,6 +32,22 @@ def block(key):
 
 EXCLUDE = ['7-days.html', 'en/7-days.html']
 
+# Pages that must never carry an ad unit (the brief: no ads on these page types).
+# Keep this as code, not as a one-off edit to 77 files: `apply` skips them, so a rebuild
+# cannot put the block back, and `check` fails if one of them ever has it.
+NO_AD = [
+    re.compile(r'^(privacy|terms|about)\.html$'),
+    re.compile(r'^(en|tr)/(privacy|terms|about)\.html$'),
+    re.compile(r'^(en|tr)/alphabet\.html$'),
+    re.compile(r'^en/russian-letter-[a-z]+\.html$'),
+    re.compile(r'^tr/rusca-[a-z]+-harfi\.html$'),
+]
+
+
+def carries_ad(rel):
+    """False for the page types the brief keeps ad-free."""
+    return not any(p.match(rel) for p in NO_AD)
+
 
 def pages(root):
     for base, dirs, files in os.walk(root):
@@ -40,6 +56,8 @@ def pages(root):
                 continue
             rel = os.path.relpath(os.path.join(base, f), root).replace(os.sep, '/')
             if any(rel == x or rel.startswith(x + '/') for x in EXCLUDE):
+                continue
+            if not carries_ad(rel):
                 continue
             yield os.path.join(base, f)
 
