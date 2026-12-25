@@ -46,8 +46,10 @@ def main():
             if line:
                 baseline.add(line)
 
+    # fixtures are test data for other gates, not pages the site serves: a fixture copies a page
+    # on purpose, including its defects, so it is not held to the page rules
     files = [f for f in glob.glob(os.path.join(root, '**/*.html'), recursive=True)
-             if '/dist/' not in f and '/node_modules/' not in f]
+             if '/dist/' not in f and '/node_modules/' not in f and '/fixtures/' not in f]
     title_bad, desc_bad, fixed = [], [], []
     checked = 0
     for f in sorted(files):
