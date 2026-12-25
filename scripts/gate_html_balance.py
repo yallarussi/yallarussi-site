@@ -80,6 +80,8 @@ def main():
         for tag, snippet in unterminated(body):
             broken.append((p, tag, snippet))
     checked = len(files)
+    if a.changed and checked == 0:
+        print('WARN: مفيش ملف HTML في آخر كوميت — البوابة معدّتش على حاجة')
     print('gate_html_balance: %d ملف · ناقص قفل %d · تاج مش مقفول %d · أقفال زيادة %d صفحة (%d قفل)'
           % (checked, len({m[0] for m in missing}), len({b[0] for b in broken}), len(extra_pages), extra_tags))
     for p, tag, o, c in missing[:20]:
