@@ -17,7 +17,7 @@ Usage:
   python3 gate_lang_switch.py --html-dir pages/ --also-latin-check   # Arabic pages: no Latin-only text nodes
 Exit code 0 = every page passes, 1 = at least one page failed.
 """
-import argparse,os,re,sys,urllib.parse,html,subprocess
+import argparse,json,os,re,sys,urllib.parse,html,subprocess
 
 LANG_NAME_OK={'English','Türkçe','العربية','Русский'}   # the switcher labels themselves
 SCRIPT_RE=re.compile(r'<script\b.*?</script>',re.S|re.I)
@@ -90,6 +90,28 @@ def note_lang_problems(page):
 # (homepage, /7-days, /من-الصفر-إلى-المحادثة, /library, /listen) offer it because they have no en/tr twin.
 HOMEPAGE={'/en','/tr','/ar','/en/','/tr/','/ar/'}
 
+NOTES=None   # notes.json, when --notes is passed: the file is the source, a page that disagrees fails
+
+def canonical(page):
+    m=re.search(r'rel="canonical"[^>]+href="([^"]+)"',page)
+    return urllib.parse.unquote(m.group(1)).rstrip('/') if m else None
+
+def notes_source_problems(page):
+    """Compare each note against notes.json: the file is the source of truth, not the HTML."""
+    if not NOTES: return []
+    route=canonical(page)
+    if not route or route not in NOTES['routes']: return []
+    src={n['id']:n['note_text'] for n in NOTES['routes'][route]['notes']}
+    out=[]
+    for m in re.finditer(r'<li class="phrase"[^>]*id="([^"]+)"[^>]*>(.*?)</li>',page,re.S):
+        cid=m.group(1)
+        nt=re.search(r'<p class="phrase__note">(.*?)</p>',m.group(2),re.S)
+        if not nt or cid not in src: continue
+        live=' '.join(html.unescape(re.sub(r'<[^>]+>','',nt.group(1))).split())
+        want=' '.join(src[cid].split())
+        if live!=want: out.append('%s differs from notes.json: page %r vs file %r'%(cid,live[:50],want[:50]))
+    return out
+
 def check(page,also_latin):
     own,hl,sw=parse(page)
     sw={k for k,v in sw.items() if not (v.split('?')[0].rstrip('/') in {h.rstrip('/') for h in HOMEPAGE} and k not in hl)}
@@ -105,6 +127,8 @@ def check(page,also_latin):
         if bad: problems.append('latin-only text in body: %s'%bad[:3])
     bad=note_lang_problems(page)
     if bad: problems.append('note in wrong language: %d note(s): %s'%(len(bad),bad[:3]))
+    bad=notes_source_problems(page)
+    if bad: problems.append('note disagrees with notes.json: %d note(s): %s'%(len(bad),bad[:2]))
     return problems
 
 SELF_TEST={
@@ -153,9 +177,14 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--urls'); ap.add_argument('--html-dir'); ap.add_argument('--also-latin-check',action='store_true')
     ap.add_argument('--self-test',action='store_true'); ap.add_argument('--fixtures',default='fixtures')
+    ap.add_argument('--notes')
     a=ap.parse_args()
     if a.self_test:
         return self_test(a.fixtures)
+    global NOTES
+    if a.notes:
+        NOTES=json.load(open(a.notes,encoding='utf-8'))
+        print('notes source: %s (%d routes)'%(a.notes,len(NOTES.get('routes',{}))))
     pages=[]; unreadable=0
     if a.html_dir:
         for root,_,files in os.walk(a.html_dir):

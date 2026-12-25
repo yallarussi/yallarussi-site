@@ -19,7 +19,10 @@ python3 "$GATE_DIR/gate_lang_switch.py" --self-test --fixtures "$GATE_DIR/fixtur
 }
 
 echo "[gate:lang-switch] checking $BUILD_DIR"
-if python3 "$GATE_DIR/gate_lang_switch.py" --html-dir "$BUILD_DIR" --also-latin-check; then
+NOTES_ARG=""
+if [ -n "${NOTES:-}" ]; then NOTES_ARG="--notes $NOTES"; fi
+
+if python3 "$GATE_DIR/gate_lang_switch.py" --html-dir "$BUILD_DIR" --also-latin-check $NOTES_ARG; then
   echo "[gate:lang-switch] OK"
 else
   echo "[gate:lang-switch] FAILED - deploy stopped. Every line above names the page and what is wrong."

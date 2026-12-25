@@ -145,6 +145,7 @@ jobs:
         continue-on-error: false
         run: |
           BUILD_DIR=dist GATE_DIR=scripts/gate-lang-switch \
+            NOTES=scripts/gate-lang-switch/notes.json \
             sh scripts/gate-lang-switch/gate-lang-switch.sh
 
       - name: Check the sitemaps the live site advertises

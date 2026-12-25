@@ -84,7 +84,8 @@
      "note_html": "«стыковка» is a connection. Tell the crew and they help you make it.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/airport"
   },
   {
    "file": "en_bank.html",
@@ -174,7 +175,8 @@
      "note_html": "If the code does not arrive, the bank sends one to another registered number. Do not keep retrying.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/bank"
   },
   {
    "file": "en_doctor.html",
@@ -313,7 +315,8 @@
      "note_html": "«справка» is an official paper proving you were ill. Insurance companies ask for it.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/doctor"
   },
   {
    "file": "en_emergency.html",
@@ -431,7 +434,8 @@
      "note_html": "«ему» is to him. If the person who needs help is a woman, it is «ей».",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/emergency"
   },
   {
    "file": "en_grammar.html",
@@ -703,7 +707,8 @@
      "note_html": "«первый» is masculine with «день». For the first shift, «первая смена», it becomes «первая».",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/grammar"
   },
   {
    "file": "en_greetings.html",
@@ -870,7 +875,8 @@
      "note_html": "Between friends only.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/greetings"
   },
   {
    "file": "en_guest-says-air-conditioning-not-working.html",
@@ -883,7 +889,8 @@
      "note_html": "Follow it with a number of minutes, not with the word soon. If it cannot be fixed today, the next line is a room move: Могу поменять номер.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-air-conditioning-not-working"
   },
   {
    "file": "en_guest-says-i-have-a-booking.html",
@@ -896,7 +903,8 @@
      "note_html": "Ask for the name and the dates before you say anything about the system. If you cannot find it, do not start with no: ask how the surname is spelled, then look again.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-i-have-a-booking"
   },
   {
    "file": "en_guest-says-key-card-not-working.html",
@@ -909,7 +917,8 @@
      "note_html": "Hand over the new card before asking anything. A question first sounds like an accusation, and the guest has already been standing in a corridor.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-key-card-not-working"
   },
   {
    "file": "en_guest-says-late-checkout.html",
@@ -922,7 +931,8 @@
      "note_html": "Конечно is only the first half. The second half is the time: до двух часов (until two o&#x27;clock), and whether it costs anything. A yes with no time is a second conversation.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-late-checkout"
   },
   {
    "file": "en_guest-says-more-towels.html",
@@ -935,7 +945,8 @@
      "note_html": "Say when, not just that you will. Через пятнадцать минут (in fifteen minutes) is the part the guest remembers, and the part that makes the request checkable.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-more-towels"
   },
   {
    "file": "en_guest-says-no-hot-water.html",
@@ -948,7 +959,8 @@
      "note_html": "If you already know it is the whole building, say so and give the time it comes back. A guest forgives a boiler. A guest does not forgive being told a technician is coming when nobody is coming.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-no-hot-water"
   },
   {
    "file": "en_guest-says-nut-allergy.html",
@@ -961,7 +973,8 @@
      "note_html": "This is the reply to give when you do not know, and it is not the same as I&#x27;ll check. Ask it out loud in front of the guest so they hear the question going to the kitchen, then bring back the answer, yes or no.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-nut-allergy"
   },
   {
    "file": "en_guest-says-the-bill.html",
@@ -974,7 +987,8 @@
      "note_html": "If the card machine is coming, say so in the same breath: Сейчас принесу терминал (I&#x27;ll bring the card machine now). A guest left waiting with no words assumes they were forgotten.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-the-bill"
   },
   {
    "file": "en_guest-says-what-time-is-breakfast.html",
@@ -987,7 +1001,8 @@
      "note_html": "Say the place too, and whether it is included: Завтрак на первом этаже, с семи до десяти. The guest who asks twice is usually asking where.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-what-time-is-breakfast"
   },
   {
    "file": "en_guest-says-wi-fi-not-working.html",
@@ -1000,7 +1015,8 @@
      "note_html": "If the technician is not free in the next few minutes, add Одну минуту, пожалуйста (one moment, please) and give a time. The time is what stops the guest coming back down.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/guest-says-wi-fi-not-working"
   },
   {
    "file": "en_hotel-reception.html",
@@ -1139,7 +1155,8 @@
      "note_html": "This line shows up in reviews as a sign of good service. Say it as you hand over the bill, not while walking away.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/hotel-reception"
   },
   {
    "file": "en_housing.html",
@@ -1264,7 +1281,8 @@
      "note_html": "«через» plus a period means after. Giving a month's notice is a condition in most contracts.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/housing"
   },
   {
    "file": "en_job-interview.html",
@@ -1410,7 +1428,8 @@
      "note_html": "Asking to see the place before accepting shows you are serious.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/job-interview"
   },
   {
    "file": "en_numbers.html",
@@ -1458,7 +1477,8 @@
      "note_html": "«двести» is 200. A hundred, three hundred and four hundred have their own words: сто, двести, триста, четыреста.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/numbers"
   },
   {
    "file": "en_phone.html",
@@ -1569,7 +1589,8 @@
      "note_html": "Without a written guarantee, do not leave the phone.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/phone"
   },
   {
    "file": "en_restaurant.html",
@@ -1694,7 +1715,8 @@
      "note_html": "«чек» is the paper itself, «счёт» is the amount. Both are said.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/restaurant"
   },
   {
    "file": "en_russian-for-bar.html",
@@ -1882,7 +1904,8 @@
      "note_html": "«готовится» means it is being made now. It tells the guest the order arrived.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-bar"
   },
   {
    "file": "en_russian-for-cashier.html",
@@ -1923,7 +1946,8 @@
      "note_html": "Russian numbers are said fast. A piece of paper is safer.",
      "replaced_wrong_language": "Rusça sayılar hızlı söylenir. Bir kâğıt daha güvenli."
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-cashier"
   },
   {
    "file": "en_russian-for-complaints_air-conditioning.html",
@@ -1964,7 +1988,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/air-conditioning"
   },
   {
    "file": "en_russian-for-complaints_escalating-to-the-manager.html",
@@ -1977,7 +2002,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/escalating-to-the-manager"
   },
   {
    "file": "en_russian-for-complaints_no-hot-water.html",
@@ -2011,7 +2037,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/no-hot-water"
   },
   {
    "file": "en_russian-for-complaints_noise.html",
@@ -2045,7 +2072,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/noise"
   },
   {
    "file": "en_russian-for-complaints_room-not-as-booked.html",
@@ -2065,7 +2093,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/room-not-as-booked"
   },
   {
    "file": "en_russian-for-complaints_room-not-clean.html",
@@ -2092,7 +2121,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/room-not-clean"
   },
   {
    "file": "en_russian-for-complaints_something-is-broken.html",
@@ -2126,7 +2156,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/something-is-broken"
   },
   {
    "file": "en_russian-for-complaints_the-bill.html",
@@ -2139,7 +2170,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/the-bill"
   },
   {
    "file": "en_russian-for-complaints_wi-fi.html",
@@ -2180,7 +2212,8 @@
      "note_html": "<a href=\"/en/hotel-reception\">Also on the reception page</a>",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-complaints/wi-fi"
   },
   {
    "file": "en_russian-for-housekeeping.html",
@@ -2256,7 +2289,8 @@
      "note_html": "A short question you will hear about everything: the air conditioner, the TV, the bulb, the card. Ask «<span dir=\"ltr\" lang=\"ru\">что именно</span>?» meaning «what exactly?»",
      "replaced_wrong_language": "Klima, televizyon, ampul, kart… her şey için duyacağın kısa bir soru. Ardından şunu sor: «что именно?» yani «tam olarak ne?»"
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-housekeeping"
   },
   {
    "file": "en_russian-for-kitchen.html",
@@ -2430,7 +2464,8 @@
      "note_html": "«<span dir=\"ltr\" lang=\"ru\">повар</span>» is the chef. Promising to ask is better than guessing.",
      "replaced_wrong_language": "«повар» Şef. Soracağına söz vermek tahmin etmekten iyidir."
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-kitchen"
   },
   {
    "file": "en_russian-for-shop.html",
@@ -2492,7 +2527,8 @@
      "note_html": "Russian numbers come fast. Paper is safer.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/russian-for-shop"
   },
   {
    "file": "en_shopping.html",
@@ -2561,7 +2597,8 @@
      "note_html": "Russian numbers come fast. Paper is safer.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/shopping"
   },
   {
    "file": "en_taking-orders.html",
@@ -2917,7 +2954,8 @@
      "note_html": "«готовится» is being prepared now. It reassures the guest that the order arrived.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/taking-orders"
   },
   {
    "file": "en_transport.html",
@@ -3000,7 +3038,8 @@
      "note_html": "«вещи» means your belongings. Without the car number it is hard to get them back, so take the number from the receipt.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/transport"
   },
   {
    "file": "en_waiters-sharm.html",
@@ -3230,7 +3269,8 @@
      "note_html": "The nicest thing you will hear on a shift. Answer «Спасибо большое!».",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/en/waiters-sharm"
   },
   {
    "file": "tr_airport.html",
@@ -3313,7 +3353,8 @@
      "note_html": "«стыковка» aktarma demek. Kabin ekibine söylerseniz yetişmenize yardım ederler.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/airport"
   },
   {
    "file": "tr_bank.html",
@@ -3403,7 +3444,8 @@
      "note_html": "Kod gelmiyorsa banka kayıtlı başka bir numaraya gönderir. Tekrar tekrar denemeyin.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/bank"
   },
   {
    "file": "tr_doctor.html",
@@ -3542,7 +3584,8 @@
      "note_html": "«справка» hasta olduğunuzu gösteren resmî kâğıt. Sigorta şirketleri ister.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/doctor"
   },
   {
    "file": "tr_emergency.html",
@@ -3660,7 +3703,8 @@
      "note_html": "«ему» ona demek. Yardım gereken kişi kadınsa «ей» olur.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/emergency"
   },
   {
    "file": "tr_grammar.html",
@@ -3932,7 +3976,8 @@
      "note_html": "«первый» «день» ile eril. İlk vardiya için «первая смена» olur, yani «первая».",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/grammar"
   },
   {
    "file": "tr_greetings.html",
@@ -4099,7 +4144,8 @@
      "note_html": "Sadece arkadaşlar arasında.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/greetings"
   },
   {
    "file": "tr_hotel-reception.html",
@@ -4238,7 +4284,8 @@
      "note_html": "Bu cümle yorumlarda iyi hizmet işareti olarak çıkar. Hesabı verirken söyleyin, arkanızı dönüp giderken değil.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/hotel-reception"
   },
   {
    "file": "tr_housing.html",
@@ -4363,7 +4410,8 @@
      "note_html": "«через» ve bir süre, sonra demek. Bir ay önceden haber vermek çoğu sözleşmede şarttır.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/housing"
   },
   {
    "file": "tr_job-interview.html",
@@ -4509,7 +4557,8 @@
      "note_html": "Kabul etmeden önce yeri görmek istemek ciddi olduğunuzu gösterir.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/job-interview"
   },
   {
    "file": "tr_numbers.html",
@@ -4557,7 +4606,8 @@
      "note_html": "«двести» 200. Yüz, üç yüz ve dört yüzün kendi kelimeleri var: сто, двести, триста, четыреста.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/numbers"
   },
   {
    "file": "tr_phone.html",
@@ -4668,7 +4718,8 @@
      "note_html": "Yazılı garanti olmadan telefonu bırakmayın.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/phone"
   },
   {
    "file": "tr_restaurant.html",
@@ -4793,7 +4844,8 @@
      "note_html": "«чек» kâğıdın kendisi, «счёт» tutar. İkisi de söylenir.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/restaurant"
   },
   {
    "file": "tr_rusca-bir-dakika-lutfen-nasil-denir.html",
@@ -4848,7 +4900,8 @@
      "note_html": "Kibar ama şikâyet. Bekleme uzadıysa bunu duyarsınız.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/rusca-bir-dakika-lutfen-nasil-denir"
   },
   {
    "file": "tr_shopping.html",
@@ -4917,7 +4970,8 @@
      "note_html": "Rusça sayılar hızlı gelir. Kâğıt daha güvenli.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/shopping"
   },
   {
    "file": "tr_taking-orders.html",
@@ -5273,7 +5327,8 @@
      "note_html": "«готовится» şu anda hazırlanıyor demek. Siparişin ulaştığını hissettirir.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/taking-orders"
   },
   {
    "file": "tr_transport.html",
@@ -5356,7 +5411,8 @@
      "note_html": "«вещи» eşyalarınız demek. Araç plakası olmadan geri almak zordur; numarayı fişten alın.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/transport"
   },
   {
    "file": "tr_turizm-icin-rusca-bar.html",
@@ -5544,7 +5600,8 @@
      "note_html": "«готовится» şu an hazırlanıyor demek. Siparişin ulaştığını gösterir.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/turizm-icin-rusca-bar"
   },
   {
    "file": "tr_turizm-icin-rusca-cashier.html",
@@ -5585,7 +5642,8 @@
      "note_html": "Rusça sayılar hızlı söylenir. Bir kâğıt daha güvenli.",
      "replaced_wrong_language": "Russian numbers are said fast. A piece of paper is safer."
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/turizm-icin-rusca-cashier"
   },
   {
    "file": "tr_turizm-icin-rusca-housekeeping.html",
@@ -5661,7 +5719,8 @@
      "note_html": "Klima, televizyon, ampul, kart… her şey için duyacağın kısa bir soru. Ardından şunu sor: «<span dir=\"ltr\" lang=\"ru\">что именно</span>?» yani «tam olarak ne?»",
      "replaced_wrong_language": "A short question you will hear about everything: the air conditioner, the TV, the bulb, the card. Ask «что именно?» meaning «what exactly?»"
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/turizm-icin-rusca-housekeeping"
   },
   {
    "file": "tr_turizm-icin-rusca-kitchen.html",
@@ -5835,7 +5894,8 @@
      "note_html": "«повар» şef demek. Sorma sözü vermek tahmin etmekten iyidir.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/turizm-icin-rusca-kitchen"
   },
   {
    "file": "tr_turizm-icin-rusca-reception.html",
@@ -6037,7 +6097,8 @@
      "note_html": "Resepsiyona ya da otelin kapı görevlisine söylenir.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/turizm-icin-rusca-reception"
   },
   {
    "file": "tr_turizm-icin-rusca-shop.html",
@@ -6099,7 +6160,8 @@
      "note_html": "Rusça sayılar hızlı söylenir. Bir kâğıt daha güvenli.",
      "replaced_wrong_language": "Russian numbers are said fast. A piece of paper is safer."
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/turizm-icin-rusca-shop"
   },
   {
    "file": "tr_waiters-sharm.html",
@@ -6329,7 +6391,8 @@
      "note_html": "Bir vardiyada duyacağınız en güzel şey. «Спасибо большое!» diye cevap verin.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/tr/waiters-sharm"
   },
   {
    "file": "الروسي-لاستقبال-الفنادق.html",
@@ -6531,12 +6594,3911 @@
      "note_html": "بتتقال للكونتر أو للبواب في الفندق.",
      "replaced_wrong_language": null
     }
-   ]
+   ],
+   "route": "https://yallarussi.com/الروسي-لاستقبال-الفنادق"
   }
  ],
  "totals": {
   "pages_with_notes": 64,
   "notes": 878,
   "notes_replaced": 59
+ },
+ "routes": {
+  "https://yallarussi.com/en/airport": {
+   "file": "en_airport.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "ap05",
+     "note_text": "«чемодан» is a large suitcase. A handbag or cabin bag is «сумка»."
+    },
+    {
+     "id": "ap07",
+     "note_text": "«ручная кладь» is the cabin bag you take on board, and it has a set weight limit."
+    },
+    {
+     "id": "ap08",
+     "note_text": "Careful: the number on the pass is the gate number, not the flight number."
+    },
+    {
+     "id": "ap10",
+     "note_text": "«посадка» is boarding, not take-off."
+    },
+    {
+     "id": "ap12",
+     "note_text": "A one-word answer is enough: «туризм» for tourism, «работа» for work."
+    },
+    {
+     "id": "ap14",
+     "note_text": "If you are coming for work, carry the company letter or the work permit with you."
+    },
+    {
+     "id": "ap21",
+     "note_text": "«потерялся» means it got lost. This word opens a compensation file straight away."
+    },
+    {
+     "id": "ap22",
+     "note_text": "Without the tag the airport struggles to find the suitcase. Keep it in your pocket, not in the suitcase."
+    },
+    {
+     "id": "ap27",
+     "note_text": "«выход» here is the boarding gate, not the exit from the terminal."
+    },
+    {
+     "id": "ap30",
+     "note_text": "«вылет» is departure. If the flight is delayed, the time changes on the screen, not in conversation."
+    },
+    {
+     "id": "ap36",
+     "note_text": "«стыковка» is a connection. Tell the crew and they help you make it."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/bank": {
+   "file": "en_bank.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "b01",
+     "note_text": "«счёт» is an account. The same word also means the bill in a restaurant, and the situation decides."
+    },
+    {
+     "id": "b04",
+     "note_text": "«карта» is feminine, so it is «нужна», not «нужен»."
+    },
+    {
+     "id": "b05",
+     "note_text": "«обслуживание» is the monthly service fee. Many banks waive it for the first year."
+    },
+    {
+     "id": "b10",
+     "note_text": "«банкомат» is the cash machine. The word looks like English but is not."
+    },
+    {
+     "id": "b12",
+     "note_text": "«снять» is to withdraw, «положить» is to deposit. Both are said at the counter."
+    },
+    {
+     "id": "b15",
+     "note_text": "«курс» is the exchange rate. Ask before you hand over the money."
+    },
+    {
+     "id": "b20",
+     "note_text": "A bank blocks a card when it suspects a transaction. It does not mean it was stolen."
+    },
+    {
+     "id": "b22",
+     "note_text": "The first thing to do if the card is lost. This word stops any withdrawal."
+    },
+    {
+     "id": "b25",
+     "note_text": "«съел» literally means ate. This is the expression Russians actually use."
+    },
+    {
+     "id": "b27",
+     "note_text": "«выписка» is a statement. Banks ask for it in almost any procedure."
+    },
+    {
+     "id": "b33",
+     "note_text": "«реквизиты» are the account details: the number, the bank and the name. You will hear it often."
+    },
+    {
+     "id": "b38",
+     "note_text": "If the code does not arrive, the bank sends one to another registered number. Do not keep retrying."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/doctor": {
+   "file": "en_doctor.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "m01",
+     "note_text": "«врач» is a general doctor. For a specialist, say the type: «стоматолог» is a dentist."
+    },
+    {
+     "id": "m02",
+     "note_text": "Say it at the hotel front desk or to anyone working where you are."
+    },
+    {
+     "id": "m04",
+     "note_text": "«поликлиника» is an outpatient clinic, not a hospital you stay in."
+    },
+    {
+     "id": "m05",
+     "note_text": "A short sentence that opens any door. Literally it means it is bad with me."
+    },
+    {
+     "id": "m07",
+     "note_text": "This word moves you up the queue, so use it only when you really are in a hurry."
+    },
+    {
+     "id": "m10",
+     "note_text": "The shape is fixed: «У меня болит» plus the part of the body. Do not change the order."
+    },
+    {
+     "id": "m11",
+     "note_text": "«живот» is the belly. The same word also means life in another context."
+    },
+    {
+     "id": "m13",
+     "note_text": "Point with your hand as you say it. It works better than ten words you do not know."
+    },
+    {
+     "id": "m16",
+     "note_text": "A different shape: «Меня тошнит», not «У меня». Here the verb lands on you."
+    },
+    {
+     "id": "m18",
+     "note_text": "The word after «на» is the thing you are allergic to. Swap in your own."
+    },
+    {
+     "id": "m23",
+     "note_text": "The answer: «два дня» two days, «неделя» a week, «вчера» yesterday."
+    },
+    {
+     "id": "m26",
+     "note_text": "«рецепт» is the doctor's prescription, not a recipe."
+    },
+    {
+     "id": "m27",
+     "note_text": "«принимать» is the verb used with medicine. A dose is counted in times, not tablets."
+    },
+    {
+     "id": "m30",
+     "note_text": "«от» plus the cause: «от кашля» for a cough, «от температуры» for a temperature."
+    },
+    {
+     "id": "m31",
+     "note_text": "Show the box or the name in writing. Russian brand names are not the same as the international ones."
+    },
+    {
+     "id": "m32",
+     "note_text": "In Russia an antibiotic usually needs a prescription."
+    },
+    {
+     "id": "m35",
+     "note_text": "An important question: many medicines work differently depending on this."
+    },
+    {
+     "id": "m44",
+     "note_text": "If it is a woman speaking, the form is «Я упала». The verb changes with the gender."
+    },
+    {
+     "id": "m48",
+     "note_text": "«справка» is an official paper proving you were ill. Insurance companies ask for it."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/emergency": {
+   "file": "en_emergency.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "e01",
+     "note_text": "One word, said loudly. The most important word on the page."
+    },
+    {
+     "id": "e03",
+     "note_text": "«скорая» is the ambulance. The word alone is understood."
+    },
+    {
+     "id": "e05",
+     "note_text": "It makes people drop the queue and help you. Do not use it unless you really are in a hurry."
+    },
+    {
+     "id": "e09",
+     "note_text": "A strange shape: literally they robbed me. This is the word that opens the report."
+    },
+    {
+     "id": "e10",
+     "note_text": "The shape is «у меня украли» plus the thing. The same shape works for anything."
+    },
+    {
+     "id": "e11",
+     "note_text": "«сумку», not «сумка»: the object of the verb takes an ending."
+    },
+    {
+     "id": "e12",
+     "note_text": "«деньги» is always plural and has no singular in use."
+    },
+    {
+     "id": "e14",
+     "note_text": "«заявление» is the police report. Without it there is no claim and no replacement document."
+    },
+    {
+     "id": "e18",
+     "note_text": "If a thing got lost, it is «потерялся». Here you lost it, so it is «потерял»."
+    },
+    {
+     "id": "e21",
+     "note_text": "«справка» is an official paper proving something. The embassy asks for it before issuing a replacement."
+    },
+    {
+     "id": "e22",
+     "note_text": "Photograph your passport and visa on your phone from day one. The photo saves days."
+    },
+    {
+     "id": "e25",
+     "note_text": "The most common line in a police stop. Do not panic, and take out the passport calmly."
+    },
+    {
+     "id": "e27",
+     "note_text": "When they ask why you are here, this short answer is enough."
+    },
+    {
+     "id": "e31",
+     "note_text": "It is your right, and saying it calmly speeds things up."
+    },
+    {
+     "id": "e37",
+     "note_text": "A rule in every fire, printed on every lift in Russia."
+    },
+    {
+     "id": "e42",
+     "note_text": "«ему» is to him. If the person who needs help is a woman, it is «ей»."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/grammar": {
+   "file": "en_grammar.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "q01",
+     "note_text": "«номер» is masculine, ending in a consonant, so the adjective «новый» is masculine too."
+    },
+    {
+     "id": "q02",
+     "note_text": "«карта» is feminine, ending in а, so the adjective becomes «новая» and takes an а."
+    },
+    {
+     "id": "q03",
+     "note_text": "«ключ» is masculine: it ends in ч, a consonant, and the adjective stays masculine."
+    },
+    {
+     "id": "q04",
+     "note_text": "«меню» is neuter, ending in ю, and it does not change; the adjective becomes «новое»."
+    },
+    {
+     "id": "q05",
+     "note_text": "«он» is he. The adjective «готов» has no feminine ending."
+    },
+    {
+     "id": "q06",
+     "note_text": "«она» is she. The adjective takes the feminine ending а."
+    },
+    {
+     "id": "q07",
+     "note_text": "The first case: the subject. Its question is «кто?», who."
+    },
+    {
+     "id": "q08",
+     "note_text": "The fourth case: the object. Its question is «кого?». The noun takes an я."
+    },
+    {
+     "id": "q09",
+     "note_text": "The third case: the person you give something to. Its question is «кому?». The noun takes ю."
+    },
+    {
+     "id": "q10",
+     "note_text": "The fifth case: the person you do something with. After «с» the noun takes an ending."
+    },
+    {
+     "id": "q11",
+     "note_text": "The sixth case: talking about someone. After «о» the noun takes е."
+    },
+    {
+     "id": "q12",
+     "note_text": "The second case after «у»: at, with. Its question is «у кого?», at whose place."
+    },
+    {
+     "id": "q13",
+     "note_text": "«звонить» takes the third case. Calling whom is «кому»."
+    },
+    {
+     "id": "q14",
+     "note_text": "After «без» the noun takes an а: сахар becomes сахара. A sentence a waiter uses every day."
+    },
+    {
+     "id": "q15",
+     "note_text": "«я» takes ю."
+    },
+    {
+     "id": "q16",
+     "note_text": "«ты» takes ешь."
+    },
+    {
+     "id": "q17",
+     "note_text": "«он» and «она» share the same ending, ет."
+    },
+    {
+     "id": "q18",
+     "note_text": "Exactly the same sentence. The only difference is the pronoun."
+    },
+    {
+     "id": "q19",
+     "note_text": "«мы» takes ем."
+    },
+    {
+     "id": "q20",
+     "note_text": "«вы» takes ете. The same form is the polite form for one person."
+    },
+    {
+     "id": "q21",
+     "note_text": "«они» takes ют."
+    },
+    {
+     "id": "q22",
+     "note_text": "The same endings on any verb: говорю, говоришь, говорит."
+    },
+    {
+     "id": "q23",
+     "note_text": "«вы» here is also the polite form for one person, not only the plural."
+    },
+    {
+     "id": "q24",
+     "note_text": "«они» with «говорить» takes ят, not ют. A verb ending in ить conjugates this way."
+    },
+    {
+     "id": "q25",
+     "note_text": "«не» goes straight before the verb."
+    },
+    {
+     "id": "q26",
+     "note_text": "«не» goes before a noun too, not only before a verb."
+    },
+    {
+     "id": "q27",
+     "note_text": "With «нет» the noun takes the second case: вода becomes воды."
+    },
+    {
+     "id": "q28",
+     "note_text": "A plural with «нет» takes ов. This is the front desk sentence of the day."
+    },
+    {
+     "id": "q30",
+     "note_text": "The question keeps the word order of the sentence and the voice rises at the end."
+    },
+    {
+     "id": "q31",
+     "note_text": "«где» comes first. No extra word is needed."
+    },
+    {
+     "id": "q32",
+     "note_text": "Literally it is how are you called, not a word-for-word translation."
+    },
+    {
+     "id": "q33",
+     "note_text": "A question word on its own, said in a normal tone, not an aggressive one."
+    },
+    {
+     "id": "q35",
+     "note_text": "There is no is here. «это» does the work."
+    },
+    {
+     "id": "q36",
+     "note_text": "«вот» is here it is. You use it as you hand something over."
+    },
+    {
+     "id": "q37",
+     "note_text": "I am a waiter, with no verb. «я есть официант» is understood strangely."
+    },
+    {
+     "id": "q38",
+     "note_text": "«не» plus the adjective, again with no verb."
+    },
+    {
+     "id": "q39",
+     "note_text": "«есть» is used with having, not with adjectives."
+    },
+    {
+     "id": "q40",
+     "note_text": "«первый» is masculine with «день». For the first shift, «первая смена», it becomes «первая»."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/greetings": {
+   "file": "en_greetings.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "g01",
+     "note_text": "Formal. Said to anyone who is not a friend, and always to a guest."
+    },
+    {
+     "id": "g02",
+     "note_text": "Between friends only. Said to a stranger, it reads as rude."
+    },
+    {
+     "id": "g03",
+     "note_text": "Roughly until noon."
+    },
+    {
+     "id": "g04",
+     "note_text": "From noon to evening. The safest greeting if you are unsure of the time."
+    },
+    {
+     "id": "g07",
+     "note_text": "A politeness question, not a real one. «Хорошо, спасибо» is a full answer."
+    },
+    {
+     "id": "g08",
+     "note_text": "The same question in the formal form, for an older guest or a manager."
+    },
+    {
+     "id": "g09",
+     "note_text": "«вас», not «тебя». That is the mark of respect."
+    },
+    {
+     "id": "g10",
+     "note_text": "Your name goes straight after it. A foreign name is said as it is."
+    },
+    {
+     "id": "g11",
+     "note_text": "The usual reply when you are introduced."
+    },
+    {
+     "id": "g12",
+     "note_text": "A short question that turns the conversation back to the other person."
+    },
+    {
+     "id": "g14",
+     "note_text": "It pleases Russians a lot, and it opens up a lot of conversation. Swap the country for your own: «Я из ...» plus the country."
+    },
+    {
+     "id": "g19",
+     "note_text": "The same word means please and you're welcome. The situation decides."
+    },
+    {
+     "id": "g20",
+     "note_text": "Another reply to thanks, lighter than «Пожалуйста»."
+    },
+    {
+     "id": "g21",
+     "note_text": "Used as an apology and also to get someone's attention."
+    },
+    {
+     "id": "g22",
+     "note_text": "Heavier than «Извините», said when the fault is clear."
+    },
+    {
+     "id": "g23",
+     "note_text": "Literally there is nothing frightening. The reply that settles a situation."
+    },
+    {
+     "id": "g26",
+     "note_text": "The most important sentence on the page. Say it instead of smiling and pretending to follow."
+    },
+    {
+     "id": "g29",
+     "note_text": "Admitting it makes a Russian simplify their speech, it does not annoy them."
+    },
+    {
+     "id": "g32",
+     "note_text": "For when you want a word and you are pointing at something."
+    },
+    {
+     "id": "g33",
+     "note_text": "Useful with names and addresses that are hard to pronounce."
+    },
+    {
+     "id": "g40",
+     "note_text": "One word that works in twenty situations: may I come in, may I take this, may I pass?"
+    },
+    {
+     "id": "g44",
+     "note_text": "Lighter than the one before it, and for people who will really meet again."
+    },
+    {
+     "id": "g45",
+     "note_text": "Between friends only."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-air-conditioning-not-working": {
+   "file": "en_guest-says-air-conditioning-not-working.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-045",
+     "note_text": "Follow it with a number of minutes, not with the word soon. If it cannot be fixed today, the next line is a room move: Могу поменять номер."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-i-have-a-booking": {
+   "file": "en_guest-says-i-have-a-booking.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-009",
+     "note_text": "Ask for the name and the dates before you say anything about the system. If you cannot find it, do not start with no: ask how the surname is spelled, then look again."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-key-card-not-working": {
+   "file": "en_guest-says-key-card-not-working.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-024",
+     "note_text": "Hand over the new card before asking anything. A question first sounds like an accusation, and the guest has already been standing in a corridor."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-late-checkout": {
+   "file": "en_guest-says-late-checkout.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "greetings-041",
+     "note_text": "Конечно is only the first half. The second half is the time: до двух часов (until two o'clock), and whether it costs anything. A yes with no time is a second conversation."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-more-towels": {
+   "file": "en_guest-says-more-towels.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-041",
+     "note_text": "Say when, not just that you will. Через пятнадцать минут (in fifteen minutes) is the part the guest remembers, and the part that makes the request checkable."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-no-hot-water": {
+   "file": "en_guest-says-no-hot-water.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-046",
+     "note_text": "If you already know it is the whole building, say so and give the time it comes back. A guest forgives a boiler. A guest does not forgive being told a technician is coming when nobody is coming."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-nut-allergy": {
+   "file": "en_guest-says-nut-allergy.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "taking-orders-034",
+     "note_text": "This is the reply to give when you do not know, and it is not the same as I'll check. Ask it out loud in front of the guest so they hear the question going to the kitchen, then bring back the answer, yes or no."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-the-bill": {
+   "file": "en_guest-says-the-bill.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-054",
+     "note_text": "If the card machine is coming, say so in the same breath: Сейчас принесу терминал (I'll bring the card machine now). A guest left waiting with no words assumes they were forgotten."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-what-time-is-breakfast": {
+   "file": "en_guest-says-what-time-is-breakfast.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-029",
+     "note_text": "Say the place too, and whether it is included: Завтрак на первом этаже, с семи до десяти. The guest who asks twice is usually asking where."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/guest-says-wi-fi-not-working": {
+   "file": "en_guest-says-wi-fi-not-working.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-046",
+     "note_text": "If the technician is not free in the next few minutes, add Одну минуту, пожалуйста (one moment, please) and give a time. The time is what stops the guest coming back down."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/hotel-reception": {
+   "file": "en_hotel-reception.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "h01",
+     "note_text": "In a big hotel the guest has already seen the name at the airport and on the signs, so saying it here reassures them they are in the right place."
+    },
+    {
+     "id": "h03",
+     "note_text": "«заселиться» is to check in, to get into the room. Its opposite is «выехать», to check out."
+    },
+    {
+     "id": "h05",
+     "note_text": "Say it while you are looking at the screen. A long silence confuses a guest more than the wait itself."
+    },
+    {
+     "id": "h10",
+     "note_text": "Russians put the passport on the counter without a word, so hold out your hand and take it instead of asking again."
+    },
+    {
+     "id": "h11",
+     "note_text": "A small sentence that reassures. «система» is said sistyema, not sistema."
+    },
+    {
+     "id": "h15",
+     "note_text": "«две ночи», not «два ночи». If the number is different, do not correct the guest, ask: «на две ночи?»"
+    },
+    {
+     "id": "h18",
+     "note_text": "«с видом на море» means with a sea view. In a resort town that changes the price, so do not say it unless you are sure."
+    },
+    {
+     "id": "h21",
+     "note_text": "Russian floor numbers run in order: первый, второй, третий, четвёртый. Their first floor is our ground floor."
+    },
+    {
+     "id": "h25",
+     "note_text": "Say it while showing the movement with your hand. Russians often ask «как открыть?», how do I open it?"
+    },
+    {
+     "id": "h28",
+     "note_text": "«в номере» means inside the room. The difference between «в» and «на» matters: «на этаже» on the floor, «в номере» in the room."
+    },
+    {
+     "id": "h29",
+     "note_text": "«с ... до ...» is the pattern, from one time to another. If breakfast runs to 10:30, say «до половины одиннадцатого»."
+    },
+    {
+     "id": "h31",
+     "note_text": "«вай-фай» has entered Russian as it is. A guest may say wi-fi in English, and both are understood."
+    },
+    {
+     "id": "h34",
+     "note_text": "«во сколько» means at what time. If you hear «сколько» alone, they are asking about an amount, not a time."
+    },
+    {
+     "id": "h38",
+     "note_text": "It means may I leave the luggage here, usually after check-out or before check-in."
+    },
+    {
+     "id": "h40",
+     "note_text": "«поздний выезд» is a late check-out. It is a paid service in most hotels, so do not promise it before you check."
+    },
+    {
+     "id": "h44",
+     "note_text": "A formal line that is expected in hotels. Say it while you are moving to fix the problem, not while standing still."
+    },
+    {
+     "id": "h47",
+     "note_text": "Do not say this before you have confirmed there is actually a free room. A promise that is not kept upsets people more than the problem."
+    },
+    {
+     "id": "h51",
+     "note_text": "A short sentence you will hear about everything: the air conditioning, the television, the lamp, the card. Ask «что именно?», what exactly."
+    },
+    {
+     "id": "h56",
+     "note_text": "This line shows up in reviews as a sign of good service. Say it as you hand over the bill, not while walking away."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/housing": {
+   "file": "en_housing.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "r01",
+     "note_text": "«квартира» is a whole flat, «комната» is a room in a shared flat."
+    },
+    {
+     "id": "r02",
+     "note_text": "«комната» is feminine, so it is «нужна», not «нужен»."
+    },
+    {
+     "id": "r06",
+     "note_text": "«рядом» means nearby. This sentence reassures a landlord that you will be a quiet tenant."
+    },
+    {
+     "id": "r09",
+     "note_text": "After «от» the noun takes an ending: центр becomes центра."
+    },
+    {
+     "id": "r10",
+     "note_text": "«комнат» is the plural after a number. The shape changes with the plural."
+    },
+    {
+     "id": "r14",
+     "note_text": "The most important question in Russia. If the answer is «иногда», there is a problem."
+    },
+    {
+     "id": "r16",
+     "note_text": "The shape is not «я нравлюсь». The thing is what pleases you."
+    },
+    {
+     "id": "r19",
+     "note_text": "«залог» is a deposit that comes back, not a first payment."
+    },
+    {
+     "id": "r24",
+     "note_text": "«включая» means including. If it is not included, ask what it costs per month."
+    },
+    {
+     "id": "r30",
+     "note_text": "«счётчик» is the meter. Photograph it on the first day, before you move in."
+    },
+    {
+     "id": "r33",
+     "note_text": "After «нет» both the adjective and the noun change: горячая вода becomes горячей воды."
+    },
+    {
+     "id": "r34",
+     "note_text": "«сломался» is for things that work on their own. If you broke it, it is «я сломал»."
+    },
+    {
+     "id": "r36",
+     "note_text": "«мастер» is the repairman. The landlord usually pays, so agree that before he comes."
+    },
+    {
+     "id": "r38",
+     "note_text": "«ключ» becomes «ключа» after «нет»."
+    },
+    {
+     "id": "r42",
+     "note_text": "If you hear this from the landlord, it means you have to deal with it yourself."
+    },
+    {
+     "id": "r44",
+     "note_text": "Do not sign anything you do not understand. Photograph it and read it first."
+    },
+    {
+     "id": "r46",
+     "note_text": "«через» plus a period means after. Giving a month's notice is a condition in most contracts."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/job-interview": {
+   "file": "en_job-interview.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "j01",
+     "note_text": "Swap in your own name. A foreign name is said as it is, not translated."
+    },
+    {
+     "id": "j02",
+     "note_text": "It opens the interview comfortably and signals that you respect their time."
+    },
+    {
+     "id": "j04",
+     "note_text": "Age in Russian uses «мне», not «я». The shape is fixed."
+    },
+    {
+     "id": "j05",
+     "note_text": "«работал» is I worked, past. «работаю» is I work, present. One letter makes the difference."
+    },
+    {
+     "id": "j07",
+     "note_text": "«опыт» is experience. The number takes «года» after 2, 3 and 4."
+    },
+    {
+     "id": "j10",
+     "note_text": "The most common opening question in any interview. The answer is 30 seconds, not three minutes."
+    },
+    {
+     "id": "j12",
+     "note_text": "«в» plus a place changes its ending: Шарм-эль-Шейх becomes Шарм-эль-Шейхе."
+    },
+    {
+     "id": "j14",
+     "note_text": "«рекомендации» are references from a previous manager. One sheet of them strengthens your file more than ten sentences."
+    },
+    {
+     "id": "j16",
+     "note_text": "This is the strongest sentence you can say in an interview in Sharm or Hurghada."
+    },
+    {
+     "id": "j17",
+     "note_text": "«умею» is I can do something, a skill, not «знаю», which is knowing a fact."
+    },
+    {
+     "id": "j21",
+     "note_text": "Honesty here builds trust. A manager finds out your level in the first shift."
+    },
+    {
+     "id": "j23",
+     "note_text": "«касса» is the till. A skill wanted in every restaurant."
+    },
+    {
+     "id": "j26",
+     "note_text": "The strengths question comes in every interview. Your answer should be two things, not ten."
+    },
+    {
+     "id": "j29",
+     "note_text": "Days of the week change after «с»: понедельник becomes понедельника."
+    },
+    {
+     "id": "j30",
+     "note_text": "«выходные» is the weekend. In tourism that is a big advantage."
+    },
+    {
+     "id": "j32",
+     "note_text": "«график» is the shift rota. Ask for it in writing."
+    },
+    {
+     "id": "j35",
+     "note_text": "A normal question in Russia. Do not be shy about it, but ask it after you have presented yourself."
+    },
+    {
+     "id": "j37",
+     "note_text": "«жильё» is housing. In hotels it is often included, and you have to check."
+    },
+    {
+     "id": "j41",
+     "note_text": "«оформить документы» is to process the official papers. Important if you need a work permit."
+    },
+    {
+     "id": "j47",
+     "note_text": "Asking to see the place before accepting shows you are serious."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/numbers": {
+   "file": "en_numbers.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "n23",
+     "note_text": "«сорок» is the odd one. Nothing in it says forty, so learn it as it is."
+    },
+    {
+     "id": "n25",
+     "note_text": "It is said «шестьдесят» with the t turning into a soft d sound, not as two separate words."
+    },
+    {
+     "id": "n31",
+     "note_text": "Guests say this to you, and you ask it back. «сколько» alone means how many, «сколько стоит» means how much it costs."
+    },
+    {
+     "id": "n32",
+     "note_text": "You say it as you put the bill down: «итого — тысяча двести». The stress is on the second syllable."
+    },
+    {
+     "id": "n39",
+     "note_text": "«евро» never changes at all. One euro, ten euro, the same word."
+    },
+    {
+     "id": "n44",
+     "note_text": "«двести» is 200. A hundred, three hundred and four hundred have their own words: сто, двести, триста, четыреста."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/phone": {
+   "file": "en_phone.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "ph01",
+     "note_text": "«карта» is feminine, so it is «нужна». The word itself is said as it is."
+    },
+    {
+     "id": "ph02",
+     "note_text": "«оператор» is the network. Russia has four big ones, and coverage differs from city to city."
+    },
+    {
+     "id": "ph06",
+     "note_text": "«на» plus a period means for that long: «на неделю» for a week."
+    },
+    {
+     "id": "ph07",
+     "note_text": "A SIM in Russia is registered to a name, so the passport is required."
+    },
+    {
+     "id": "ph09",
+     "note_text": "The most common question in any hotel or cafe."
+    },
+    {
+     "id": "ph13",
+     "note_text": "«подключиться» is to connect. This verb comes with every network."
+    },
+    {
+     "id": "ph17",
+     "note_text": "«пополнить счёт» is to top up. The verb is used for phones and for bank accounts."
+    },
+    {
+     "id": "ph21",
+     "note_text": "«деньги» is plural, so the verb is plural too: пришли."
+    },
+    {
+     "id": "ph24",
+     "note_text": "«баланс» is the balance, the same as English."
+    },
+    {
+     "id": "ph25",
+     "note_text": "«включается» is turns on, «заряжается» is charges. Both are said constantly in a shop."
+    },
+    {
+     "id": "ph26",
+     "note_text": "«экран» is the screen. «разбился» means it broke."
+    },
+    {
+     "id": "ph28",
+     "note_text": "Do not charge it. That is what kills the board."
+    },
+    {
+     "id": "ph30",
+     "note_text": "«звук» is sound. After «нет» it takes an ending: нет звука."
+    },
+    {
+     "id": "ph34",
+     "note_text": "«ремонт» is repair, and the shop itself is called «ремонт»."
+    },
+    {
+     "id": "ph39",
+     "note_text": "Without a written guarantee, do not leave the phone."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/restaurant": {
+   "file": "en_restaurant.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "c01",
+     "note_text": "«на двоих» is for two. Swap in the number: «на троих» for three."
+    },
+    {
+     "id": "c04",
+     "note_text": "«вечера» is in the evening. Without it the time is understood as the morning."
+    },
+    {
+     "id": "c05",
+     "note_text": "Your name goes straight after it. A foreign name is said as it is."
+    },
+    {
+     "id": "c10",
+     "note_text": "The best question in any restaurant. The waiter knows what is good today."
+    },
+    {
+     "id": "c12",
+     "note_text": "«постное» is food without meat or dairy, and it matters to anyone fasting."
+    },
+    {
+     "id": "c14",
+     "note_text": "Say it before you order, not after the plate arrives."
+    },
+    {
+     "id": "c15",
+     "note_text": "After «без» the word takes an ending: острое becomes острого."
+    },
+    {
+     "id": "c16",
+     "note_text": "«воды», not «вода»: after «можно» the request takes this form."
+    },
+    {
+     "id": "c17",
+     "note_text": "The simplest way to order: «я буду» plus the thing. Russians use it every day."
+    },
+    {
+     "id": "c24",
+     "note_text": "«не то» means not that. This sentence opens a correction without a fight."
+    },
+    {
+     "id": "c27",
+     "note_text": "«полчаса» is half an hour, one word."
+    },
+    {
+     "id": "c29",
+     "note_text": "Strong. Use it if the food is really bad, not just not to your taste."
+    },
+    {
+     "id": "c33",
+     "note_text": "«вместе» is together, for one bill for the whole table."
+    },
+    {
+     "id": "c38",
+     "note_text": "This is how you tip: leave the change. Literally I do not need the change."
+    },
+    {
+     "id": "c40",
+     "note_text": "«чаевые» is the tip. Many restaurants put it on the bill."
+    },
+    {
+     "id": "c42",
+     "note_text": "Check the bill before you pay. Mistakes happen, and correcting them is easier while you are at the table."
+    },
+    {
+     "id": "c43",
+     "note_text": "«чек» is the paper itself, «счёт» is the amount. Both are said."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-bar": {
+   "file": "en_russian-for-bar.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "taking-orders-001",
+     "note_text": "An opening question. If the guest is still reading the menu, leave them and come back."
+    },
+    {
+     "id": "taking-orders-002",
+     "note_text": "Lighter than the line before. If they say «ещё нет», they need time: step away."
+    },
+    {
+     "id": "taking-orders-003",
+     "note_text": "This line is the guest's. Answer «Конечно» and actually come back in a few minutes."
+    },
+    {
+     "id": "taking-orders-004",
+     "note_text": "A polite alternative to standing over them and waiting."
+    },
+    {
+     "id": "taking-orders-005",
+     "note_text": "It saves time: drinks leave the bar before the kitchen sends anything."
+    },
+    {
+     "id": "taking-orders-006",
+     "note_text": "If they ask for something you do not have: «К сожалению, этого нет», then offer an alternative."
+    },
+    {
+     "id": "taking-orders-007",
+     "note_text": "In hotels with free water this question decides between a bottle and a glass."
+    },
+    {
+     "id": "taking-orders-008",
+     "note_text": "Ice is not a detail for Russians. Many guests ask for extra."
+    },
+    {
+     "id": "taking-orders-009",
+     "note_text": "«свежевыжатый» is freshly squeezed. If you have none: «только из бутылки»."
+    },
+    {
+     "id": "taking-orders-010",
+     "note_text": "«бокал» is a wine glass, «стакан» an ordinary one. Match the glass to the drink."
+    },
+    {
+     "id": "taking-orders-011",
+     "note_text": "A small question that saves a second request ten minutes later."
+    },
+    {
+     "id": "taking-orders-012",
+     "note_text": "«покрепче» literally means stronger, and it means alcohol. Do not ask it where you do not serve."
+    },
+    {
+     "id": "taking-orders-037",
+     "note_text": "Repeating the order out loud is the single best way to stop a mistake."
+    },
+    {
+     "id": "taking-orders-038",
+     "note_text": "«значит» means so. Start with it so the guest listens."
+    },
+    {
+     "id": "taking-orders-039",
+     "note_text": "The last confirmation before you leave the table."
+    },
+    {
+     "id": "taking-orders-040",
+     "note_text": "A light question, and a chance for the guest to correct the order before it reaches the kitchen."
+    },
+    {
+     "id": "taking-orders-041",
+     "note_text": "«итого» is the total. Useful when the guest asks how many dishes that is."
+    },
+    {
+     "id": "taking-orders-042",
+     "note_text": "This line closes the order and settles the guest."
+    },
+    {
+     "id": "taking-orders-043",
+     "note_text": "Ask once after taking the order. Asking again irritates."
+    },
+    {
+     "id": "taking-orders-044",
+     "note_text": "For when the guest adds something after the order is closed."
+    },
+    {
+     "id": "taking-orders-045",
+     "note_text": "«десерт» is dessert. In most restaurants it is ordered separately."
+    },
+    {
+     "id": "taking-orders-046",
+     "note_text": "The guest says it when adding. Fix the paper before the kitchen sees it."
+    },
+    {
+     "id": "taking-orders-047",
+     "note_text": "The closing question. If they say «да, всё», the order is complete."
+    },
+    {
+     "id": "taking-orders-048",
+     "note_text": "The guest's own closing line: it means that is enough, not I want nothing at all."
+    },
+    {
+     "id": "taking-orders-049",
+     "note_text": "The last chance before you leave the table."
+    },
+    {
+     "id": "taking-orders-050",
+     "note_text": "«готовится» means it is being made now. It tells the guest the order arrived."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-cashier": {
+   "file": "en_russian-for-cashier.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "shopping-029",
+     "note_text": "Without the receipt a return is very hard."
+    },
+    {
+     "id": "shopping-036",
+     "note_text": "«брак» means a manufacturing defect. It is stronger than «плохо» and makes the return your right."
+    },
+    {
+     "id": "shopping-039",
+     "note_text": "A short question you will hear about everything: the air conditioner, the TV, the bulb, the card. Ask «что именно?» meaning «what exactly?»"
+    },
+    {
+     "id": "shopping-040",
+     "note_text": "Without a written guarantee, do not let the phone out of your hands."
+    },
+    {
+     "id": "shopping-048",
+     "note_text": "Russian numbers are said fast. A piece of paper is safer."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/air-conditioning": {
+   "file": "en_russian-for-complaints_air-conditioning.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-air-conditio-01",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "complaints-005",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-air-conditio-02",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-air-conditio-04",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-air-conditio-05",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/escalating-to-the-manager": {
+   "file": "en_russian-for-complaints_escalating-to-the-manager.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-escalating-t-01",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/no-hot-water": {
+   "file": "en_russian-for-complaints_no-hot-water.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-no-hot-water-01",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "complaints-005",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-no-hot-water-04",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-no-hot-water-05",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/noise": {
+   "file": "en_russian-for-complaints_noise.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-noise-01",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "complaints-005",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-noise-04",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-noise-02",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/room-not-as-booked": {
+   "file": "en_russian-for-complaints_room-not-as-booked.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-room-not-as--01",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "complaints-060",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/room-not-clean": {
+   "file": "en_russian-for-complaints_room-not-clean.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-room-not-cle-01",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-room-not-cle-04",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-room-not-cle-05",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/something-is-broken": {
+   "file": "en_russian-for-complaints_something-is-broken.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-something-is-01",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "complaints-005",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-something-is-03",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-something-is-05",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/the-bill": {
+   "file": "en_russian-for-complaints_the-bill.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-the-bill-05",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-complaints/wi-fi": {
+   "file": "en_russian-for-complaints_wi-fi.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "cmp-wi-fi-01",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-wi-fi-04",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "complaints-005",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-wi-fi-02",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "cmp-wi-fi-05",
+     "note_text": "Also on the reception page"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-housekeeping": {
+   "file": "en_russian-for-housekeeping.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "hotel-reception-005",
+     "note_text": "Say it while you search the system. Long silence confuses the guest more than the wait itself."
+    },
+    {
+     "id": "hotel-reception-041",
+     "note_text": "Say when, not just that you will. Через пятнадцать минут (in fifteen minutes) is the part the guest remembers, and the part that makes the request checkable."
+    },
+    {
+     "id": "hotel-reception-044",
+     "note_text": "A formal, expected sentence in hotels. Say it as you move to fix things, not standing still."
+    },
+    {
+     "id": "hotel-reception-045",
+     "note_text": "Follow it with a number of minutes, not with the word soon. If it cannot be fixed today, the next line is a room move: Могу поменять номер."
+    },
+    {
+     "id": "hotel-reception-046",
+     "note_text": "If you already know it is the whole building, say so and give the time it comes back. A guest forgives a boiler. A guest does not forgive being told a technician is coming when nobody is coming."
+    },
+    {
+     "id": "hotel-reception-047",
+     "note_text": "Do not say it before you have checked that a room is really free. A promise you cannot keep upsets the guest more than the problem itself."
+    },
+    {
+     "id": "hotel-reception-048",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "hotel-reception-049",
+     "note_text": "Also on the reception page"
+    },
+    {
+     "id": "hotel-reception-050",
+     "note_text": "After «нет» the adjective and the noun change: горячая вода → горячей воды."
+    },
+    {
+     "id": "hotel-reception-051",
+     "note_text": "A short question you will hear about everything: the air conditioner, the TV, the bulb, the card. Ask «что именно?» meaning «what exactly?»"
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-kitchen": {
+   "file": "en_russian-for-kitchen.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "taking-orders-013",
+     "note_text": "«на горячее» means the main course, the hot plate that comes after the starters."
+    },
+    {
+     "id": "taking-orders-014",
+     "note_text": "Russians start with a starter and a salad before the main course."
+    },
+    {
+     "id": "taking-orders-015",
+     "note_text": "This question prevents the most expensive mistake: one plate too many or one too few."
+    },
+    {
+     "id": "taking-orders-016",
+     "note_text": "«порция» is the unit the kitchen counts by."
+    },
+    {
+     "id": "taking-orders-017",
+     "note_text": "Say it when two guests ask for something to share."
+    },
+    {
+     "id": "taking-orders-018",
+     "note_text": "A warning worth saying: it prevents an oversized order and puts the guest at ease."
+    },
+    {
+     "id": "taking-orders-019",
+     "note_text": "«закуски» are the cold starters. If they are not ready yet: «через пять минут»."
+    },
+    {
+     "id": "taking-orders-020",
+     "note_text": "A clear time is better than «сейчас»; «сейчас» means the guest asks again every five minutes."
+    },
+    {
+     "id": "taking-orders-021",
+     "note_text": "One question opens up every detail of how the dish is cooked."
+    },
+    {
+     "id": "taking-orders-022",
+     "note_text": "«прожарка» is how far the meat is cooked. For steak and burgers, not for chicken."
+    },
+    {
+     "id": "taking-orders-023",
+     "note_text": "If the guest does not know how to ask, these two options say what they want."
+    },
+    {
+     "id": "taking-orders-024",
+     "note_text": "«получше» means a little better, here a little more cooked."
+    },
+    {
+     "id": "taking-orders-025",
+     "note_text": "«острое» means spicy. A guest who says this really does not want it spicy."
+    },
+    {
+     "id": "taking-orders-026",
+     "note_text": "«поменьше» means a little less. Older guests say it more often."
+    },
+    {
+     "id": "taking-orders-027",
+     "note_text": "«гарнир» Et ya da tavukla gelen garnitür."
+    },
+    {
+     "id": "taking-orders-028",
+     "note_text": "These three are the most requested sides on every menu."
+    },
+    {
+     "id": "taking-orders-029",
+     "note_text": "For a guest who wants everything on a separate plate."
+    },
+    {
+     "id": "taking-orders-030",
+     "note_text": "For Russians bread is part of the meal, not an extra."
+    },
+    {
+     "id": "taking-orders-031",
+     "note_text": "An empty plate for sharing. Russian groups ask for it often."
+    },
+    {
+     "id": "taking-orders-032",
+     "note_text": "Ask before you take the order, not after."
+    },
+    {
+     "id": "taking-orders-033",
+     "note_text": "Write it down the moment you hear it, and go to the kitchen before anything else."
+    },
+    {
+     "id": "taking-orders-034",
+     "note_text": "Nuts are the most dangerous allergy in restaurants. If you are not sure, ask the kitchen."
+    },
+    {
+     "id": "taking-orders-035",
+     "note_text": "«глютен» is gluten. A guest who asks this usually has coeliac disease."
+    },
+    {
+     "id": "taking-orders-036",
+     "note_text": "«повар» is the chef. Promising to ask is better than guessing."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/russian-for-shop": {
+   "file": "en_russian-for-shop.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "shopping-002",
+     "note_text": "This line lets the shop assistant leave you alone without being rude."
+    },
+    {
+     "id": "shopping-004",
+     "note_text": "The most useful line in a shop. The word you are looking for goes straight after it."
+    },
+    {
+     "id": "shopping-015",
+     "note_text": "The colour comes before the noun: «красная футболка» is a red shirt, and the adjective takes the same feminine ending."
+    },
+    {
+     "id": "shopping-021",
+     "note_text": "«скидка» is a discount, not a bribe or a haggle. In big shops it is printed on the shelf."
+    },
+    {
+     "id": "shopping-022",
+     "note_text": "In a big shop the answer is «нет». In a market it is a normal question."
+    },
+    {
+     "id": "shopping-024",
+     "note_text": "«возьму» means I'll take it. This is the word that closes a sale."
+    },
+    {
+     "id": "shopping-047",
+     "note_text": "The most important line on this page. Say it instead of smiling and pretending you understood."
+    },
+    {
+     "id": "shopping-048",
+     "note_text": "Russian numbers come fast. Paper is safer."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/shopping": {
+   "file": "en_shopping.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "s02",
+     "note_text": "This sentence makes the assistant leave you alone without being offended."
+    },
+    {
+     "id": "s04",
+     "note_text": "The most useful sentence in a shop. The word you are looking for goes straight after it."
+    },
+    {
+     "id": "s15",
+     "note_text": "The colour comes before the noun: «красная футболка» is the red shirt, and the adjective takes the same feminine ending."
+    },
+    {
+     "id": "s21",
+     "note_text": "«скидка» is a discount, not a bribe and not haggling. In big shops it is written on the shelf."
+    },
+    {
+     "id": "s22",
+     "note_text": "In big shops the answer is no. In a market it is normal."
+    },
+    {
+     "id": "s24",
+     "note_text": "«возьму» means I'll take it. The word that closes a sale."
+    },
+    {
+     "id": "s29",
+     "note_text": "Without the receipt a return is very hard."
+    },
+    {
+     "id": "s36",
+     "note_text": "«брак» means a manufacturing fault. This word is stronger than «плохо» and makes the return a right."
+    },
+    {
+     "id": "s48",
+     "note_text": "Russian numbers come fast. Paper is safer."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/taking-orders": {
+   "file": "en_taking-orders.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "o01",
+     "note_text": "An opening question. If the guest is still looking at the menu, leave them and come back."
+    },
+    {
+     "id": "o02",
+     "note_text": "Lighter than the one before. If they say «ещё нет», they need time, so walk away."
+    },
+    {
+     "id": "o03",
+     "note_text": "This one is the guest's line. Your answer is «Конечно», and you really do come back."
+    },
+    {
+     "id": "o04",
+     "note_text": "A polite alternative to standing over them and waiting."
+    },
+    {
+     "id": "o05",
+     "note_text": "It saves time, because drinks come from the bar before the kitchen."
+    },
+    {
+     "id": "o06",
+     "note_text": "If they ask for something you do not have: «К сожалению, этого нет» and offer an alternative."
+    },
+    {
+     "id": "o07",
+     "note_text": "In hotels with free water, this decides a bottle or a glass."
+    },
+    {
+     "id": "o08",
+     "note_text": "Ice is not a detail for Russians. Many ask for extra."
+    },
+    {
+     "id": "o09",
+     "note_text": "«свежевыжатый» is freshly squeezed. If you do not have it, say «только из бутылки»."
+    },
+    {
+     "id": "o10",
+     "note_text": "«бокал» is a wine glass, «стакан» is an ordinary glass. Use the one that matches the drink."
+    },
+    {
+     "id": "o11",
+     "note_text": "A small question that saves a second request ten minutes later."
+    },
+    {
+     "id": "o12",
+     "note_text": "«покрепче» literally means stronger and is understood as alcohol. Do not ask it where nothing is served."
+    },
+    {
+     "id": "o13",
+     "note_text": "«на горячее» is the hot main course, the one after the starters."
+    },
+    {
+     "id": "o14",
+     "note_text": "Russians start with starters and salads before the main."
+    },
+    {
+     "id": "o15",
+     "note_text": "This question prevents the most expensive mistake: one portion too many or too few."
+    },
+    {
+     "id": "o16",
+     "note_text": "«порция» is the unit the kitchen counts in."
+    },
+    {
+     "id": "o17",
+     "note_text": "Say it when two guests ask about something to share."
+    },
+    {
+     "id": "o18",
+     "note_text": "A warning worth giving. It prevents an extra order and puts the guest at ease."
+    },
+    {
+     "id": "o19",
+     "note_text": "«закуски» are the cold starters. If they are not ready: «через пять минут»."
+    },
+    {
+     "id": "o20",
+     "note_text": "A specific time beats «сейчас», which makes the guest ask every few minutes."
+    },
+    {
+     "id": "o21",
+     "note_text": "One question that opens every detail of cooking."
+    },
+    {
+     "id": "o22",
+     "note_text": "«прожарка» is how well done. For steak and burgers, not for chicken."
+    },
+    {
+     "id": "o23",
+     "note_text": "If the guest is not sure what to ask for, these two options make it clear."
+    },
+    {
+     "id": "o24",
+     "note_text": "«получше» is a little better, meaning more thoroughly cooked."
+    },
+    {
+     "id": "o25",
+     "note_text": "«острое» is spicy. A guest who says it means it."
+    },
+    {
+     "id": "o26",
+     "note_text": "«поменьше» is a little less. Older guests say it often."
+    },
+    {
+     "id": "o27",
+     "note_text": "«гарнир» is the side served with meat or chicken."
+    },
+    {
+     "id": "o28",
+     "note_text": "These three are the most common side on any menu."
+    },
+    {
+     "id": "o29",
+     "note_text": "For a guest who wants everything on its own plate."
+    },
+    {
+     "id": "o30",
+     "note_text": "For Russians bread is part of the meal, not an extra."
+    },
+    {
+     "id": "o31",
+     "note_text": "An empty plate for sharing. Russian groups ask for it often."
+    },
+    {
+     "id": "o32",
+     "note_text": "Ask before you take the order, not after."
+    },
+    {
+     "id": "o33",
+     "note_text": "If you hear it, write it down and go to the kitchen before anything else."
+    },
+    {
+     "id": "o34",
+     "note_text": "Nuts are the most dangerous allergy in a restaurant. If you are not sure, ask the kitchen."
+    },
+    {
+     "id": "o35",
+     "note_text": "«глютен» is gluten. Anyone asking about it usually has coeliac disease."
+    },
+    {
+     "id": "o36",
+     "note_text": "«повар» is the chef. Promising to check is better than guessing."
+    },
+    {
+     "id": "o37",
+     "note_text": "Repeating the order out loud is the single best way to prevent a mistake."
+    },
+    {
+     "id": "o38",
+     "note_text": "«значит» means so. Start with it so the guest focuses."
+    },
+    {
+     "id": "o39",
+     "note_text": "The last confirmation before you leave the table."
+    },
+    {
+     "id": "o40",
+     "note_text": "Light, and it gives the guest a chance to correct you before the order reaches the kitchen."
+    },
+    {
+     "id": "o41",
+     "note_text": "«итого» is the total. Useful when the guest asks how many dishes."
+    },
+    {
+     "id": "o42",
+     "note_text": "This sentence closes the order formally and reassures the guest."
+    },
+    {
+     "id": "o43",
+     "note_text": "After taking the order, ask once. Repeating it annoys people."
+    },
+    {
+     "id": "o44",
+     "note_text": "When the guest wants more after the order is closed."
+    },
+    {
+     "id": "o45",
+     "note_text": "«десерт» is dessert. In most restaurants it sells on its own."
+    },
+    {
+     "id": "o46",
+     "note_text": "The guest says this when adding. Update the paper before it reaches the kitchen."
+    },
+    {
+     "id": "o47",
+     "note_text": "The closing question. If they say «да, всё», the order is done."
+    },
+    {
+     "id": "o48",
+     "note_text": "The guest's closing line. It means that is enough, not that they want nothing at all."
+    },
+    {
+     "id": "o49",
+     "note_text": "The last chance before you leave the table."
+    },
+    {
+     "id": "o50",
+     "note_text": "«готовится» is being prepared now. It reassures the guest that the order arrived."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/transport": {
+   "file": "en_transport.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "t01",
+     "note_text": "Say it to the driver before you open the door. If he is not free, he drives on."
+    },
+    {
+     "id": "t03",
+     "note_text": "Say it at the front desk or to the doorman at the hotel."
+    },
+    {
+     "id": "t05",
+     "note_text": "«отвезите» means take me. The verb takes the place right after it."
+    },
+    {
+     "id": "t06",
+     "note_text": "Show the address in writing. Drivers read it faster than they hear it."
+    },
+    {
+     "id": "t10",
+     "note_text": "Ask before you get in. Once you are in, the price changes."
+    },
+    {
+     "id": "t13",
+     "note_text": "«счётчик» is the meter. If he refuses to switch it on, the price will not be set by the meter."
+    },
+    {
+     "id": "t22",
+     "note_text": "«поездка» here means a single-ride ticket, not the journey itself."
+    },
+    {
+     "id": "t23",
+     "note_text": "«две», not «два», because «поездка» is feminine."
+    },
+    {
+     "id": "t29",
+     "note_text": "«вокзал» is the mainline station, not a metro station."
+    },
+    {
+     "id": "t33",
+     "note_text": "«туда и обратно» is said as if it were one word."
+    },
+    {
+     "id": "t45",
+     "note_text": "«вещи» means your belongings. Without the car number it is hard to get them back, so take the number from the receipt."
+    }
+   ]
+  },
+  "https://yallarussi.com/en/waiters-sharm": {
+   "file": "en_waiters-sharm.html",
+   "lang": "en",
+   "notes": [
+    {
+     "id": "p01",
+     "note_text": "Say it to every guest, old or young. «Привет» to a stranger reads as rude, not friendly."
+    },
+    {
+     "id": "p02",
+     "note_text": "This is the line a Russian restaurant greets a guest with at the door."
+    },
+    {
+     "id": "p03",
+     "note_text": "So you bring chairs and a table for the real number instead of seating them and moving them."
+    },
+    {
+     "id": "p04",
+     "note_text": "«бронь» is the short form of «бронирование». If the guest says «у нас забронировано», they have one."
+    },
+    {
+     "id": "p07",
+     "note_text": "Normal in upscale Russian restaurants and they like it. In a casual place, leave it."
+    },
+    {
+     "id": "p08",
+     "note_text": "You will hear it twenty times a shift. «Там» and a pointing hand is enough."
+    },
+    {
+     "id": "p10",
+     "note_text": "«заказывать» is to order. If they are still deciding, «Ещё минуту?» is better than standing over them."
+    },
+    {
+     "id": "p12",
+     "note_text": "This one makes a difference. Russian guests like a straight opinion, not everything is good."
+    },
+    {
+     "id": "p15",
+     "note_text": "Start with «К сожалению», not with a bare no. A bare no sounds dry and upsets people."
+    },
+    {
+     "id": "p17",
+     "note_text": "The most important question of the shift. They answer «с газом» for sparkling or «без газа» for still."
+    },
+    {
+     "id": "p22",
+     "note_text": "«лёд» is ice. Russians drink cola and whisky with a lot of ice, and they like being asked."
+    },
+    {
+     "id": "p24",
+     "note_text": "They ask «какое мясо?», which meat. Your answer: «говядина» beef, «курица» chicken, «баранина» lamb."
+    },
+    {
+     "id": "p26",
+     "note_text": "Say it before they eat, not after. A warning in advance reads as respect, not as a threat."
+    },
+    {
+     "id": "p28",
+     "note_text": "Give the real time. They ask «сколько ждать?», how long is the wait."
+    },
+    {
+     "id": "p31",
+     "note_text": "Ask if the dish has nuts, fish or dairy. Russians are surprised you asked, and then they respect it."
+    },
+    {
+     "id": "p32",
+     "note_text": "One of the most important phrases to understand. «орехи» is nuts. If you hear it, go to the kitchen yourself, not by phone."
+    },
+    {
+     "id": "p33",
+     "note_text": "«свинина» is pork. A word you need in both directions: to understand it and to say it."
+    },
+    {
+     "id": "p34",
+     "note_text": "If your kitchen is halal, this settles it fastest. You can add «всё халяль», everything is halal."
+    },
+    {
+     "id": "p38",
+     "note_text": "«Извините» for a small apology. «Простите» when the fault is really yours. The difference is in the tone."
+    },
+    {
+     "id": "p39",
+     "note_text": "This line saves you. Much better than silence or «я не знаю», which closes the conversation."
+    },
+    {
+     "id": "p40",
+     "note_text": "Russians respect someone who owns a mistake immediately. Dodging annoys them more than the mistake itself."
+    },
+    {
+     "id": "p43",
+     "note_text": "Say it as you set the plate down. A small move they read as real care."
+    },
+    {
+     "id": "p44",
+     "note_text": "The most common complaint you will hear. Do not defend yourself: «Простите, сейчас исправлю», sorry, I'll fix it now."
+    },
+    {
+     "id": "p45",
+     "note_text": "Do not answer with a bare «Что?». It literally means what?! and reads as rude. Always lead with «Простите»."
+    },
+    {
+     "id": "p46",
+     "note_text": "The phrase you will hear most. If you hear «счёт», the guest is done and wants to leave, so do not leave them waiting."
+    },
+    {
+     "id": "p47",
+     "note_text": "Russians travel in groups and split the bill often. This question saves you a trip back."
+    },
+    {
+     "id": "p49",
+     "note_text": "You say it as you put the bill on the table. «Итого» means the total."
+    },
+    {
+     "id": "p51",
+     "note_text": "This is how a tip is given: literally I do not need the change. In Russia 10% is normal. If you hear it, say «Спасибо» and nothing more."
+    },
+    {
+     "id": "p54",
+     "note_text": "Say it as they leave after paying, not before. At midday use «Хорошего дня» instead."
+    },
+    {
+     "id": "p55",
+     "note_text": "For a guest who is travelling. In Sharm half the guests are flying home, so this one lands well."
+    },
+    {
+     "id": "p57",
+     "note_text": "This makes a guest remember you. If you are not comfortable with it, «Спасибо, до свидания» is enough and carries the same respect."
+    },
+    {
+     "id": "p58",
+     "note_text": "The nicest thing you will hear on a shift. Answer «Спасибо большое!»."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/airport": {
+   "file": "tr_airport.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "ap05",
+     "note_text": "«чемодан» büyük bavul. El çantası ya da kabin çantası «сумка»."
+    },
+    {
+     "id": "ap07",
+     "note_text": "«ручная кладь» uçağa aldığınız kabin bagajı ve belirli bir ağırlık sınırı var."
+    },
+    {
+     "id": "ap08",
+     "note_text": "Dikkat: kartın üstündeki numara kapı numarası, uçuş numarası değil."
+    },
+    {
+     "id": "ap10",
+     "note_text": "«посадка» biniş, kalkış değil."
+    },
+    {
+     "id": "ap12",
+     "note_text": "Tek kelime yeter: turizm için «туризм», iş için «работа»."
+    },
+    {
+     "id": "ap14",
+     "note_text": "Çalışmaya geliyorsanız şirket yazısını ya da çalışma iznini yanınızda taşıyın."
+    },
+    {
+     "id": "ap21",
+     "note_text": "«потерялся» kayboldu demek. Bu kelime hemen bir tazminat dosyası açar."
+    },
+    {
+     "id": "ap22",
+     "note_text": "Etiket olmadan havalimanı bavulu bulmakta zorlanır. Etiketi bavulda değil cebinizde taşıyın."
+    },
+    {
+     "id": "ap27",
+     "note_text": "Burada «выход» biniş kapısı demek, terminal çıkışı değil."
+    },
+    {
+     "id": "ap30",
+     "note_text": "«вылет» kalkış. Uçuş gecikirse saat konuşmada değil ekranda değişir."
+    },
+    {
+     "id": "ap36",
+     "note_text": "«стыковка» aktarma demek. Kabin ekibine söylerseniz yetişmenize yardım ederler."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/bank": {
+   "file": "tr_bank.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "b01",
+     "note_text": "«счёт» hesap demek. Aynı kelime restoranda hesap anlamına da gelir; hangisi olduğunu durum belirler."
+    },
+    {
+     "id": "b04",
+     "note_text": "«карта» dişil, o yüzden «нужна», «нужен» değil."
+    },
+    {
+     "id": "b05",
+     "note_text": "«обслуживание» aylık hesap işletim ücreti. Çoğu banka ilk yıl almaz."
+    },
+    {
+     "id": "b10",
+     "note_text": "«банкомат» bankamatik. Kelime İngilizceye benziyor ama değil."
+    },
+    {
+     "id": "b12",
+     "note_text": "«снять» para çekmek, «положить» para yatırmak. İkisi de gişede söylenir."
+    },
+    {
+     "id": "b15",
+     "note_text": "«курс» döviz kuru. Parayı vermeden önce sorun."
+    },
+    {
+     "id": "b20",
+     "note_text": "Banka bir işlemden şüphelenince kartı bloke eder. Kartın çalındığı anlamına gelmez."
+    },
+    {
+     "id": "b22",
+     "note_text": "Kart kaybolduysa yapılacak ilk şey. Bu kelime bütün para çekmeleri durdurur."
+    },
+    {
+     "id": "b25",
+     "note_text": "«съел» kelime anlamı yedi. Rusların gerçekten kullandığı ifade bu."
+    },
+    {
+     "id": "b27",
+     "note_text": "«выписка» hesap dökümü. Bankalar neredeyse her işlemde ister."
+    },
+    {
+     "id": "b33",
+     "note_text": "«реквизиты» hesap bilgileri: numara, banka ve isim. Sık duyacaksınız."
+    },
+    {
+     "id": "b38",
+     "note_text": "Kod gelmiyorsa banka kayıtlı başka bir numaraya gönderir. Tekrar tekrar denemeyin."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/doctor": {
+   "file": "tr_doctor.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "m01",
+     "note_text": "«врач» genel doktor. Uzman için türünü söyleyin: «стоматолог» diş hekimi."
+    },
+    {
+     "id": "m02",
+     "note_text": "Otel resepsiyonunda ya da bulunduğunuz yerde çalışan birine söyleyin."
+    },
+    {
+     "id": "m04",
+     "note_text": "«поликлиника» ayakta tedavi kliniği, yatışlı hastane değil."
+    },
+    {
+     "id": "m05",
+     "note_text": "Her kapıyı açan kısa cümle. Kelime anlamı “benim için kötü”."
+    },
+    {
+     "id": "m07",
+     "note_text": "Bu kelime sizi sırada öne alır, o yüzden gerçekten aceleniz varsa kullanın."
+    },
+    {
+     "id": "m10",
+     "note_text": "Şekil sabit: «У меня болит» ve vücudun bölümü. Sırayı değiştirmeyin."
+    },
+    {
+     "id": "m11",
+     "note_text": "«живот» karın demek. Aynı kelime başka bir bağlamda hayat anlamına da gelir."
+    },
+    {
+     "id": "m13",
+     "note_text": "Söylerken elinizle gösterin. Bilmediğiniz on kelimeden daha iyi iş görür."
+    },
+    {
+     "id": "m16",
+     "note_text": "Farklı bir kalıp: «Меня тошнит», «У меня» değil. Burada fiil sizin üzerinize gelir."
+    },
+    {
+     "id": "m18",
+     "note_text": "«на»dan sonra alerji yapan şey gelir. Kendi durumunuzu koyun."
+    },
+    {
+     "id": "m23",
+     "note_text": "Cevap: «два дня» iki gün, «неделя» bir hafta, «вчера» dün."
+    },
+    {
+     "id": "m26",
+     "note_text": "«рецепт» doktorun reçetesi, yemek tarifi değil."
+    },
+    {
+     "id": "m27",
+     "note_text": "İlaçla kullanılan fiil «принимать». Doz tabletle değil, kezle sayılır."
+    },
+    {
+     "id": "m30",
+     "note_text": "«от» ve sebep: öksürük için «от кашля», ateş için «от температуры»."
+    },
+    {
+     "id": "m31",
+     "note_text": "Kutuyu ya da adı yazılı gösterin. Rus marka adları uluslararası adlarla aynı değildir."
+    },
+    {
+     "id": "m32",
+     "note_text": "Rusya'da antibiyotik genelde reçeteyle verilir."
+    },
+    {
+     "id": "m35",
+     "note_text": "Önemli bir soru: çoğu ilaç buna göre farklı etki eder."
+    },
+    {
+     "id": "m44",
+     "note_text": "Konuşan kadınsa biçim «Я упала» olur. Fiil cinsiyete göre değişir."
+    },
+    {
+     "id": "m48",
+     "note_text": "«справка» hasta olduğunuzu gösteren resmî kâğıt. Sigorta şirketleri ister."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/emergency": {
+   "file": "tr_emergency.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "e01",
+     "note_text": "Tek kelime, yüksek sesle. Sayfanın en önemli kelimesi."
+    },
+    {
+     "id": "e03",
+     "note_text": "«скорая» ambulans. Kelime tek başına anlaşılır."
+    },
+    {
+     "id": "e05",
+     "note_text": "İnsanların sırayı bırakıp size yardım etmesini sağlar. Gerçekten aceleniz yoksa kullanmayın."
+    },
+    {
+     "id": "e09",
+     "note_text": "Tuhaf bir kalıp: kelime anlamı “beni soydular”. Tutanağı açan kelime bu."
+    },
+    {
+     "id": "e10",
+     "note_text": "Kalıp «у меня украли» ve çalınan şey. Aynı kalıp her şey için işler."
+    },
+    {
+     "id": "e11",
+     "note_text": "«сумку», «сумка» değil: fiilin nesnesi ek alır."
+    },
+    {
+     "id": "e12",
+     "note_text": "«деньги» her zaman çoğul ve kullanılan tekil biçimi yok."
+    },
+    {
+     "id": "e14",
+     "note_text": "«заявление» polis tutanağı. Onsuz ne talep ne yeni belge olur."
+    },
+    {
+     "id": "e18",
+     "note_text": "Bir eşya kaybolduysa «потерялся». Burada siz kaybettiniz, o yüzden «потерял»."
+    },
+    {
+     "id": "e21",
+     "note_text": "«справка» bir şeyi kanıtlayan resmî kâğıt. Konsolosluk yenisini vermeden önce ister."
+    },
+    {
+     "id": "e22",
+     "note_text": "Pasaport ve vizenizin fotoğrafını ilk günden çekin. O fotoğraf günler kazandırır."
+    },
+    {
+     "id": "e25",
+     "note_text": "Polis kontrolünde en yaygın cümle. Panik yapmayın, pasaportu sakince çıkarın."
+    },
+    {
+     "id": "e27",
+     "note_text": "Neden burada olduğunuzu sorduklarında bu kısa cevap yeter."
+    },
+    {
+     "id": "e31",
+     "note_text": "Bu sizin hakkınız ve sakince söylemek işi hızlandırır."
+    },
+    {
+     "id": "e37",
+     "note_text": "Her yangında geçerli kural; Rusya'da her asansörde yazılıdır."
+    },
+    {
+     "id": "e42",
+     "note_text": "«ему» ona demek. Yardım gereken kişi kadınsa «ей» olur."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/grammar": {
+   "file": "tr_grammar.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "q01",
+     "note_text": "«номер» eril, sessiz harfle bitiyor, o yüzden sıfatı «новый» da eril."
+    },
+    {
+     "id": "q02",
+     "note_text": "«карта» dişil, а ile bitiyor, o yüzden sıfat «новая» olur ve а alır."
+    },
+    {
+     "id": "q03",
+     "note_text": "«ключ» eril: ч ile bitiyor, yani sert bir ünsüzle, sıfat eril kalır."
+    },
+    {
+     "id": "q04",
+     "note_text": "«меню» nötr, ю ile bitiyor ve hiç değişmiyor, sıfat «новое» olur."
+    },
+    {
+     "id": "q05",
+     "note_text": "«он» o demek. «готов» sıfatının dişil eki yok."
+    },
+    {
+     "id": "q06",
+     "note_text": "«она» o (kadın) demek. Sıfat dişil а ekini alır."
+    },
+    {
+     "id": "q07",
+     "note_text": "Birinci hâl: özne. Sorusu «кто?», kim."
+    },
+    {
+     "id": "q08",
+     "note_text": "Dördüncü hâl: nesne. Sorusu «кого?». İsim я alır."
+    },
+    {
+     "id": "q09",
+     "note_text": "Üçüncü hâl: bir şeyi kime verdiğiniz kişi. Sorusu «кому?». İsim ю alır."
+    },
+    {
+     "id": "q10",
+     "note_text": "Beşinci hâl: birlikte bir şey yaptığınız kişi. «с»den sonra isim ek alır."
+    },
+    {
+     "id": "q11",
+     "note_text": "Altıncı hâl: birinden bahsetmek. «о»dan sonra isim е alır."
+    },
+    {
+     "id": "q12",
+     "note_text": "«у»dan sonra ikinci hâl: birinin yanında. Sorusu «у кого?», kimin yanında."
+    },
+    {
+     "id": "q13",
+     "note_text": "«звонить» üçüncü hâli alır. Kime telefon: «кому»."
+    },
+    {
+     "id": "q14",
+     "note_text": "«без»den sonra isim а alır: сахар, сахара olur. Garsonun her gün kullandığı cümle."
+    },
+    {
+     "id": "q15",
+     "note_text": "«я» ю alır."
+    },
+    {
+     "id": "q16",
+     "note_text": "«ты» ешь alır."
+    },
+    {
+     "id": "q17",
+     "note_text": "«он» ve «она» aynı eki paylaşır: ет."
+    },
+    {
+     "id": "q18",
+     "note_text": "Tam olarak aynı cümle. Tek fark zamir."
+    },
+    {
+     "id": "q19",
+     "note_text": "«мы» ем alır."
+    },
+    {
+     "id": "q20",
+     "note_text": "«вы» ете alır. Aynı biçim tek kişiye kibar hitap olarak da kullanılır."
+    },
+    {
+     "id": "q21",
+     "note_text": "«они» ют alır."
+    },
+    {
+     "id": "q22",
+     "note_text": "Aynı ekler her fiilde: говорю, говоришь, говорит."
+    },
+    {
+     "id": "q23",
+     "note_text": "Buradaki «вы» tek kişiye kibar hitap, sadece çoğul değil."
+    },
+    {
+     "id": "q24",
+     "note_text": "«они» ve «говорить» ят alır, ют değil. -ить ile biten fiil böyle çekilir."
+    },
+    {
+     "id": "q25",
+     "note_text": "«не» doğrudan fiilden önce gelir."
+    },
+    {
+     "id": "q26",
+     "note_text": "«не» sadece fiilden önce değil, isimden önce de gelir."
+    },
+    {
+     "id": "q27",
+     "note_text": "«нет» ile isim ikinci hâli alır: вода, воды olur."
+    },
+    {
+     "id": "q28",
+     "note_text": "«нет» ile çoğul ов alır. Bu, resepsiyonun günün cümlesi."
+    },
+    {
+     "id": "q30",
+     "note_text": "Soru, cümlenin kelime sırasını korur ve ses sonda yükselir."
+    },
+    {
+     "id": "q31",
+     "note_text": "«где» başta gelir. Fazladan kelime gerekmez."
+    },
+    {
+     "id": "q32",
+     "note_text": "Kelime anlamı “nasıl çağrılıyorsun”, birebir çeviri değil."
+    },
+    {
+     "id": "q33",
+     "note_text": "Tek başına bir soru kelimesi, normal bir tonla söylenir, saldırgan değil."
+    },
+    {
+     "id": "q35",
+     "note_text": "Burada “dır” yok. İşi «это» yapıyor."
+    },
+    {
+     "id": "q36",
+     "note_text": "«вот» işte burada demek. Bir şeyi uzatırken kullanılır."
+    },
+    {
+     "id": "q37",
+     "note_text": "Fiilsiz “ben garsonum”. «я есть официант» tuhaf anlaşılır."
+    },
+    {
+     "id": "q38",
+     "note_text": "«не» ve sıfat, yine fiilsiz."
+    },
+    {
+     "id": "q39",
+     "note_text": "«есть» sahiplik için kullanılır, sıfatlarla değil."
+    },
+    {
+     "id": "q40",
+     "note_text": "«первый» «день» ile eril. İlk vardiya için «первая смена» olur, yani «первая»."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/greetings": {
+   "file": "tr_greetings.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "g01",
+     "note_text": "Resmî. Arkadaş olmayan herkese, misafire ise her zaman."
+    },
+    {
+     "id": "g02",
+     "note_text": "Sadece arkadaşlar arasında. Yabancıya söylenirse kaba sayılır."
+    },
+    {
+     "id": "g03",
+     "note_text": "Yaklaşık öğleye kadar."
+    },
+    {
+     "id": "g04",
+     "note_text": "Öğleden akşama kadar. Saatten emin değilseniz en güvenli selam."
+    },
+    {
+     "id": "g07",
+     "note_text": "Nezaket sorusu, gerçek soru değil. «Хорошо, спасибо» tam bir cevaptır."
+    },
+    {
+     "id": "g08",
+     "note_text": "Aynı sorunun resmî biçimi; yaşlı bir misafire ya da yöneticiye."
+    },
+    {
+     "id": "g09",
+     "note_text": "«вас», «тебя» değil. Saygının işareti budur."
+    },
+    {
+     "id": "g10",
+     "note_text": "Adınız hemen arkasına gelir. Yabancı isim olduğu gibi söylenir."
+    },
+    {
+     "id": "g11",
+     "note_text": "Tanıştırıldığınızda verilen alışılmış cevap."
+    },
+    {
+     "id": "g12",
+     "note_text": "Sohbeti karşınızdakine çeviren kısa soru."
+    },
+    {
+     "id": "g14",
+     "note_text": "Rusları çok memnun eder ve çok sohbet açar. Ülkeyi değiştirmek için «Я из ...» deyip ülkenin adını ekleyin."
+    },
+    {
+     "id": "g19",
+     "note_text": "Aynı kelime hem lütfen hem bir şey değil demek. Hangisi olduğunu durum belirler."
+    },
+    {
+     "id": "g20",
+     "note_text": "Teşekküre bir başka cevap, «Пожалуйста»dan daha hafif."
+    },
+    {
+     "id": "g21",
+     "note_text": "Hem özür olarak hem birinin dikkatini çekmek için kullanılır."
+    },
+    {
+     "id": "g22",
+     "note_text": "«Извините»den daha ağır; hata açıkça sizdeyse söylenir."
+    },
+    {
+     "id": "g23",
+     "note_text": "Kelime anlamı “korkulacak bir şey yok”. Durumu kapatan cevap."
+    },
+    {
+     "id": "g26",
+     "note_text": "Sayfadaki en önemli cümle. Gülümseyip anlamış gibi yapmak yerine bunu söyleyin."
+    },
+    {
+     "id": "g29",
+     "note_text": "Bunu söylemek, karşınızdaki Rus'un konuşmasını sadeleştirir; sinirlendirmez."
+    },
+    {
+     "id": "g32",
+     "note_text": "Bir kelimeyi ararken ve bir şeyi gösterirken."
+    },
+    {
+     "id": "g33",
+     "note_text": "Söylenmesi zor isimler ve adresler için işe yarar."
+    },
+    {
+     "id": "g40",
+     "note_text": "Yirmi durumda işe yarayan tek kelime: girebilir miyim, bunu alabilir miyim, geçebilir miyim?"
+    },
+    {
+     "id": "g44",
+     "note_text": "Bir öncekinden daha hafif, gerçekten yine görüşeceğiniz kişilere."
+    },
+    {
+     "id": "g45",
+     "note_text": "Sadece arkadaşlar arasında."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/hotel-reception": {
+   "file": "tr_hotel-reception.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "h01",
+     "note_text": "Büyük bir otelde misafir adı havalimanında ve tabelalarda zaten görmüştür; burada söylenmesi doğru yerde olduğunu hissettirir."
+    },
+    {
+     "id": "h03",
+     "note_text": "«заселиться» giriş yapmak, odaya yerleşmek. Karşıtı «выехать», çıkış yapmak."
+    },
+    {
+     "id": "h05",
+     "note_text": "Ekrana bakarken söyleyin. Uzun sessizlik, misafiri beklemenin kendisinden çok daha fazla şaşırtır."
+    },
+    {
+     "id": "h10",
+     "note_text": "Ruslar pasaportu tek kelime etmeden tezgâha koyar; tekrar sormak yerine elinizi uzatıp alın."
+    },
+    {
+     "id": "h11",
+     "note_text": "İçi rahatlatan küçük bir cümle. «система» sistyema diye söylenir, sistema değil."
+    },
+    {
+     "id": "h15",
+     "note_text": "«две ночи», «два ночи» değil. Sayı başkaysa misafiri düzeltmeyin, sorun: «на две ночи?»"
+    },
+    {
+     "id": "h18",
+     "note_text": "«с видом на море» deniz manzaralı demek. Tatil beldesinde bu fiyatı değiştirir, emin değilseniz söylemeyin."
+    },
+    {
+     "id": "h21",
+     "note_text": "Rus kat numaraları sırayla gider: первый, второй, третий, четвёртый. Onların birinci katı bizim zemin katımız."
+    },
+    {
+     "id": "h25",
+     "note_text": "Hareketi elinizle göstererek söyleyin. Ruslar sık sık «как открыть?», nasıl açılır, diye sorar."
+    },
+    {
+     "id": "h28",
+     "note_text": "«в номере» odanın içinde demek. «в» ile «на» farkı önemli: «на этаже» katta, «в номере» odada."
+    },
+    {
+     "id": "h29",
+     "note_text": "Kalıp «с ... до ...», şu saatten şu saate kadar. Kahvaltı 10.30'a kadar sürüyorsa «до половины одиннадцатого» deyin."
+    },
+    {
+     "id": "h31",
+     "note_text": "«вай-фай» Rusçaya olduğu gibi girmiş. Misafir İngilizce wi-fi de diyebilir, ikisi de anlaşılır."
+    },
+    {
+     "id": "h34",
+     "note_text": "«во сколько» saat kaçta demek. Yalnız «сколько» duyarsanız miktar soruyordur, saat değil."
+    },
+    {
+     "id": "h38",
+     "note_text": "Bagajımı burada bırakabilir miyim demek; genelde çıkıştan sonra ya da girişten önce."
+    },
+    {
+     "id": "h40",
+     "note_text": "«поздний выезд» geç çıkış. Çoğu otelde ücretli bir hizmettir, kontrol etmeden söz vermeyin."
+    },
+    {
+     "id": "h44",
+     "note_text": "Otelde beklenen resmî bir cümle. Sorunu çözmeye geçerken söyleyin, olduğunuz yerde dururken değil."
+    },
+    {
+     "id": "h47",
+     "note_text": "Gerçekten boş oda olduğunu doğrulamadan bunu söylemeyin. Tutulmayan söz, sorunun kendisinden daha çok bozar."
+    },
+    {
+     "id": "h51",
+     "note_text": "Her şey için duyacağınız kısa bir cümle: klima, televizyon, lamba, kart. «что именно?» diye sorun, tam olarak ne."
+    },
+    {
+     "id": "h56",
+     "note_text": "Bu cümle yorumlarda iyi hizmet işareti olarak çıkar. Hesabı verirken söyleyin, arkanızı dönüp giderken değil."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/housing": {
+   "file": "tr_housing.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "r01",
+     "note_text": "«квартира» tam bir daire, «комната» paylaşılan dairede bir oda."
+    },
+    {
+     "id": "r02",
+     "note_text": "«комната» dişil, o yüzden «нужна», «нужен» değil."
+    },
+    {
+     "id": "r06",
+     "note_text": "«рядом» yakında demek. Bu cümle ev sahibine sakin bir kiracı olacağınızı hissettirir."
+    },
+    {
+     "id": "r09",
+     "note_text": "«от»dan sonra isim ek alır: центр, центра olur."
+    },
+    {
+     "id": "r10",
+     "note_text": "Sayıdan sonra «комнат» gelir. Şekil çoğulla değişir."
+    },
+    {
+     "id": "r14",
+     "note_text": "Rusya'da en önemli soru. Cevap «иногда» ise bir sorun var."
+    },
+    {
+     "id": "r16",
+     "note_text": "Kalıp «я нравлюсь» değil. Hoşuna giden şeydir özne."
+    },
+    {
+     "id": "r19",
+     "note_text": "«залог» geri gelen depozito, ilk ödeme değil."
+    },
+    {
+     "id": "r24",
+     "note_text": "«включая» dahil demek. Dahil değilse aylık ne kadar tuttuğunu sorun."
+    },
+    {
+     "id": "r30",
+     "note_text": "«счётчик» sayaç. Taşınmadan önce, ilk gün fotoğrafını çekin."
+    },
+    {
+     "id": "r33",
+     "note_text": "«нет»ten sonra hem sıfat hem isim değişir: горячая вода, горячей воды olur."
+    },
+    {
+     "id": "r34",
+     "note_text": "«сломался» kendi kendine çalışan şeyler için. Siz kırdıysanız «я сломал» olur."
+    },
+    {
+     "id": "r36",
+     "note_text": "«мастер» tamirci. Genelde ev sahibi öder, o yüzden gelmeden önce bunu konuşun."
+    },
+    {
+     "id": "r38",
+     "note_text": "«ключ», «нет»ten sonra «ключа» olur."
+    },
+    {
+     "id": "r42",
+     "note_text": "Ev sahibinden bunu duyarsanız, sorunu kendiniz halletmeniz gerekiyor demektir."
+    },
+    {
+     "id": "r44",
+     "note_text": "Anlamadığınız bir şeyi imzalamayın. Fotoğrafını çekin, önce okuyun."
+    },
+    {
+     "id": "r46",
+     "note_text": "«через» ve bir süre, sonra demek. Bir ay önceden haber vermek çoğu sözleşmede şarttır."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/job-interview": {
+   "file": "tr_job-interview.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "j01",
+     "note_text": "Kendi adınızı koyun. Yabancı isim olduğu gibi söylenir, çevrilmez."
+    },
+    {
+     "id": "j02",
+     "note_text": "Görüşmeyi rahat açar ve zamanlarına saygı duyduğunuzu gösterir."
+    },
+    {
+     "id": "j04",
+     "note_text": "Rusçada yaş «мне» ile söylenir, «я» ile değil. Şekil sabit."
+    },
+    {
+     "id": "j05",
+     "note_text": "«работал» çalıştım, geçmiş. «работаю» çalışıyorum, şimdiki. Tek harf fark eder."
+    },
+    {
+     "id": "j07",
+     "note_text": "«опыт» deneyim. 2, 3 ve 4 sayılarından sonra «года» gelir."
+    },
+    {
+     "id": "j10",
+     "note_text": "Her görüşmenin en yaygın açılış sorusu. Cevap 30 saniye, üç dakika değil."
+    },
+    {
+     "id": "j12",
+     "note_text": "«в» ve bir yer, yerin sonunu değiştirir: Шарм-эль-Шейх, Шарм-эль-Шейхе olur."
+    },
+    {
+     "id": "j14",
+     "note_text": "«рекомендации» önceki yöneticiden referanslar. Bir sayfa referans, dosyanızı on cümleden çok güçlendirir."
+    },
+    {
+     "id": "j16",
+     "note_text": "Antalya ya da İstanbul'da bir görüşmede söyleyebileceğiniz en güçlü cümle."
+    },
+    {
+     "id": "j17",
+     "note_text": "«умею» bir beceriyi yapabilmek, «знаю» bir bilgiyi bilmek."
+    },
+    {
+     "id": "j21",
+     "note_text": "Buradaki dürüstlük güven kurar. Seviyenizi yönetici ilk vardiyada zaten anlar."
+    },
+    {
+     "id": "j23",
+     "note_text": "«касса» kasa demek. Her restoranda aranan bir beceri."
+    },
+    {
+     "id": "j26",
+     "note_text": "Güçlü yanlar sorusu her görüşmede gelir. Cevabınız iki şey olsun, on değil."
+    },
+    {
+     "id": "j29",
+     "note_text": "«с»den sonra gün adları değişir: понедельник, понедельника olur."
+    },
+    {
+     "id": "j30",
+     "note_text": "«выходные» hafta sonu demek. Turizmde bu büyük bir avantajdır."
+    },
+    {
+     "id": "j32",
+     "note_text": "«график» vardiya listesi. Yazılı isteyin."
+    },
+    {
+     "id": "j35",
+     "note_text": "Rusya'da normal bir soru. Sormaktan çekinmeyin, ama kendinizi tanıttıktan sonra sorun."
+    },
+    {
+     "id": "j37",
+     "note_text": "«жильё» barınma. Otellerde genelde dahildir, yine de kontrol etmelisiniz."
+    },
+    {
+     "id": "j41",
+     "note_text": "«оформить документы» resmî kâğıtları tamamlamak. Çalışma izni gerekiyorsa önemli."
+    },
+    {
+     "id": "j47",
+     "note_text": "Kabul etmeden önce yeri görmek istemek ciddi olduğunuzu gösterir."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/numbers": {
+   "file": "tr_numbers.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "n23",
+     "note_text": "«сорок» tuhaf olan. İçinde “kırk”ı çağrıştıran bir şey yok, olduğu gibi öğrenin."
+    },
+    {
+     "id": "n25",
+     "note_text": "«шестьдесят» diye, t yumuşak bir d sesine dönerek söylenir; iki ayrı kelime gibi değil."
+    },
+    {
+     "id": "n31",
+     "note_text": "Misafir size bunu söyler, siz de geri sorarsınız. Yalnız «сколько» kaç tane, «сколько стоит» ne kadar eder demek."
+    },
+    {
+     "id": "n32",
+     "note_text": "Hesabı masaya koyarken söylenir: «итого — тысяча двести». Vurgu ikinci hecede."
+    },
+    {
+     "id": "n39",
+     "note_text": "«евро» hiç değişmez. Bir euro, on euro, aynı kelime."
+    },
+    {
+     "id": "n44",
+     "note_text": "«двести» 200. Yüz, üç yüz ve dört yüzün kendi kelimeleri var: сто, двести, триста, четыреста."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/phone": {
+   "file": "tr_phone.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "ph01",
+     "note_text": "«карта» dişil, o yüzden «нужна». Kelimenin kendisi olduğu gibi söylenir."
+    },
+    {
+     "id": "ph02",
+     "note_text": "«оператор» operatör demek. Rusya'da dört büyük operatör var ve kapsama şehirden şehre değişir."
+    },
+    {
+     "id": "ph06",
+     "note_text": "«на» ve bir süre, o kadar süreliğine demek: «на неделю» bir haftalığına."
+    },
+    {
+     "id": "ph07",
+     "note_text": "Rusya'da SIM bir isme kayıtlıdır, o yüzden pasaport şart."
+    },
+    {
+     "id": "ph09",
+     "note_text": "Her otelde ve kafede en sık sorulan soru."
+    },
+    {
+     "id": "ph13",
+     "note_text": "«подключиться» bağlanmak demek. Bu fiil her ağla birlikte kullanılır."
+    },
+    {
+     "id": "ph17",
+     "note_text": "«пополнить счёт» bakiye yüklemek. Fiil hem telefonlar hem banka hesapları için kullanılır."
+    },
+    {
+     "id": "ph21",
+     "note_text": "«деньги» çoğul, o yüzden fiil de çoğul: пришли."
+    },
+    {
+     "id": "ph24",
+     "note_text": "«баланс» bakiye demek, İngilizcedeki gibi."
+    },
+    {
+     "id": "ph25",
+     "note_text": "«включается» açılmak, «заряжается» şarj olmak. İkisi de dükkânda sürekli söylenir."
+    },
+    {
+     "id": "ph26",
+     "note_text": "«экран» ekran. «разбился» kırıldı demek."
+    },
+    {
+     "id": "ph28",
+     "note_text": "Şarja takmayın. Anakartı öldüren şey budur."
+    },
+    {
+     "id": "ph30",
+     "note_text": "«звук» ses. «нет»den sonra ek alır: нет звука."
+    },
+    {
+     "id": "ph34",
+     "note_text": "«ремонт» tamir demek; dükkânın kendisine de «ремонт» denir."
+    },
+    {
+     "id": "ph39",
+     "note_text": "Yazılı garanti olmadan telefonu bırakmayın."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/restaurant": {
+   "file": "tr_restaurant.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "c01",
+     "note_text": "«на двоих» iki kişilik demek. Sayıyı değiştirin: üç kişi için «на троих»."
+    },
+    {
+     "id": "c04",
+     "note_text": "«вечера» akşamleyin demek. Onsuz saat sabah olarak anlaşılır."
+    },
+    {
+     "id": "c05",
+     "note_text": "Adınız hemen arkasına gelir. Yabancı isim olduğu gibi söylenir."
+    },
+    {
+     "id": "c10",
+     "note_text": "Her restoranda en iyi soru. Garson bugün neyin iyi olduğunu bilir."
+    },
+    {
+     "id": "c12",
+     "note_text": "«постное» etsiz ve sütsüz yemek demek; oruç tutan biri için önemlidir."
+    },
+    {
+     "id": "c14",
+     "note_text": "Sipariş vermeden önce söyleyin, tabak geldikten sonra değil."
+    },
+    {
+     "id": "c15",
+     "note_text": "«без»den sonra kelime ek alır: острое, острого olur."
+    },
+    {
+     "id": "c16",
+     "note_text": "«воды», «вода» değil: «можно»dan sonra istek bu biçimi alır."
+    },
+    {
+     "id": "c17",
+     "note_text": "Sipariş vermenin en basit yolu: «я буду» ve istediğiniz şey. Ruslar her gün kullanır."
+    },
+    {
+     "id": "c24",
+     "note_text": "«не то» o değil demek. Bu cümle kavga etmeden bir düzeltme açar."
+    },
+    {
+     "id": "c27",
+     "note_text": "«полчаса» yarım saat, tek kelime."
+    },
+    {
+     "id": "c29",
+     "note_text": "Ağır bir cümle. Yemek gerçekten kötüyse kullanın, sadece damak zevkinize uymadıysa değil."
+    },
+    {
+     "id": "c33",
+     "note_text": "«вместе» birlikte, bütün masa için tek hesap demek."
+    },
+    {
+     "id": "c38",
+     "note_text": "Bahşiş böyle verilir: üstü bırakırsınız. Kelime anlamı “para üstü gerekmez”."
+    },
+    {
+     "id": "c40",
+     "note_text": "«чаевые» bahşiş demek. Çoğu restoran bunu hesaba ekler."
+    },
+    {
+     "id": "c42",
+     "note_text": "Ödemeden önce hesabı kontrol edin. Hata olur ve masadayken düzeltmek daha kolaydır."
+    },
+    {
+     "id": "c43",
+     "note_text": "«чек» kâğıdın kendisi, «счёт» tutar. İkisi de söylenir."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/rusca-bir-dakika-lutfen-nasil-denir": {
+   "file": "tr_rusca-bir-dakika-lutfen-nasil-denir.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "dakika-01",
+     "note_text": "Resepsiyonda standart olan bu. Bir işi yarıda bırakıp misafire döndüğünüzde söylenir."
+    },
+    {
+     "id": "dakika-02",
+     "note_text": "Daha kısa ve daha sıcak. Eliniz işteyken, misafir sizi görürken."
+    },
+    {
+     "id": "dakika-03",
+     "note_text": "Yalnızca gerçekten saniyeler süren beklemeler için. Beş dakika için söylenmez."
+    },
+    {
+     "id": "dakika-04",
+     "note_text": "En sık duyacağınız cevap."
+    },
+    {
+     "id": "dakika-06",
+     "note_text": "Bunu duyduğunuzda ona gerçekten zaman borçlusunuz."
+    },
+    {
+     "id": "dakika-07",
+     "note_text": "Cevabı sayıyla verin: beş dakika, on dakika."
+    },
+    {
+     "id": "dakika-08",
+     "note_text": "Kibar ama şikâyet. Bekleme uzadıysa bunu duyarsınız."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/shopping": {
+   "file": "tr_shopping.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "s02",
+     "note_text": "Bu cümle görevlinin gücenmeden sizi rahat bırakmasını sağlar."
+    },
+    {
+     "id": "s04",
+     "note_text": "Dükkândaki en işe yarar cümle. Aradığınız kelime hemen arkasına gelir."
+    },
+    {
+     "id": "s15",
+     "note_text": "Renk isimden önce gelir: «красная футболка» kırmızı tişörttür ve sıfat aynı dişil eki alır."
+    },
+    {
+     "id": "s21",
+     "note_text": "«скидка» indirimdir; rüşvet değil, pazarlık değil. Büyük mağazalarda rafın üstünde yazılıdır."
+    },
+    {
+     "id": "s22",
+     "note_text": "Büyük mağazalarda cevap hayırdır. Pazarda normaldir."
+    },
+    {
+     "id": "s24",
+     "note_text": "«возьму» alıyorum demek. Satışı kapatan kelime."
+    },
+    {
+     "id": "s29",
+     "note_text": "Fiş olmadan iade çok zordur."
+    },
+    {
+     "id": "s36",
+     "note_text": "«брак» üretim hatası demek. Bu kelime «плохо»dan güçlüdür ve iadeyi bir hakka çevirir."
+    },
+    {
+     "id": "s48",
+     "note_text": "Rusça sayılar hızlı gelir. Kâğıt daha güvenli."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/taking-orders": {
+   "file": "tr_taking-orders.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "o01",
+     "note_text": "Açılış sorusu. Misafir hâlâ menüye bakıyorsa bırakın, sonra dönün."
+    },
+    {
+     "id": "o02",
+     "note_text": "Bir öncekinden daha hafif. «ещё нет» derse zamana ihtiyacı var, uzaklaşın."
+    },
+    {
+     "id": "o03",
+     "note_text": "Bu misafirin cümlesi. Sizin cevabınız «Конечно» ve gerçekten geri dönün."
+    },
+    {
+     "id": "o04",
+     "note_text": "Başında dikilip beklemenin kibar alternatifi."
+    },
+    {
+     "id": "o05",
+     "note_text": "Zaman kazandırır, çünkü içecekler mutfaktan önce bardan gelir."
+    },
+    {
+     "id": "o06",
+     "note_text": "Olmayan bir şey isterlerse: «К сожалению, этого нет» deyip alternatif önerin."
+    },
+    {
+     "id": "o07",
+     "note_text": "Suyun ücretsiz olduğu otellerde bu, şişe mi bardak mı sorusunu çözer."
+    },
+    {
+     "id": "o08",
+     "note_text": "Buz Ruslar için ayrıntı değil. Çoğu fazladan ister."
+    },
+    {
+     "id": "o09",
+     "note_text": "«свежевыжатый» taze sıkılmış demek. Yoksa «только из бутылки» deyin."
+    },
+    {
+     "id": "o10",
+     "note_text": "«бокал» şarap kadehi, «стакан» normal bardak. İçeceğe uyanı kullanın."
+    },
+    {
+     "id": "o11",
+     "note_text": "On dakika sonra ikinci bir isteği önleyen küçük bir soru."
+    },
+    {
+     "id": "o12",
+     "note_text": "«покрепче» kelime anlamı daha sert ve alkol olarak anlaşılır. Alkollü içki olmayan yerde sormayın."
+    },
+    {
+     "id": "o13",
+     "note_text": "«на горячее» sıcak ana yemek, başlangıçlardan sonraki."
+    },
+    {
+     "id": "o14",
+     "note_text": "Ruslar ana yemekten önce başlangıç ve salatayla başlar."
+    },
+    {
+     "id": "o15",
+     "note_text": "Bu soru en pahalı hatayı önler: bir porsiyon fazla ya da eksik."
+    },
+    {
+     "id": "o16",
+     "note_text": "«порция» mutfağın saydığı birim."
+    },
+    {
+     "id": "o17",
+     "note_text": "İki misafir paylaşacak bir şey sorduğunda söyleyin."
+    },
+    {
+     "id": "o18",
+     "note_text": "Verilmesi iyi olan bir uyarı. Fazla siparişi önler ve misafiri rahatlatır."
+    },
+    {
+     "id": "o19",
+     "note_text": "«закуски» soğuk başlangıçlar. Hazır değilse: «через пять минут»."
+    },
+    {
+     "id": "o20",
+     "note_text": "Belirli bir süre, misafirin birkaç dakikada bir sormasına yol açan «сейчас»tan iyidir."
+    },
+    {
+     "id": "o21",
+     "note_text": "Pişirmenin bütün ayrıntılarını açan tek soru."
+    },
+    {
+     "id": "o22",
+     "note_text": "«прожарка» pişme derecesi. Biftek ve burger için, tavuk için değil."
+    },
+    {
+     "id": "o23",
+     "note_text": "Misafir ne isteyeceğinden emin değilse bu iki seçenek işi netleştirir."
+    },
+    {
+     "id": "o24",
+     "note_text": "«получше» biraz daha iyi, yani daha iyi pişmiş demek."
+    },
+    {
+     "id": "o25",
+     "note_text": "«острое» acı demek. Söyleyen misafir gerçekten acı istiyordur."
+    },
+    {
+     "id": "o26",
+     "note_text": "«поменьше» biraz daha az. Yaşlı misafirler sık söyler."
+    },
+    {
+     "id": "o27",
+     "note_text": "«гарнир» et ya da tavuğun yanına verilen garnitür."
+    },
+    {
+     "id": "o28",
+     "note_text": "Bu üçü her menüde en yaygın garnitürdür."
+    },
+    {
+     "id": "o29",
+     "note_text": "Her şeyi ayrı tabakta isteyen misafir için."
+    },
+    {
+     "id": "o30",
+     "note_text": "Ruslar için ekmek yemeğin parçası, fazlalık değil."
+    },
+    {
+     "id": "o31",
+     "note_text": "Paylaşmak için boş tabak. Rus gruplar sık ister."
+    },
+    {
+     "id": "o32",
+     "note_text": "Siparişi almadan önce sorun, sonra değil."
+    },
+    {
+     "id": "o33",
+     "note_text": "Duyarsanız yazın ve her şeyden önce mutfağa gidin."
+    },
+    {
+     "id": "o34",
+     "note_text": "Kuruyemiş, restorandaki en tehlikeli alerjidir. Emin değilseniz mutfağa sorun."
+    },
+    {
+     "id": "o35",
+     "note_text": "«глютен» glüten. Bunu soran kişide genelde çölyak vardır."
+    },
+    {
+     "id": "o36",
+     "note_text": "«повар» şef demek. Tahmin etmektense soracağını söylemek iyidir."
+    },
+    {
+     "id": "o37",
+     "note_text": "Siparişi yüksek sesle tekrar etmek, hatayı önlemenin tek en iyi yoludur."
+    },
+    {
+     "id": "o38",
+     "note_text": "«значит» yani demek. Misafir konuya odaklansın diye bununla başlayın."
+    },
+    {
+     "id": "o39",
+     "note_text": "Masadan ayrılmadan önceki son onay."
+    },
+    {
+     "id": "o40",
+     "note_text": "Hafif bir soru ve misafire, sipariş mutfağa varmadan düzeltme şansı verir."
+    },
+    {
+     "id": "o41",
+     "note_text": "«итого» toplam demek. Misafir kaç yemek olduğunu sorduğunda işe yarar."
+    },
+    {
+     "id": "o42",
+     "note_text": "Bu cümle siparişi resmen kapatır ve misafiri rahatlatır."
+    },
+    {
+     "id": "o43",
+     "note_text": "Siparişi aldıktan sonra bir kez sorun. Tekrarlamak insanı bozar."
+    },
+    {
+     "id": "o44",
+     "note_text": "Misafir sipariş kapandıktan sonra daha fazla istediğinde."
+    },
+    {
+     "id": "o45",
+     "note_text": "«десерт» tatlı demek. Çoğu restoranda kendi kendine satar."
+    },
+    {
+     "id": "o46",
+     "note_text": "Misafir ekleme yaparken bunu söyler. Mutfağa varmadan kâğıdı güncelleyin."
+    },
+    {
+     "id": "o47",
+     "note_text": "Kapanış sorusu. «да, всё» derlerse sipariş tamamdır."
+    },
+    {
+     "id": "o48",
+     "note_text": "Misafirin kapanış cümlesi. \"Yeter\" demek, \"hiçbir şey istemiyorum\" değil."
+    },
+    {
+     "id": "o49",
+     "note_text": "Masadan ayrılmadan önceki son şans."
+    },
+    {
+     "id": "o50",
+     "note_text": "«готовится» şu anda hazırlanıyor demek. Siparişin ulaştığını hissettirir."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/transport": {
+   "file": "tr_transport.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "t01",
+     "note_text": "Kapıyı açmadan önce şoföre söyleyin. Boş değilse yoluna devam eder."
+    },
+    {
+     "id": "t03",
+     "note_text": "Resepsiyonda ya da otelin kapı görevlisine söyleyin."
+    },
+    {
+     "id": "t05",
+     "note_text": "«отвезите» beni götürün demek. Fiil, gidilecek yeri hemen ardından alır."
+    },
+    {
+     "id": "t06",
+     "note_text": "Adresi yazılı gösterin. Şoförler okumayı duymaktan hızlı yapar."
+    },
+    {
+     "id": "t10",
+     "note_text": "Binmeden önce sorun. Bindikten sonra fiyat değişir."
+    },
+    {
+     "id": "t13",
+     "note_text": "«счётчик» taksimetre. Açmayı reddederse fiyatı taksimetre belirlemez."
+    },
+    {
+     "id": "t22",
+     "note_text": "«поездка» burada tek binişlik bilet demek, yolculuğun kendisi değil."
+    },
+    {
+     "id": "t23",
+     "note_text": "«две», «два» değil; çünkü «поездка» dişil."
+    },
+    {
+     "id": "t29",
+     "note_text": "«вокзал» şehirlerarası tren garı, metro istasyonu değil."
+    },
+    {
+     "id": "t33",
+     "note_text": "«туда и обратно» tek kelimeymiş gibi söylenir."
+    },
+    {
+     "id": "t45",
+     "note_text": "«вещи» eşyalarınız demek. Araç plakası olmadan geri almak zordur; numarayı fişten alın."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/turizm-icin-rusca-bar": {
+   "file": "tr_turizm-icin-rusca-bar.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "taking-orders-001",
+     "note_text": "Açılış sorusu. Misafir hâlâ menüye bakıyorsa biraz bırakın, sonra dönün."
+    },
+    {
+     "id": "taking-orders-002",
+     "note_text": "Öncekinden daha hafif. «ещё нет» derse zamana ihtiyacı var, çekilin."
+    },
+    {
+     "id": "taking-orders-003",
+     "note_text": "Bu cümle misafirden. Cevabınız «Конечно» ve gerçekten biraz sonra dönün."
+    },
+    {
+     "id": "taking-orders-004",
+     "note_text": "Başında dikilip beklemek yerine kibar bir alternatif."
+    },
+    {
+     "id": "taking-orders-005",
+     "note_text": "Zaman kazandırır: içecekler mutfaktan önce bardan çıkar."
+    },
+    {
+     "id": "taking-orders-006",
+     "note_text": "İstediği şey yoksa «К сожалению, этого нет» deyin ve bir alternatif önerin."
+    },
+    {
+     "id": "taking-orders-007",
+     "note_text": "Ücretsiz su veren otellerde bu soru şişe mi bardak mı demek."
+    },
+    {
+     "id": "taking-orders-008",
+     "note_text": "Ruslar için buz ayrıntı değil. Çoğu misafir fazladan buz ister."
+    },
+    {
+     "id": "taking-orders-009",
+     "note_text": "«свежевыжатый» taze sıkılmış demek. Yoksa: «только из бутылки»."
+    },
+    {
+     "id": "taking-orders-010",
+     "note_text": "«бокал» kadeh, «стакан» normal bardak. Bardak içeceğe göre seçilir."
+    },
+    {
+     "id": "taking-orders-011",
+     "note_text": "Küçük bir soru, on dakika sonra gelecek bir isteği önler."
+    },
+    {
+     "id": "taking-orders-012",
+     "note_text": "«покрепче» harfiyen daha sert demek ve içkiyi kasteder. İçki servisi olmayan yerde sormayın."
+    },
+    {
+     "id": "taking-orders-037",
+     "note_text": "Siparişi yüksek sesle tekrar etmek, hatayı önleyen en önemli adım."
+    },
+    {
+     "id": "taking-orders-038",
+     "note_text": "«значит» yani demek. Misafir dinlesin diye bununla başlayın."
+    },
+    {
+     "id": "taking-orders-039",
+     "note_text": "Masadan ayrılmadan önceki son onay sorusu."
+    },
+    {
+     "id": "taking-orders-040",
+     "note_text": "Hafif bir soru; misafire sipariş mutfağa girmeden düzeltme fırsatı verir."
+    },
+    {
+     "id": "taking-orders-041",
+     "note_text": "«итого» toplam demek. Misafir tabak sayısını sorduğunda işe yarar."
+    },
+    {
+     "id": "taking-orders-042",
+     "note_text": "Bu cümle siparişi resmen kapatır ve misafiri rahatlatır."
+    },
+    {
+     "id": "taking-orders-043",
+     "note_text": "Siparişi aldıktan sonra bir kez sorun. Tekrarı misafiri yorar."
+    },
+    {
+     "id": "taking-orders-044",
+     "note_text": "Misafir sipariş kapandıktan sonra ek istediğinde söylenir."
+    },
+    {
+     "id": "taking-orders-045",
+     "note_text": "«десерт» tatlı. Çoğu restoranda ayrı satılır."
+    },
+    {
+     "id": "taking-orders-046",
+     "note_text": "Misafir ekleme yaptığında söyler. Kâğıdı mutfağa girmeden düzeltin."
+    },
+    {
+     "id": "taking-orders-047",
+     "note_text": "Kapanış sorusu. «да, всё» derse sipariş tamam."
+    },
+    {
+     "id": "taking-orders-048",
+     "note_text": "Misafirin siparişi kapattığı cümle: bu kadar yeter demek, hiçbir şey istemiyorum değil."
+    },
+    {
+     "id": "taking-orders-049",
+     "note_text": "Masadan ayrılmadan önceki son fırsat."
+    },
+    {
+     "id": "taking-orders-050",
+     "note_text": "«готовится» şu an hazırlanıyor demek. Siparişin ulaştığını gösterir."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/turizm-icin-rusca-cashier": {
+   "file": "tr_turizm-icin-rusca-cashier.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "shopping-029",
+     "note_text": "Fiş olmadan iade çok zor."
+    },
+    {
+     "id": "shopping-036",
+     "note_text": "«брак» üretim hatası demek. «плохо»dan daha güçlü ve iadeyi hak haline getirir."
+    },
+    {
+     "id": "shopping-039",
+     "note_text": "Klima, televizyon, ampul, kart… her şey için duyacağın kısa bir soru. Ardından şunu sor: «что именно?» yani «tam olarak ne?»"
+    },
+    {
+     "id": "shopping-040",
+     "note_text": "Yazılı garanti olmadan telefonu elinden bırakma."
+    },
+    {
+     "id": "shopping-048",
+     "note_text": "Rusça sayılar hızlı söylenir. Bir kâğıt daha güvenli."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/turizm-icin-rusca-housekeeping": {
+   "file": "tr_turizm-icin-rusca-housekeeping.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "hotel-reception-005",
+     "note_text": "Sistemde ararken söyle. Uzun sessizlik misafiri beklemekten çok daha fazla şaşırtır."
+    },
+    {
+     "id": "hotel-reception-041",
+     "note_text": "Ne zaman yapacağınızı söyleyin, sadece yapacağınızı değil. Через пятнадцать минут (on beş dakika içinde) misafirin aklında kalan ve talebi takip edilebilir kılan kısımdır."
+    },
+    {
+     "id": "hotel-reception-044",
+     "note_text": "Otellerde resmî ve beklenen bir cümle. Yerinde dururken değil, harekete geçerken söyle."
+    },
+    {
+     "id": "hotel-reception-045",
+     "note_text": "Sonuna bir dakika sayısı koyun, «yakında» demeyin. Bugün çözülmezse sıradaki cümle oda değişikliğidir: Могу поменять номер."
+    },
+    {
+     "id": "hotel-reception-046",
+     "note_text": "Sorunun bütün binada olduğunu biliyorsanız söyleyin ve ne zaman düzeleceğini saat olarak verin. Misafir kazanı affeder. Affetmediği şey, teknisyen gelmediği hâlde «teknisyen geliyor» demenizdir."
+    },
+    {
+     "id": "hotel-reception-047",
+     "note_text": "Gerçekten boş oda olduğunu doğrulamadan bunu söyleme. Tutulmayan söz misafiri sorunun kendisinden daha çok üzer."
+    },
+    {
+     "id": "hotel-reception-048",
+     "note_text": "Resepsiyon sayfasında da var"
+    },
+    {
+     "id": "hotel-reception-049",
+     "note_text": "Resepsiyon sayfasında da var"
+    },
+    {
+     "id": "hotel-reception-050",
+     "note_text": "«нет»ten sonra sıfat ve isim değişir: горячая вода → горячей воды."
+    },
+    {
+     "id": "hotel-reception-051",
+     "note_text": "Klima, televizyon, ampul, kart… her şey için duyacağın kısa bir soru. Ardından şunu sor: «что именно?» yani «tam olarak ne?»"
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/turizm-icin-rusca-kitchen": {
+   "file": "tr_turizm-icin-rusca-kitchen.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "taking-orders-013",
+     "note_text": "«на горячее» ana yemek demek; başlangıçlardan sonra gelen sıcak tabak."
+    },
+    {
+     "id": "taking-orders-014",
+     "note_text": "Ruslar ana yemekten önce başlangıç ve salatayla başlar."
+    },
+    {
+     "id": "taking-orders-015",
+     "note_text": "Bu soru en pahalı hatayı önler: bir tabak fazla ya da eksik."
+    },
+    {
+     "id": "taking-orders-016",
+     "note_text": "«порция» mutfağın hesabı tuttuğu birim."
+    },
+    {
+     "id": "taking-orders-017",
+     "note_text": "İki misafir paylaşacakları bir şey sorduğunda söylenir."
+    },
+    {
+     "id": "taking-orders-018",
+     "note_text": "Söylenmesi gereken bir uyarı: fazla siparişi önler, misafiri de rahatlatır."
+    },
+    {
+     "id": "taking-orders-019",
+     "note_text": "«закуски» soğuk başlangıçlar. Hazır değilse: «через пять минут»."
+    },
+    {
+     "id": "taking-orders-020",
+     "note_text": "Net bir süre, «сейчас» demekten iyidir; «сейчас» misafire her beş dakikada sormak demek."
+    },
+    {
+     "id": "taking-orders-021",
+     "note_text": "Tek soru, pişirmenin bütün ayrıntısını açar."
+    },
+    {
+     "id": "taking-orders-022",
+     "note_text": "«прожарка» pişme derecesi. Steak ve burger için, tavuk için değil."
+    },
+    {
+     "id": "taking-orders-023",
+     "note_text": "Misafir nasıl soracağını bilmiyorsa, bu iki seçenek isteğini anlatır."
+    },
+    {
+     "id": "taking-orders-024",
+     "note_text": "«получше» biraz daha iyi demek; burada biraz daha pişmiş."
+    },
+    {
+     "id": "taking-orders-025",
+     "note_text": "«острое» acı demek. Bunu söyleyen misafir acıyı gerçekten istemiyor."
+    },
+    {
+     "id": "taking-orders-026",
+     "note_text": "«поменьше» biraz daha az. Daha çok yaşlı misafirler söyler."
+    },
+    {
+     "id": "taking-orders-027",
+     "note_text": "«гарнир» etin ya da tavuğun yanında gelen garnitür."
+    },
+    {
+     "id": "taking-orders-028",
+     "note_text": "Bu üçü her menüde en çok istenen garnitür."
+    },
+    {
+     "id": "taking-orders-029",
+     "note_text": "Her şeyi ayrı tabakta isteyen misafir için."
+    },
+    {
+     "id": "taking-orders-030",
+     "note_text": "Ruslar için ekmek yemeğin parçası, fazlalık değil."
+    },
+    {
+     "id": "taking-orders-031",
+     "note_text": "Paylaşmak için boş tabak. Rus grupları sık ister."
+    },
+    {
+     "id": "taking-orders-032",
+     "note_text": "Siparişi aldıktan sonra değil, almadan önce sorulur."
+    },
+    {
+     "id": "taking-orders-033",
+     "note_text": "Duyduğunuz an yazın ve her şeyden önce mutfağa gidin."
+    },
+    {
+     "id": "taking-orders-034",
+     "note_text": "Restoranlarda en tehlikeli alerji kuruyemiş. Emin değilseniz mutfağa sorun."
+    },
+    {
+     "id": "taking-orders-035",
+     "note_text": "«глютен» gluten. Bunu soran misafirin çölyak rahatsızlığı vardır."
+    },
+    {
+     "id": "taking-orders-036",
+     "note_text": "«повар» şef demek. Sorma sözü vermek tahmin etmekten iyidir."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/turizm-icin-rusca-reception": {
+   "file": "tr_turizm-icin-rusca-reception.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "hotel-reception-001",
+     "note_text": "Büyük bir otelde misafir adı havalimanında ve tabelalarda zaten görmüştür; burada söylenmesi doğru yerde olduğunu hissettirir."
+    },
+    {
+     "id": "hotel-reception-003",
+     "note_text": "«заселиться» giriş yapmak, odaya yerleşmek. Karşıtı «выехать», çıkış yapmak."
+    },
+    {
+     "id": "hotel-reception-005",
+     "note_text": "Ekrana bakarken söyleyin. Uzun sessizlik, misafiri beklemenin kendisinden çok daha fazla şaşırtır."
+    },
+    {
+     "id": "hotel-reception-009",
+     "note_text": "Sisteme dair bir şey söylemeden önce adı ve tarihleri sorun. Kaydı bulamazsanız «yok» diye başlamayın: soyadının nasıl yazıldığını sorun, sonra tekrar bakın."
+    },
+    {
+     "id": "hotel-reception-010",
+     "note_text": "Ruslar pasaportu tek kelime etmeden tezgâha koyar; tekrar sormak yerine elinizi uzatıp alın."
+    },
+    {
+     "id": "hotel-reception-011",
+     "note_text": "İçi rahatlatan küçük bir cümle. «система» sistyema diye söylenir, sistema değil."
+    },
+    {
+     "id": "hotel-reception-014",
+     "note_text": "«есть» yalnızca bir şeyin sende olduğunu söylerken kullanılır, sıfatlarla kullanılmaz."
+    },
+    {
+     "id": "hotel-reception-015",
+     "note_text": "«две ночи», «два ночи» değil. Sayı başkaysa misafiri düzeltmeyin, sorun: «на две ночи?»"
+    },
+    {
+     "id": "hotel-reception-018",
+     "note_text": "«с видом на море» deniz manzaralı demek. Tatil beldesinde bu fiyatı değiştirir, emin değilseniz söylemeyin."
+    },
+    {
+     "id": "hotel-reception-021",
+     "note_text": "Rus kat numaraları sırayla gider: первый, второй, третий, четвёртый. Onların birinci katı bizim zemin katımız."
+    },
+    {
+     "id": "hotel-reception-024",
+     "note_text": "Yeni kartı herhangi bir soru sormadan önce verin. Önce soru sormak suçlama gibi duyulur, üstelik misafir bunca zamandır koridorda bekliyor."
+    },
+    {
+     "id": "hotel-reception-025",
+     "note_text": "Hareketi elinizle göstererek söyleyin. Ruslar sık sık «как открыть?», nasıl açılır, diye sorar."
+    },
+    {
+     "id": "hotel-reception-028",
+     "note_text": "«в номере» odanın içinde demek. «в» ile «на» farkı önemli: «на этаже» katta, «в номере» odada."
+    },
+    {
+     "id": "hotel-reception-029",
+     "note_text": "Kalıp «с ... до ...», şu saatten şu saate kadar. Kahvaltı 10.30'a kadar sürüyorsa «до половины одиннадцатого» deyin."
+    },
+    {
+     "id": "hotel-reception-031",
+     "note_text": "«вай-фай» Rusçaya olduğu gibi girmiş. Misafir İngilizce wi-fi de diyebilir, ikisi de anlaşılır."
+    },
+    {
+     "id": "hotel-reception-033",
+     "note_text": "Resepsiyon sayfasında da var"
+    },
+    {
+     "id": "hotel-reception-034",
+     "note_text": "«во сколько» saat kaçta demek. Yalnız «сколько» duyarsanız miktar soruyordur, saat değil."
+    },
+    {
+     "id": "hotel-reception-035",
+     "note_text": "Resepsiyon sayfasında da var"
+    },
+    {
+     "id": "hotel-reception-037",
+     "note_text": "«чемодан» büyük valiz. El çantasının adı «сумка»."
+    },
+    {
+     "id": "hotel-reception-038",
+     "note_text": "Bagajımı burada bırakabilir miyim demek; genelde çıkıştan sonra ya da girişten önce."
+    },
+    {
+     "id": "hotel-reception-040",
+     "note_text": "«поздний выезд» geç çıkış. Çoğu otelde ücretli bir hizmettir, kontrol etmeden söz vermeyin."
+    },
+    {
+     "id": "hotel-reception-044",
+     "note_text": "Otelde beklenen resmî bir cümle. Sorunu çözmeye geçerken söyleyin, olduğunuz yerde dururken değil."
+    },
+    {
+     "id": "hotel-reception-045",
+     "note_text": "Sonuna bir dakika sayısı koyun, «yakında» demeyin. Bugün çözülmezse sıradaki cümle oda değişikliğidir: Могу поменять номер."
+    },
+    {
+     "id": "hotel-reception-046",
+     "note_text": "Sorunun bütün binada olduğunu biliyorsanız söyleyin ve ne zaman düzeleceğini saat olarak verin. Misafir kazanı affeder. Affetmediği şey, teknisyen gelmediği hâlde «teknisyen geliyor» demenizdir."
+    },
+    {
+     "id": "hotel-reception-047",
+     "note_text": "Gerçekten boş oda olduğunu doğrulamadan bunu söylemeyin. Tutulmayan söz, sorunun kendisinden daha çok bozar."
+    },
+    {
+     "id": "hotel-reception-054",
+     "note_text": "Kart makinesi gelecekse aynı nefeste söyleyin: Сейчас принесу терминал (makineyi şimdi getiriyorum). Söz söylenmeden bekletilen misafir, unutulduğunu düşünür."
+    },
+    {
+     "id": "hotel-reception-056",
+     "note_text": "Bu cümle yorumlarda iyi hizmet işareti olarak çıkar. Hesabı verirken söyleyin, arkanızı dönüp giderken değil."
+    },
+    {
+     "id": "hotel-reception-058",
+     "note_text": "Resepsiyona ya da otelin kapı görevlisine söylenir."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/turizm-icin-rusca-shop": {
+   "file": "tr_turizm-icin-rusca-shop.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "shopping-002",
+     "note_text": "Bu cümle, satıcının size kızmadan sizi rahat bırakmasını sağlar."
+    },
+    {
+     "id": "shopping-004",
+     "note_text": "Dükkânda en çok işe yarayan cümle. Aradığınız kelime hemen arkasından gelir."
+    },
+    {
+     "id": "shopping-015",
+     "note_text": "Renk isimden önce gelir: «красная футболка» kırmızı bir tişört demektir ve sıfat dişil eki alır."
+    },
+    {
+     "id": "shopping-021",
+     "note_text": "«скидка» indirim demektir, rüşvet ya da pazarlık değil. Büyük mağazalarda rafın üstünde yazar."
+    },
+    {
+     "id": "shopping-022",
+     "note_text": "Büyük mağazada cevap «нет» olur. Pazarda ise bu normal bir sorudur."
+    },
+    {
+     "id": "shopping-024",
+     "note_text": "«возьму» «alıyorum» demektir. Satışı kapatan kelime budur."
+    },
+    {
+     "id": "shopping-047",
+     "note_text": "Bu sayfadaki en önemli cümle. Anlamış gibi gülümseyip geçmek yerine bunu söyleyin."
+    },
+    {
+     "id": "shopping-048",
+     "note_text": "Rusça sayılar hızlı söylenir. Bir kâğıt daha güvenli."
+    }
+   ]
+  },
+  "https://yallarussi.com/tr/waiters-sharm": {
+   "file": "tr_waiters-sharm.html",
+   "lang": "tr",
+   "notes": [
+    {
+     "id": "p01",
+     "note_text": "Genç yaşlı her misafire söyleyin. Yabancıya «Привет» kaba sayılır, samimi değil."
+    },
+    {
+     "id": "p02",
+     "note_text": "Bir Rus restoranının kapıda misafiri karşılarken kullandığı cümle."
+    },
+    {
+     "id": "p03",
+     "note_text": "Böylece gerçek kişi sayısına göre sandalye ve masa getirirsiniz; önce oturtup sonra taşımak zorunda kalmazsınız."
+    },
+    {
+     "id": "p04",
+     "note_text": "«бронь», «бронирование»nin kısa biçimi. Misafir «у нас забронировано» derse rezervasyonu var."
+    },
+    {
+     "id": "p07",
+     "note_text": "Lüks Rus restoranlarında normaldir ve hoşlarına gider. Sade bir yerde bırakın."
+    },
+    {
+     "id": "p08",
+     "note_text": "Bir vardiyada yirmi kez duyacaksınız. «Там» ve elinizle göstermek yeter."
+    },
+    {
+     "id": "p10",
+     "note_text": "«заказывать» sipariş vermek. Hâlâ karar veriyorlarsa, başlarında dikilmektense «Ещё минуту?» daha iyi."
+    },
+    {
+     "id": "p12",
+     "note_text": "Bu fark yaratır. Rus misafirler dürüst bir fikir sever; her şey güzel değildir."
+    },
+    {
+     "id": "p15",
+     "note_text": "«К сожалению» ile başlayın, yalın bir hayırla değil. Yalın hayır kuru duyulur ve insanı bozar."
+    },
+    {
+     "id": "p17",
+     "note_text": "Vardiyanın en önemli sorusu. Gazlıysa «с газом», gazsızsa «без газа» derler."
+    },
+    {
+     "id": "p22",
+     "note_text": "«лёд» buz demek. Ruslar kola ve viskiyi bol buzla içer ve sorulmasından hoşlanırlar."
+    },
+    {
+     "id": "p24",
+     "note_text": "«какое мясо?» diye sorarlar, yani hangi et. Cevabınız: «говядина» dana, «курица» tavuk, «баранина» kuzu."
+    },
+    {
+     "id": "p26",
+     "note_text": "Yemekten önce söyleyin, sonra değil. Önceden yapılan uyarı tehdit gibi değil, saygı gibi okunur."
+    },
+    {
+     "id": "p28",
+     "note_text": "Gerçek süreyi söyleyin. «сколько ждать?» diye sorarlar, yani ne kadar bekleyeceğiz."
+    },
+    {
+     "id": "p31",
+     "note_text": "Yemekte kuruyemiş, balık ya da süt ürünü var mı diye sorun. Ruslar sorduğunuza şaşırır, sonra saygı duyar."
+    },
+    {
+     "id": "p32",
+     "note_text": "Anlamanız gereken en önemli cümlelerden biri. «орехи» kuruyemiş demek. Duyarsanız mutfağa telefonla değil kendiniz gidin."
+    },
+    {
+     "id": "p33",
+     "note_text": "«свинина» domuz eti. İki yönde de gereken bir kelime: anlamak için de söylemek için de."
+    },
+    {
+     "id": "p34",
+     "note_text": "Mutfağınız helalse bu en hızlı çözümdür. «всё халяль», her şey helal, diye ekleyebilirsiniz."
+    },
+    {
+     "id": "p38",
+     "note_text": "Küçük bir özür için «Извините». Hata gerçekten sizdeyse «Простите». Fark tonda."
+    },
+    {
+     "id": "p39",
+     "note_text": "Bu cümle sizi kurtarır. Sessizlikten ya da konuşmayı kapatan «я не знаю»dan çok daha iyi."
+    },
+    {
+     "id": "p40",
+     "note_text": "Ruslar hatasını hemen kabul edene saygı duyar. Kaçamak yapmak, hatanın kendisinden daha çok sinirlendirir."
+    },
+    {
+     "id": "p43",
+     "note_text": "Tabağı koyarken söyleyin. Küçük bir hareket, gerçek bir özen gibi okunur."
+    },
+    {
+     "id": "p44",
+     "note_text": "Duyacağınız en yaygın şikâyet. Kendinizi savunmayın: «Простите, сейчас исправлю», özür dilerim, hemen düzeltiyorum."
+    },
+    {
+     "id": "p45",
+     "note_text": "Yalın bir «Что?» ile cevap vermeyin. Kelime anlamı “ne?!” ve kaba duyulur. Her zaman «Простите» ile başlayın."
+    },
+    {
+     "id": "p46",
+     "note_text": "En çok duyacağınız cümle. «счёт» duyduysanız misafir işini bitirmiş ve gitmek istiyor; bekletmeyin."
+    },
+    {
+     "id": "p47",
+     "note_text": "Ruslar gruplar hâlinde gezer ve hesabı sık sık böler. Bu soru size bir gidiş dönüş kazandırır."
+    },
+    {
+     "id": "p49",
+     "note_text": "Hesabı masaya koyarken söylenir. «Итого» toplam demek."
+    },
+    {
+     "id": "p51",
+     "note_text": "Bahşiş böyle verilir: kelime anlamı “para üstü gerekmez”. Rusya'da %10 normaldir. Duyarsanız «Спасибо» deyin, fazlasını değil."
+    },
+    {
+     "id": "p54",
+     "note_text": "Ödedikten sonra çıkarken söyleyin, önce değil. Gündüz «Хорошего дня» kullanın."
+    },
+    {
+     "id": "p55",
+     "note_text": "Yolculuk eden misafir için. Şarm El Şeyh'da misafirlerin çoğu eve uçuyor, o yüzden bu cümle iyi oturur."
+    },
+    {
+     "id": "p57",
+     "note_text": "Bu, misafirin sizi hatırlamasını sağlar. Söylemek size zor geliyorsa «Спасибо, до свидания» yeter ve aynı saygıyı taşır."
+    },
+    {
+     "id": "p58",
+     "note_text": "Bir vardiyada duyacağınız en güzel şey. «Спасибо большое!» diye cevap verin."
+    }
+   ]
+  },
+  "https://yallarussi.com/الروسي-لاستقبال-الفنادق": {
+   "file": "الروسي-لاستقبال-الفنادق.html",
+   "lang": "ar",
+   "notes": [
+    {
+     "id": "hotel-reception-001",
+     "note_text": "لو الفندق كبير، الضيف بيسمع الاسم في المطار والتابلوهات، فذكر الاسم هنا بيطمّنه إنه في المكان الصح."
+    },
+    {
+     "id": "hotel-reception-003",
+     "note_text": "«заселиться» يعني يدخل الأوضة. عكسها «выехать» يعني يخرج."
+    },
+    {
+     "id": "hotel-reception-005",
+     "note_text": "قولها وإنت بتدور في السيستم. السكوت الطويل بيلخبط الضيف أكتر من الانتظار نفسه."
+    },
+    {
+     "id": "hotel-reception-009",
+     "note_text": "اسأل عن الاسم والتواريخ قبل ما تقول أي حاجة عن السيستم. ولو مش لاقيه، متبدأش بـ«لأ»: اسأل اسم العيلة بيتكتب إزاي، وبعدها دوّر تاني."
+    },
+    {
+     "id": "hotel-reception-010",
+     "note_text": "الروس بيحطوا الجواز على الكونتر من غير كلام، فمد إيدك واستلمه بدل ما تطلب تاني."
+    },
+    {
+     "id": "hotel-reception-011",
+     "note_text": "جملة صغيرة بتطمّن. «система» بتتقال سِيسْتْيِمَا، مش سِيسْتَم."
+    },
+    {
+     "id": "hotel-reception-014",
+     "note_text": "«есть» بتتقال مع «عندي» بس، مش مع الصفات."
+    },
+    {
+     "id": "hotel-reception-015",
+     "note_text": "«две ночи» مش «два ночи». لو الرقم اتغير، متصححش الضيف، اسأله: «на две ночи?»"
+    },
+    {
+     "id": "hotel-reception-018",
+     "note_text": "«с видом на море» يعني بفيو على البحر. في شرم الفرق ده بيفرق في السعر، فمتقولها لو مش متأكد."
+    },
+    {
+     "id": "hotel-reception-021",
+     "note_text": "أرقام الأدوار في الروسي بتيجي ترتيب: первый، второй، третий، четвёртый. الدور الأول عندهم هو الأرضي."
+    },
+    {
+     "id": "hotel-reception-024",
+     "note_text": "سلّم الكارت الجديد قبل ما تسأل أي سؤال. السؤال في الأول بيبان اتهام، والضيف أصلًا واقف في الكوريدور."
+    },
+    {
+     "id": "hotel-reception-025",
+     "note_text": "قولها وإنت بتوري الضيف الحركة بإيدك. الروس بيسألوا كتير «как открыть?» يعني «أفتحها إزاي؟»"
+    },
+    {
+     "id": "hotel-reception-028",
+     "note_text": "«в номере» يعني جوه الأوضة. الفرق بين «в» و«на» بيفرق: «на этаже» في الدور، «в номере» في الأوضة."
+    },
+    {
+     "id": "hotel-reception-029",
+     "note_text": "«с ... до ...» هي الصيغة: من كذا لكذا. لو الفطار لغاية ١٠:٣٠ قول «до половины одиннадцатого»."
+    },
+    {
+     "id": "hotel-reception-031",
+     "note_text": "«вай-фай» كلمة داخلة الروسي زي ما هي. الضيف ممكن يقول «wi-fi» بالإنجليزي، والاتنين مفهومين."
+    },
+    {
+     "id": "hotel-reception-033",
+     "note_text": "موجودة كمان في صفحة الاستقبال"
+    },
+    {
+     "id": "hotel-reception-034",
+     "note_text": "«во сколько» يعني «الساعة كام». لو سمعت «сколько» لوحدها يبقى بيسأل عن الكمية مش الميعاد."
+    },
+    {
+     "id": "hotel-reception-035",
+     "note_text": "موجودة كمان في صفحة الاستقبال"
+    },
+    {
+     "id": "hotel-reception-037",
+     "note_text": "«чемодан» = شنطة كبيرة. شنطة اليد اسمها «сумка»."
+    },
+    {
+     "id": "hotel-reception-038",
+     "note_text": "معناها «أسيب الشنط هنا؟» — غالباً بعد الخروج أو قبل الشيك إن."
+    },
+    {
+     "id": "hotel-reception-040",
+     "note_text": "«поздний выезд» يعني خروج متأخر. دي خدمة مدفوعة في أغلب الفنادق، فمتوعدش بيها قبل ما تتأكد."
+    },
+    {
+     "id": "hotel-reception-044",
+     "note_text": "جملة رسمية ومتوقعة في الفنادق. قولها وإنت بتتحرك تحل، مش وإنت واقف."
+    },
+    {
+     "id": "hotel-reception-045",
+     "note_text": "اقفلها بعدد دقايق، مش بكلمة «قريب». ولو مش هتتحل النهاردة، السطر اللي بعده هو تغيير أوضة: Могу поменять номер."
+    },
+    {
+     "id": "hotel-reception-046",
+     "note_text": "لو عارف إن المشكلة في العمارة كلها، قولها وقول الساعة اللي هترجع فيها. الضيف بيسامح على البويلر. اللي مش بيسامح عليه إنك تقوله الفني جاي ومحدش جاي."
+    },
+    {
+     "id": "hotel-reception-047",
+     "note_text": "متقولش الجملة دي قبل ما تتأكد إن فيه أوضة فاضية فعلاً. الوعد اللي مش بيتنفذ بيزعل أكتر من المشكلة نفسها."
+    },
+    {
+     "id": "hotel-reception-054",
+     "note_text": "لو ماكينة الكارت جاية، قولها في نفس النفس: Сейчас принесу терминал (هجيب الماكينة دلوقتي). والضيف اللي بيتساب من غير كلمة بيفتكر إنهم نسوه."
+    },
+    {
+     "id": "hotel-reception-056",
+     "note_text": "الجملة دي بتيجي في التقييمات كعلامة خدمة كويسة. قولها وإنت بتسلّم الفاتورة، مش وإنت بتلف تروح."
+    },
+    {
+     "id": "hotel-reception-058",
+     "note_text": "بتتقال للكونتر أو للبواب في الفندق."
+    }
+   ]
+  }
  }
 }

@@ -39,6 +39,18 @@ Nothing invented: every replacement keeps the meaning and the register of the no
 
 Refinement: 28 Arabic pages (the homepage, `/7-days` and its 10 days, `/من-الصفر-إلى-المحادثة` and its 14 lessons, `/library`, `/listen`) carry a switcher whose two links go to `/en/` and `/tr/`, the language **roots**, because those pages have no en/tr twin (their hreflang is ar + x-default only). Without the refinement the gate would fail those 28 pages on every build. A switcher link to another language's site root now counts as a language switch, not a twin link, when that language has no hreflang on the page. A link to a specific page (`/en/all-phrases`) still counts as a twin link and is still checked — which is exactly how `/عبارات/` was caught.
 
+## Rule 3: `notes.json` is the source, not the page
+
+Pass `--notes notes.json` and the gate reads the file, matches each page by its canonical URL, and fails a page whose note text differs from the file. That is how the file stays authoritative without a generator: an edit made in HTML alone is refused at build time.
+
+```
+python3 gate_lang_switch.py --html-dir pages/ --notes notes.json
+```
+
+It is optional and backwards compatible: without `--notes` the gate behaves exactly as before. `notes.json` now carries a `routes` map (64 canonical URLs → page file, language, note id and final text) next to the per-page listing.
+
+Verified: the fixed 964-page corpus passes with `--notes` (`0 failed`); the live corpus fails the same 7 pages, because the file holds the corrected text.
+
 ## The phrase index: what was actually wrong
 
 The report said `/عبارات/index.html` had two Arabic titles for one content. It does not. There are two different Arabic pages, both in the sitemap, and the en/tr URLs belong to the second one:
