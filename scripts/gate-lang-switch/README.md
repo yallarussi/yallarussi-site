@@ -1,52 +1,85 @@
-# gate:lang-switch — wiring, and the evidence it works
+# Notes-language fix + gate rule 2 (2026-12-25)
 
-## The step
+## What this packet is
 
-Name: **`gate:lang-switch`**. Runs on **built HTML, before deploy**. Never on live.
+1. `gate_lang_switch.py` — the wired gate, now with a **second rule** and one rule-1 refinement (below).
+2. `pages/` — 8 live pages with corrected markup, ready to drop in (7 note fixes + `/عبارات/`).
+3. `notes.json` — every note on the site (64 pages, 878 notes) with the final text, per card id, per page, plus `replaced_wrong_language` wherever a note was changed. The HTML and this file now say the same thing.
+4. `fixtures/` — 8 fixtures for `--self-test`: 4 real pre-fix pages that must fail, 4 real clean pages that must pass.
+5. `verification.txt` — self-test 8/8, the 964-page corpus before and after, the 2,174 Arabic pages.
 
-    - name: gate:lang-switch
-      run: |
-        BUILD_DIR=dist GATE_DIR=scripts/gate-lang-switch sh scripts/gate-lang-switch/gate-lang-switch.sh
-      continue-on-error: false
+## Rule 2: a note speaks the page's own language
 
-Files to drop in the repo:
+Corpus: all 3,138 URLs in the sitemap, fetched live 2026-12-25 (964 en/tr + 34 Arabic letters + 3 extras, then the remaining 2,174 Arabic pages).
 
-    scripts/gate-lang-switch/gate-lang-switch.sh      (the step script)
-    scripts/gate-lang-switch/gate_lang_switch.py      (the gate)
-    scripts/gate-lang-switch/fixtures/*.html          (the self-test pages)
+| page | wrong notes | what was there |
+| --- | --- | --- |
+| `/en/russian-for-kitchen` | 23 | Turkish notes |
+| `/tr/turizm-icin-rusca-housekeeping` | 8 | English notes |
+| `/tr/turizm-icin-rusca-shop` | 8 | English notes |
+| `/en/russian-for-cashier` | 5 | Turkish notes |
+| `/en/russian-for-housekeeping` | 5 | Turkish notes |
+| `/tr/turizm-icin-rusca-cashier` | 5 | English notes |
+| `/tr/turizm-icin-rusca-reception` | 5 | English notes |
+| **total** | **59 notes on 7 pages** | |
 
-`continue-on-error: false` is the whole point: a gate that warns is a gate nobody reads.
+The Arabic side is clean: 0 wrong-language notes across all 2,174 Arabic pages.
 
-## What it checks
+How the 59 were repaired:
 
-1. **Switcher = hreflang − {x-default} − {the page's own `<html lang>`}.** Fails and names the missing and extra languages.
-2. **No Latin-only sentence in the body of an Arabic page** (three words or more, no Arabic characters). Fails and prints the sentence.
+- **10 by swap.** The cashier pair and the housekeeping pair hold each other's text: the English page carries the Turkish note and the Turkish page carries the English note for the same card id. Swapping restores text the site already wrote; no new translation.
+- **49 by translation.** The English kitchen page had no English text anywhere for its 23 notes; the Turkish shop, cashier, housekeeping and reception pages had no Turkish text for theirs. Translated from the sibling page's text or the Arabic source, Russian terms kept in Cyrillic.
+- The reception page's 5 were already translated by hand earlier today; this packet carries the same text so the file and the site agree.
 
-## What a failure looks like
+Nothing invented: every replacement keeps the meaning and the register of the note it replaces.
 
-    checked 35 pages, 2 failed
-    FAIL الروسي-للهاوس-كيبينج.html
-          latin-only text in body: ['Say when, not just that you will.']
-    FAIL الحروف-والأصوات-بالروسي/be.html
-          switcher ['en'] != expected ['en', 'tr'] (missing ['tr'], extra [])
-    [gate:lang-switch] FAILED - deploy stopped. Every line above names the page and what is wrong.
+## Rule 1: unchanged, plus one refinement it needed
 
-Page path, the missing language, the sentence itself. Someone reading the log knows what to fix without opening anything.
+`switcher = hreflang − {x-default} − {page's own <html lang>}` — as confirmed on 33/33 Arabic letter pages.
 
-## The three runs
+Refinement: 28 Arabic pages (the homepage, `/7-days` and its 10 days, `/من-الصفر-إلى-المحادثة` and its 14 lessons, `/library`, `/listen`) carry a switcher whose two links go to `/en/` and `/tr/`, the language **roots**, because those pages have no en/tr twin (their hreflang is ar + x-default only). Without the refinement the gate would fail those 28 pages on every build. A switcher link to another language's site root now counts as a language switch, not a twin link, when that language has no hreflang on the page. A link to a specific page (`/en/all-phrases`) still counts as a twin link and is still checked — which is exactly how `/عبارات/` was caught.
 
-1. **Clean build** — a `dist/` of 35 real pages (the 34 Arabic letter pages and the housekeeping page): self-test 4/4, `checked 35 pages, 0 failed`, exit 0.
-2. **Tampered build** — the Türkçe switcher link removed from one letter page and one English note put back into the housekeeping page: `checked 35 pages, 2 failed`, both named with the exact reason, exit 1, deploy stopped.
-3. **Restored** — back to `0 failed`, exit 0.
+## The phrase index: what was actually wrong
 
-The self-test runs on every build with four fixtures: the pre-fix switcher (must fail), the pre-fix English notes (must fail), and the two current pages (must pass). If the gate itself breaks, the self-test fails and the build stops — a disabled gate and a working gate must not look alike.
+The report said `/عبارات/index.html` had two Arabic titles for one content. It does not. There are two different Arabic pages, both in the sitemap, and the en/tr URLs belong to the second one:
 
-## notes.json
+| cluster | ar | en | tr | state |
+| --- | --- | --- | --- | --- |
+| all 732 phrases | `/عبارات/` (153 KB, "كل العبارات الروسية: ٧٣٢ عبارة") | `/en/phrases/` | `/tr/phrases/` | en/tr declare `ar = /عبارات/` — **but `/عبارات/` declared no en/tr at all, and its switcher pointed at `/en/all-phrases` + `/tr/tum-ifadeler`** |
+| index of phrase pages | `/كل-صفحات-العبارات` (57 KB, "كل صفحات العبارات على الموقع") | `/en/all-phrases` | `/tr/tum-ifadeler` | consistent, all three declare each other |
 
-All ten notes of `/الروسي-للهاوس-كيبينج` with their card ids, Russian phrase, Arabic text and HTML. Three of them carry `english_before`, the English they replaced (`hotel-reception-041/045/046`). Nothing is null: the page had ten notes and all ten are recorded.
+So the defect was a two-line mismatch on `/عبارات/`, not a duplicate. `pages/عبارات_.html` fixes exactly that:
 
-This is still the only content record of those notes outside the page HTML — `data/phrases.json` has no note field at all.
+- added `hreflang="en" → https://yallarussi.com/en/phrases/` and the `tr` line, matching what `/en/phrases/` and `/tr/phrases/` already declare;
+- repointed the switcher's two links from `/en/all-phrases` and `/tr/tum-ifadeler` to `/en/phrases/` and `/tr/phrases/`.
 
-## Still true
+No 301, no merged page, nothing deleted. Both Arabic pages stay; each cluster now points at itself. Once this is live, the phrase-index entry in `exempt.txt` can be removed — it exists only because of this mismatch.
 
-There is no generator for these pages, in the repo or here. The gate makes a silent revert impossible; it does not create the source. If these pages are ever rebuilt from something other than their current HTML, the notes and the switcher will be lost again — the gate will just refuse to ship it.
+## File → route
+
+- `pages/en_russian-for-cashier.html` → `https://yallarussi.com/en/russian-for-cashier`
+- `pages/en_russian-for-housekeeping.html` → `https://yallarussi.com/en/russian-for-housekeeping`
+- `pages/en_russian-for-kitchen.html` → `https://yallarussi.com/en/russian-for-kitchen`
+- `pages/tr_turizm-icin-rusca-cashier.html` → `https://yallarussi.com/tr/turizm-icin-rusca-cashier`
+- `pages/tr_turizm-icin-rusca-housekeeping.html` → `https://yallarussi.com/tr/turizm-icin-rusca-housekeeping`
+- `pages/tr_turizm-icin-rusca-reception.html` → `https://yallarussi.com/tr/turizm-icin-rusca-reception`
+- `pages/tr_turizm-icin-rusca-shop.html` → `https://yallarussi.com/tr/turizm-icin-rusca-shop`
+- `pages/عبارات_.html` → `https://yallarussi.com/عبارات/`
+
+## Applying
+
+1. Copy `pages/*.html` over the corresponding files in the build output.
+2. Deploy with the existing step; the gate runs on `--html-dir` before deploy as wired.
+3. Expect `self-test: 8/8 expected outcomes` and `checked N pages, 0 failed`.
+
+## Verified numbers
+
+- `--self-test`: 8/8.
+- 964-page en/tr corpus, before: `checked 964 pages, 8 failed` (7 note-language + 1 switcher).
+- Same corpus, after: `checked 964 pages, 0 failed`.
+- 2,174 Arabic pages: `checked 2174 pages, 1 failed` — and that one is a known false positive of the optional `--also-latin-check` flag: the Arabic homepage lists the English and Turkish page titles in its language block. The default run (no flag) passes.
+- Notes recorded: 64 pages, 878 notes, 59 replaced.
+
+## One robustness note
+
+The gate now reports a page it cannot read as `UNREADABLE <file>` and exits 1 instead of crashing with a traceback (seen twice today on a flaky volume).

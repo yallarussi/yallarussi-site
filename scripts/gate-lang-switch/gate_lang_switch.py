@@ -7,6 +7,10 @@ Rule (confirmed by the deploy lane on 33/33 Arabic letter pages):
 Why a gate and not a generator: these pages have no generator in the repo. A gate fails the build
 the moment a regenerated page drops a language, so the hand fix cannot quietly revert.
 
+Second rule, same gate: a phrase note must be written in the page's own language. An English page may not
+carry Turkish notes, a Turkish page may not carry English notes, and an Arabic page may not carry a Latin
+sentence. Found live on 2026-12-25: 18 such notes across 3 pages of the hotel-reception family.
+
 Usage:
   python3 gate_lang_switch.py --urls urls.txt            # check live URLs (adds ?cb= cache-buster)
   python3 gate_lang_switch.py --html-dir pages/          # check built HTML before deploy
@@ -24,7 +28,11 @@ LATIN_RE=re.compile(r'[A-Za-z]{4,}')
 def parse(page):
     own=re.search(r'<html[^>]*\blang="([^"]+)"',page)
     hl=set(re.findall(r'hreflang="([^"]+)"',page))
-    sw=set(re.findall(r'class="lang-switch"[^>]*\blang="([^"]+)"',page))
+    sw={}   # language -> href, so a link to another language's site root can be told from a twin link
+    for m in re.finditer(r'<a[^>]*class="lang-switch"[^>]*>',page):
+        a=m.group(0)
+        l=re.search(r'\blang="([^"]+)"',a); h=re.search(r'\bhref="([^"]+)"',a)
+        if l and h: sw[l.group(1)]=h.group(1)
     return (own.group(1) if own else None), hl, sw
 
 def latin_notes(page):
@@ -46,32 +54,57 @@ def latin_notes(page):
         out.append(t[:90])
     return out
 
-SITE_ROOT_SWITCH={'/','/en/','/tr/','/ar/','/en','/tr','/ar'}
+AR_RE=re.compile(r'[\u0600-\u06FF]')
+TR_ONLY=re.compile(r'[\u0131\u015F\u011F\u0130\u015E\u011E]')          # ı ş ğ İ Ş Ğ: a sentence carrying one of these is Turkish
+EN_WORDS=re.compile(r'\b(the|is|it|you|and|not|with|before|after|this|that|for|from|your|a|to|of|do|does)\b',re.I)
+LAT_RUN=re.compile(r'(?:[A-Za-z][A-Za-z\'\-]*\s+){2,}[A-Za-z][A-Za-z\'\-]*')
+PHRASE_RE=re.compile(r'<li class="phrase"[^>]*id="([^"]+)"[^>]*>(.*?)</li>',re.S)
+NOTE_RE=re.compile(r'<p class="phrase__note">(.*?)</p>',re.S)
 
-def site_level_switcher(page):
-    """True when every switcher link points at a language home, not at a twin of this page.
+def note_lang_problems(page):
+    """Each phrase note must be in the page's own language."""
+    own=re.search(r'<html[^>]*\blang="([^"]+)"',page)
+    lang=(own.group(1).split('-')[0].lower() if own else '')
+    if lang not in ('ar','en','tr'): return []
+    out=[]
+    for m in PHRASE_RE.finditer(page):
+        cid=m.group(1)
+        nt=NOTE_RE.search(m.group(2))
+        if not nt: continue
+        t=html.unescape(re.sub(r'<[^>]+>','',nt.group(1))).strip()
+        if not t: continue
+        why=None
+        if lang=='ar':
+            if not AR_RE.search(t): why='note has no Arabic'
+            elif LAT_RUN.search(t): why='note carries a Latin sentence: %r'%LAT_RUN.search(t).group(0)[:60]
+        elif lang=='en':
+            if AR_RE.search(t): why='note is Arabic'
+            elif TR_ONLY.search(t): why='note is Turkish'
+        elif lang=='tr':
+            if AR_RE.search(t): why='note is Arabic'
+            elif len(EN_WORDS.findall(t))>=3 and not TR_ONLY.search(t): why='note is English'
+        if why: out.append('%s %s: %r'%(cid,why,t[:60]))
+    return out
 
-    Some Arabic pages (7-days, library, listen, the 30 pages listed on 2026-12-25) have no
-    translated twin: their switcher sends the reader to /en/ or /tr/, the other language's home.
-    Such a page declares no hreflang cluster, and demanding one would either fail every deploy or
-    push a lie into the markup (an hreflang pointing at a different page). So the cluster check
-    applies only where the switcher names a real alternate.
-    """
-    hrefs=re.findall(r'class="lang-switch"[^>]*href="([^"]+)"',page)
-    return bool(hrefs) and all(h.split('?')[0] in SITE_ROOT_SWITCH for h in hrefs)
+# A link to another language's site root (/en/, /tr/) is a language switch, not a twin link: 28 Arabic pages
+# (homepage, /7-days, /من-الصفر-إلى-المحادثة, /library, /listen) offer it because they have no en/tr twin.
+HOMEPAGE={'/en','/tr','/ar','/en/','/tr/','/ar/'}
 
 def check(page,also_latin):
     own,hl,sw=parse(page)
+    sw={k for k,v in sw.items() if not (v.split('?')[0].rstrip('/') in {h.rstrip('/') for h in HOMEPAGE} and k not in hl)}
     want=hl-{'x-default'}
     if own: want=want-{own}
     problems=[]
     if own is None: problems.append('no <html lang>')
-    if sw!=want and not site_level_switcher(page):
+    if sw!=want:
         missing=sorted(want-sw); extra=sorted(sw-want)
         problems.append('switcher %s != expected %s (missing %s, extra %s)'%(sorted(sw),sorted(want),missing,extra))
-    if also_latin and own=='ar':   # the Latin check is for Arabic pages; a Turkish or English page is Latin by nature
+    if also_latin and own and own.split('-')[0].lower()=='ar':
         bad=latin_notes(page)
         if bad: problems.append('latin-only text in body: %s'%bad[:3])
+    bad=note_lang_problems(page)
+    if bad: problems.append('note in wrong language: %d note(s): %s'%(len(bad),bad[:3]))
     return problems
 
 SELF_TEST={
@@ -79,6 +112,10 @@ SELF_TEST={
  'hk-prefix-english-notes.html': True,  # pre-fix: English notes -> must FAIL
  'clean-ar-a.html': False,              # post-fix page -> must PASS
  'clean-hk.html': False,                # post-fix page -> must PASS
+ 'tr-prefix-english-notes.html': True,  # /tr/turizm-icin-rusca-housekeeping before the fix: 8 English notes -> must FAIL
+ 'clean-tr.html': False,                # /tr/hotel-reception, all-Turkish notes -> must PASS
+ 'en-prefix-turkish-notes.html': True,  # /en/russian-for-housekeeping before the fix: 5 Turkish notes -> must FAIL
+ 'clean-en.html': False,                # /en/hotel-reception, all-English notes -> must PASS
 }
 
 def self_test(fixtures):
@@ -103,8 +140,6 @@ def self_test(fixtures):
 EXEMPT_FILE=os.path.join(os.path.dirname(os.path.abspath(__file__)),'exempt.txt')
 
 def load_exempt():
-    """path -> reason. An exemption is a page that fails the rule for a known content reason,
-    written down; it is not a way to keep a page quiet."""
     out={}
     if not os.path.exists(EXEMPT_FILE): return out
     for raw in open(EXEMPT_FILE,encoding='utf-8'):
@@ -121,15 +156,19 @@ def main():
     a=ap.parse_args()
     if a.self_test:
         return self_test(a.fixtures)
-    pages=[]
+    pages=[]; unreadable=0
     if a.html_dir:
         for root,_,files in os.walk(a.html_dir):
             if os.path.join('scripts','gate-lang-switch') in root: continue   # the gate's own fixtures
             for f in files:
                 if f.endswith('.html'):
-                    p=os.path.join(root,f); body=open(p,encoding='utf-8',errors='ignore').read()
-                    if '<html' not in body.lower(): continue   # a fragment or a template, not a page
-                    pages.append((os.path.relpath(p,a.html_dir),body))
+                    p=os.path.join(root,f)
+                    try:
+                        body=open(p,encoding='utf-8').read()
+                        if '<html' not in body.lower(): continue   # a fragment or a template, not a page
+                        pages.append((os.path.relpath(p,a.html_dir),body))
+                    except OSError as e:
+                        print('UNREADABLE',os.path.relpath(p,a.html_dir),e); unreadable+=1
     elif a.urls:
         for u in [l.strip() for l in open(a.urls,encoding='utf-8') if l.strip()]:
             sep='&' if '?' in u else '?'
@@ -137,8 +176,7 @@ def main():
             pages.append((urllib.parse.unquote(u),body.decode('utf-8','replace')))
     else:
         ap.error('pass --urls or --html-dir')
-    exempt=load_exempt()
-    fails=[]; stale=[]
+    exempt=load_exempt(); fails=[]; stale=[]
     for name,page in pages:
         probs=check(page,a.also_latin_check)
         if probs:
@@ -147,14 +185,15 @@ def main():
         elif name in exempt:
             stale.append(name)
     for name,why in exempt.items():
-        if not why: print('EXEMPT-WITHOUT-REASON',name); fails.append((name,['exempt entry has no reason']))
+        if not why:
+            print('EXEMPT-WITHOUT-REASON',name); fails.append((name,['exempt entry has no reason']))
     if stale:
-        print('EXEMPT-NOW-CLEAN (take these lines out of %s): %s'%(EXEMPT_FILE,sorted(stale)))
-    print('checked %d pages, %d failed'%(len(pages),len(fails)))
+        print('EXEMPT-NOW-CLEAN (take these lines out of exempt.txt): %s'%sorted(stale))
+    print('checked %d pages, %d failed%s'%(len(pages),len(fails),'' if not unreadable else ', %d unreadable'%unreadable))
     for name,probs in fails:
         print('FAIL',name)
         for p in probs: print('     ',p)
-    return 1 if fails else 0
+    return 1 if (fails or unreadable) else 0
 
 if __name__=='__main__':
     sys.exit(main())
