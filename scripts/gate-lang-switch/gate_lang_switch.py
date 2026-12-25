@@ -33,6 +33,8 @@ def latin_notes(page):
     if not body: return []
     b=body.group(0)
     b=SCRIPT_RE.sub(' ',b); b=STYLE_RE.sub(' ',b)
+    # a link to another language's page may carry that language's own words as its label
+    b=re.sub(r'<a\b[^>]*href="/(?:en|tr)[^"]*"[^>]*>.*?</a>',' ',b,flags=re.S|re.I)
     out=[]
     for m in re.finditer(r'>([^<>]+)<',b):
         t=html.unescape(m.group(1)).strip()
@@ -44,16 +46,30 @@ def latin_notes(page):
         out.append(t[:90])
     return out
 
+SITE_ROOT_SWITCH={'/','/en/','/tr/','/ar/','/en','/tr','/ar'}
+
+def site_level_switcher(page):
+    """True when every switcher link points at a language home, not at a twin of this page.
+
+    Some Arabic pages (7-days, library, listen, the 30 pages listed on 2026-12-25) have no
+    translated twin: their switcher sends the reader to /en/ or /tr/, the other language's home.
+    Such a page declares no hreflang cluster, and demanding one would either fail every deploy or
+    push a lie into the markup (an hreflang pointing at a different page). So the cluster check
+    applies only where the switcher names a real alternate.
+    """
+    hrefs=re.findall(r'class="lang-switch"[^>]*href="([^"]+)"',page)
+    return bool(hrefs) and all(h.split('?')[0] in SITE_ROOT_SWITCH for h in hrefs)
+
 def check(page,also_latin):
     own,hl,sw=parse(page)
     want=hl-{'x-default'}
     if own: want=want-{own}
     problems=[]
     if own is None: problems.append('no <html lang>')
-    if sw!=want:
+    if sw!=want and not site_level_switcher(page):
         missing=sorted(want-sw); extra=sorted(sw-want)
         problems.append('switcher %s != expected %s (missing %s, extra %s)'%(sorted(sw),sorted(want),missing,extra))
-    if also_latin:
+    if also_latin and own=='ar':   # the Latin check is for Arabic pages; a Turkish or English page is Latin by nature
         bad=latin_notes(page)
         if bad: problems.append('latin-only text in body: %s'%bad[:3])
     return problems
@@ -81,6 +97,20 @@ def self_test(fixtures):
     print('self-test: %d/%d expected outcomes'%(n-bad,n))
     return 1 if bad else 0
 
+EXEMPT_FILE=os.path.join(os.path.dirname(os.path.abspath(__file__)),'exempt.txt')
+
+def load_exempt():
+    """path -> reason. An exemption is a page that fails the rule for a known content reason,
+    written down; it is not a way to keep a page quiet."""
+    out={}
+    if not os.path.exists(EXEMPT_FILE): return out
+    for raw in open(EXEMPT_FILE,encoding='utf-8'):
+        line=raw.strip()
+        if not line or line.startswith('#'): continue
+        parts=line.split('\t')
+        out[parts[0].strip()]=parts[1].strip() if len(parts)>1 else ''
+    return out
+
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--urls'); ap.add_argument('--html-dir'); ap.add_argument('--also-latin-check',action='store_true')
@@ -91,9 +121,12 @@ def main():
     pages=[]
     if a.html_dir:
         for root,_,files in os.walk(a.html_dir):
+            if os.path.join('scripts','gate-lang-switch') in root: continue   # the gate's own fixtures
             for f in files:
                 if f.endswith('.html'):
-                    p=os.path.join(root,f); pages.append((os.path.relpath(p,a.html_dir),open(p,encoding='utf-8').read()))
+                    p=os.path.join(root,f); body=open(p,encoding='utf-8',errors='ignore').read()
+                    if '<html' not in body.lower(): continue   # a fragment or a template, not a page
+                    pages.append((os.path.relpath(p,a.html_dir),body))
     elif a.urls:
         for u in [l.strip() for l in open(a.urls,encoding='utf-8') if l.strip()]:
             sep='&' if '?' in u else '?'
@@ -101,10 +134,19 @@ def main():
             pages.append((urllib.parse.unquote(u),body.decode('utf-8','replace')))
     else:
         ap.error('pass --urls or --html-dir')
-    fails=[]
+    exempt=load_exempt()
+    fails=[]; stale=[]
     for name,page in pages:
         probs=check(page,a.also_latin_check)
-        if probs: fails.append((name,probs))
+        if probs:
+            if name in exempt: continue
+            fails.append((name,probs))
+        elif name in exempt:
+            stale.append(name)
+    for name,why in exempt.items():
+        if not why: print('EXEMPT-WITHOUT-REASON',name); fails.append((name,['exempt entry has no reason']))
+    if stale:
+        print('EXEMPT-NOW-CLEAN (take these lines out of %s): %s'%(EXEMPT_FILE,sorted(stale)))
     print('checked %d pages, %d failed'%(len(pages),len(fails)))
     for name,probs in fails:
         print('FAIL',name)
