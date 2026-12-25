@@ -171,3 +171,5 @@
 
 # NFC -> NFD test: one path, one line, nothing else in this deploy
 /hotel-reception /%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%AF%D9%82 301
+/%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%AF%D9%82 /%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D8%AF%D9%82 301
+/tr/turizm-icin-rusca-reception /tr/hotel-reception 301
