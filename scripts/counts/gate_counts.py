@@ -21,6 +21,11 @@ def to_int(s):
     return int(''.join(str(AR.index(c)) if c in AR else c for c in s))
 
 
+def norm(s):
+    """كل الأرقام لاتيني — عشان الفحص يشتغل سواء الصفحة بتكتب عربي-هندي أو لاتيني."""
+    return ''.join(str(AR.index(c)) if c in AR else c for c in s)
+
+
 def rd(dist, url_path):
     """url_path = /foo أو /عبارات/ -> ملف في dist"""
     rel = urllib.parse.unquote(url_path).strip('/')
@@ -56,24 +61,26 @@ def main(dist, cfg):
     home = rd(dist, '/')
     if home is None:
         print('FAIL: مفيش index.html في dist'); return 1
+    H = norm(home)
     home_need = [(V['phrase_audio'], 'عبارة مسموعة في %d قسم' % V['sections']),
                  (V['site_pages'], 'صفحة على الموقع'),
                  (V['phrase_pages'], 'صفحة عبارة'),
                  (V['word_pages'], 'كلمة بنطقها'),
                  (V['training_phrases'], 'عبارة في %d تدريب' % V['trainings'])]
     for n, label in home_need:
-        num = ''.join(AR[int(c)] if c.isdigit() else c for c in str(n))
-        got = home.count(num)
+        num = str(n)
+        got = H.count(num)
         if not got:
             print('FAIL: الرئيسية — «%s» (%s) مش موجود عليها' % (label, num)); return 1
         claims.append((label, num, got))
     idx = rd(dist, '/عبارات/')
     if idx is None:
         print('FAIL: مفيش /عبارات/ في dist'); return 1
-    pnum = ''.join(AR[int(c)] if c.isdigit() else c for c in str(V['phrase_pages']))
-    if not idx.count(pnum):
+    IDX = norm(idx)
+    pnum = str(V['phrase_pages'])
+    if not IDX.count(pnum):
         print('FAIL: /عبارات/ — عدد الصفحات %s مش موجود عليها' % pnum); return 1
-    claims.append(('عدد الصفحات', pnum, idx.count(pnum)))
+    claims.append(('عدد الصفحات', pnum, IDX.count(pnum)))
     list_n = {name: int(n) for name, n in re.findall(r'>([^<]+) \((\d+)\)<', idx)}
     blk = [to_int(m) for m in re.findall(r'([٠-٩0-9]+) عبارة ·(?= <a href="[^"]*">صفحة القسم الكاملة)', idx)]
     links = [urllib.parse.unquote(x) for x in re.findall(r'href="(/[^"]+)"[^>]*>صفحة القسم الكاملة', idx)]
@@ -99,8 +106,8 @@ def main(dist, cfg):
         page = rd(dist, path)
         if page is None:
             print('FAIL: صفحة مش موجودة: %s' % path); return 1
-        num = ''.join(AR[int(c)] if c.isdigit() else c for c in str(V[key]))
-        if num not in page:
+        num = str(V[key])
+        if num not in norm(page):
             print('FAIL: %s — المتوقع %s (%s) مش موجود على الصفحة' % (path, num, key)); return 1
     print('gate_counts: %d رقم هيكلي زي counts.json · %d قسم هيروهم = بطاقاتهم · %d ادعاء نصي مطابق'
           % (len(V) - 1, len(cards), len(claims) + 1))
