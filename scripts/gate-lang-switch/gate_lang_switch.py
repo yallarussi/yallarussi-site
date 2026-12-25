@@ -97,6 +97,9 @@ def self_test(fixtures):
     print('self-test: %d/%d expected outcomes'%(n-bad,n))
     return 1 if bad else 0
 
+# The exemption list is the gate's own weak spot: a list that grows is a gate going quiet.
+# Rule (2026-12-25): one entry, each with a written reason and a date; at three entries the gate
+# stops being a gate, so growing it is a decision for the person who owns the work, not a local fix.
 EXEMPT_FILE=os.path.join(os.path.dirname(os.path.abspath(__file__)),'exempt.txt')
 
 def load_exempt():
