@@ -178,6 +178,8 @@ def main():
     ap.add_argument('--urls'); ap.add_argument('--html-dir'); ap.add_argument('--also-latin-check',action='store_true')
     ap.add_argument('--self-test',action='store_true'); ap.add_argument('--fixtures',default='fixtures')
     ap.add_argument('--notes')
+    ap.add_argument('--reciprocal-baseline',default='',help='known non-reciprocal pairs, one per line: page :: message. May only shrink.')
+    ap.add_argument('--changed-files',default='',help='pages changed in this deploy (repo paths). Those must be clean, baseline or not.')
     a=ap.parse_args()
     if a.self_test:
         return self_test(a.fixtures)
@@ -206,13 +208,69 @@ def main():
     else:
         ap.error('pass --urls or --html-dir')
     exempt=load_exempt(); fails=[]; stale=[]
+    # og:title must never be another page's <title>: the share card would show a different headline.
+    def _t(page):
+        m=re.search(r'<title>(.*?)</title>',page,re.S)
+        return html.unescape(m.group(1)).strip() if m else None
+    def _og(page):
+        m=re.search(r'<meta property="og:title" content="([^"]*)"',page)
+        return html.unescape(m.group(1)).strip() if m else None
+    own_titles={}
+    for name,page in pages:
+        t=_t(page)
+        if t: own_titles.setdefault(t,set()).add(name)
+    # hreflang reciprocity: a page that declares a twin must be declared back by that twin.
+    def _canon(page):
+        m=re.search(r'rel="canonical"[^>]+href="([^"]+)"',page)
+        return urllib.parse.unquote(m.group(1)).rstrip('/') if m else None
+    def _hl(page):
+        return {k:urllib.parse.unquote(v).rstrip('/') for k,v in re.findall(r'hreflang="([^"]+)"[^>]*href="([^"]+)"',page)}
+    by_canon={}
+    for name,page in pages:
+        c=_canon(page)
+        if c: by_canon.setdefault(c,[]).append((name,_hl(page),page))
+    # The reciprocal rule covers 300+ declarations that predate it. Those are written down in a
+    # baseline that may only shrink; a page that changed in this deploy must be clean regardless,
+    # so the rule lands on new work from today and no deploy is blocked by old debt.
+    baseline=set()
+    if a.reciprocal_baseline and os.path.exists(a.reciprocal_baseline):
+        for line in open(a.reciprocal_baseline,encoding='utf-8'):
+            line=line.strip()
+            if line and not line.startswith('#'): baseline.add(line)
+    changed=set()
+    if a.changed_files and os.path.exists(a.changed_files):
+        for line in open(a.changed_files,encoding='utf-8'):
+            line=line.strip()
+            if line: changed.add(line)
+    known=0; new=0
     for name,page in pages:
         probs=check(page,a.also_latin_check)
+        own_c=_canon(page); hl=_hl(page)
+        if own_c and hl:
+            for lang,target in hl.items():
+                if lang=='x-default' or target==own_c: continue
+                for tname,thl,tpage in by_canon.get(target,[]):
+                    if not any(v.rstrip('/')==own_c for k,v in thl.items() if k!='x-default'):
+                        probs.append('hreflang not reciprocal: we declare %s=%s but %s does not declare us back'%(lang,target,tname))
+        og=_og(page)
+        if og and og in own_titles and name not in own_titles[og]:
+            probs.append("og:title is another page's title: %r (that title belongs to %s)"%(og[:60],sorted(own_titles[og])[0]))
         if probs:
+            kept=[]
+            for p_ in probs:
+                if (name+' :: '+p_) in baseline and name not in changed:
+                    known+=1
+                else:
+                    kept.append(p_)
+            probs=kept
+            if not probs:
+                continue
+            new+=len(probs)
             if name in exempt: continue
             fails.append((name,probs))
         elif name in exempt:
             stale.append(name)
+    print('reciprocity/og: known in baseline %d · new %d (pages changed in this deploy: %d)'%(known,new,len(changed)))
     for name,why in exempt.items():
         if not why:
             print('EXEMPT-WITHOUT-REASON',name); fails.append((name,['exempt entry has no reason']))
