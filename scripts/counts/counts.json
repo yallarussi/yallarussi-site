@@ -2,13 +2,13 @@
  "site_pages": {
   "value": 3137,
   "label": "صفحة على الموقع",
-  "source": "sitemap.xml / الصفحات المبنية",
+  "source": "عدد <loc> في sitemap.xml",
   "ar": "٣١٣٧"
  },
  "phrase_pages": {
   "value": 732,
   "label": "صفحة عبارة ليها صفحتها",
-  "source": "روابط /عبارات/* في الـsitemap",
+  "source": "روابط /عبارات/*",
   "ar": "٧٣٢"
  },
  "phrase_cards": {
@@ -17,15 +17,21 @@
   "source": "بطاقات الصفحات الـ16",
   "ar": "٨٩٣"
  },
+ "phrase_with_page": {
+  "value": 732,
+  "label": "عبارة ليها صفحة",
+  "source": "breadcrumb في صفحات العبارات",
+  "ar": "٧٣٢"
+ },
  "phrase_audio": {
   "value": 893,
   "label": "عبارة ليها ملف صوت موجود",
-  "source": "data-audio في البطاقات (مجلد الصوت مش موجود في مجلد البناء)",
+  "source": "data-audio في البطاقات (مجلد audio/ مش موجود في مجلد البناء، فالملفات مش متفحوصة هنا)",
   "ar": "٨٩٣"
  },
  "phrase_unique": {
   "value": 827,
-  "label": "عبارة مختلفة في مكتبة الأقسام",
+  "label": "عبارة مختلفة في المكتبة",
   "source": "نصوص العبارات بعد إزالة التكرار",
   "ar": "٨٢٧"
  },
@@ -50,13 +56,13 @@
  "letter_pages": {
   "value": 33,
   "label": "صفحة حرف",
-  "source": "روابط /الحروف-والأصوات-بالروسي/*",
+  "source": "روابط الحروف",
   "ar": "٣٣"
  },
  "trainings": {
   "value": 28,
   "label": "تدريب في المكتبة",
-  "source": "صفوف صفحة /library",
+  "source": "صفوف /library",
   "ar": "٢٨"
  },
  "training_phrases": {
@@ -86,73 +92,148 @@
  "path_lessons": {
   "value": 10,
   "label": "درس في مسار الدروس",
-  "source": "بلوكات الدروس في /دروس-الروسي",
+  "source": "بلوكات /دروس-الروسي",
   "ar": "١٠"
  },
  "sections_detail": [
   {
    "name": "الاستقبال في الفنادق",
-   "cards": 59
+   "url": "https://yallarussi.com/الروسية-للاستقبال-في-الفنادق",
+   "cards": 59,
+   "with_page": 56,
+   "unit": "عبارة"
   },
   {
    "name": "النوادل في شرم الشيخ",
-   "cards": 58
+   "url": "https://yallarussi.com/الروسية-للنوادل-في-شرم-الشيخ",
+   "cards": 58,
+   "with_page": 50,
+   "unit": "عبارة"
   },
   {
    "name": "أخذ الطلب",
-   "cards": 50
+   "url": "https://yallarussi.com/الروسية-لأخذ-الطلب",
+   "cards": 50,
+   "with_page": 50,
+   "unit": "عبارة"
   },
   {
    "name": "المطار والجوازات",
-   "cards": 53
+   "url": "https://yallarussi.com/الروسية-في-المطار-والجوازات",
+   "cards": 53,
+   "with_page": 50,
+   "unit": "عبارة"
   },
   {
    "name": "السكن والإيجار",
-   "cards": 67
+   "url": "https://yallarussi.com/الروسية-للسكن-والإيجار",
+   "cards": 67,
+   "with_page": 49,
+   "unit": "عبارة"
   },
   {
    "name": "البنك والفلوس",
-   "cards": 64
+   "url": "https://yallarussi.com/الروسية-للبنك-والفلوس",
+   "cards": 64,
+   "with_page": 48,
+   "unit": "عبارة"
   },
   {
    "name": "مقابلة الشغل",
-   "cards": 55
+   "url": "https://yallarussi.com/الروسية-لمقابلة-الشغل",
+   "cards": 55,
+   "with_page": 48,
+   "unit": "عبارة"
   },
   {
    "name": "التعارف والمجاملات",
-   "cards": 50
+   "url": "https://yallarussi.com/الروسية-للتعارف-والمجاملات",
+   "cards": 50,
+   "with_page": 46,
+   "unit": "عبارة"
   },
   {
    "name": "المطعم كزبون",
-   "cards": 51
+   "url": "https://yallarussi.com/الروسية-في-المطعم-كزبون",
+   "cards": 51,
+   "with_page": 46,
+   "unit": "عبارة"
   },
   {
    "name": "الطوارئ والشرطة",
-   "cards": 72
+   "url": "https://yallarussi.com/الروسية-للطوارئ-والشرطة",
+   "cards": 72,
+   "with_page": 44,
+   "unit": "عبارة"
   },
   {
    "name": "الأرقام والأسعار",
-   "cards": 45
+   "url": "https://yallarussi.com/الأرقام-والأسعار-بالروسي",
+   "cards": 45,
+   "with_page": 43,
+   "unit": "عنصر"
   },
   {
    "name": "الموبايل والإنترنت",
-   "cards": 52
+   "url": "https://yallarussi.com/الروسية-للموبايل-والإنترنت",
+   "cards": 52,
+   "with_page": 43,
+   "unit": "عبارة"
   },
   {
    "name": "الطبيب والصيدلية",
-   "cards": 65
+   "url": "https://yallarussi.com/الروسية-للطبيب-والصيدلية",
+   "cards": 65,
+   "with_page": 42,
+   "unit": "عبارة"
   },
   {
    "name": "التاكسي والمواصلات",
-   "cards": 62
+   "url": "https://yallarussi.com/الروسية-للتاكسي-والمواصلات",
+   "cards": 62,
+   "with_page": 42,
+   "unit": "عبارة"
   },
   {
    "name": "التسوق",
-   "cards": 50
+   "url": "https://yallarussi.com/الروسية-للتسوق",
+   "cards": 50,
+   "with_page": 40,
+   "unit": "عبارة"
   },
   {
    "name": "قواعد الروسي",
-   "cards": 40
+   "url": "https://yallarussi.com/قواعد-الروسي-الأساسية",
+   "cards": 40,
+   "with_page": 35,
+   "unit": "مثال"
+  }
+ ],
+ "extra_cards": [
+  {
+   "url": "https://yallarussi.com/الروسية-في-الجامعة",
+   "value": 37,
+   "source": "عناصر العبارات في الصفحة نفسها (phrase/ph)"
+  },
+  {
+   "url": "https://yallarussi.com/الروسية-للفيزا-والوصول",
+   "value": 24,
+   "source": "عناصر العبارات في الصفحة نفسها (phrase/ph)"
+  },
+  {
+   "url": "https://yallarussi.com/الروسية-لما-تحصل-مشكلة",
+   "value": 20,
+   "source": "عناصر العبارات في الصفحة نفسها (phrase/ph)"
+  },
+  {
+   "url": "https://yallarussi.com/الروسية-في-التليفون",
+   "value": 22,
+   "source": "عناصر العبارات في الصفحة نفسها (phrase/ph)"
+  },
+  {
+   "url": "https://yallarussi.com/الروسية-في-التليفون",
+   "value": 22,
+   "source": "عناصر العبارات في الصفحة نفسها (phrase/ph)"
   }
  ]
 }

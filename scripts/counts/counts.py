@@ -1,110 +1,117 @@
 #!/usr/bin/env python3
-"""counts.py — يحسب كل رقم بيتقال على الموقع من الصفحات نفسها.
-مفيش رقم مكتوب بالإيد: كل رقم هنا ناتج عدّ.
-الاستخدام: python3 counts.py <مجلد الصفحات المبنية> > counts.json
+"""counts.py — كل رقم في الموقع بيتحسب من البيانات. مفيش رقم مكتوب بالإيد.
+الاستخدام: python3 counts.py <مجلد الصفحات المبنية> [sitemap.xml] > counts.json
 """
 import re,sys,json,os,urllib.parse
 AR='٠١٢٣٤٥٦٧٨٩'
-def ar(n):  # 1234 -> ١٢٣٤
-    return ''.join(AR[int(c)] if c.isdigit() else c for c in str(n))
-def to_int(s): return int(''.join(str(AR.index(c)) if c in AR else c for c in s))
-def text(p):
-    b=re.sub(r'(?is)<(script|style|svg)[^>]*>.*?</\1>',' ',p)
-    return re.sub(r'\s+',' ',re.sub(r'(?s)<[^>]+>',' ',b))
-def ru(p): return [re.sub(r'<[^>]+>','',x).strip() for x in re.findall(r'(?s)<p class="phrase__ru"[^>]*>(.*?)</p>',p)]
-
-def main(d):
+def ar(n): return ''.join(AR[int(c)] if c.isdigit() else c for c in str(n))
+def load_site(d):
     pages={}
-    for root,_,files in os.walk(d):
-        for f in files:
+    for root,_,fs in os.walk(d):
+        for f in fs:
             if not f.endswith('.html'): continue
             p=os.path.join(root,f)
             s=open(p,encoding='utf-8',errors='replace').read()
             m=re.search(r'<link rel="canonical" href="([^"]+)"',s)
             if m: pages[urllib.parse.unquote(m.group(1))]=s
-    urls=sorted(pages)
-    def has(u): return u in pages
-    # 1) صفحات الموقع: من الـsitemap لو موجود، وإلا عدد الصفحات المبنية
-    sm=os.path.join(d,'..','sitemap.xml')
-    if not os.path.exists(sm): sm=os.path.join(d,'sitemap.xml')
-    site_pages=len(urls); ssrc='الصفحات المبنية اللي ليها canonical'
-    if os.path.exists(sm):
-        smx=open(sm,encoding='utf-8',errors='replace').read()
-        n=len(re.findall(r'<loc>',smx))
-        if n: site_pages=n; ssrc='عدد <loc> في sitemap.xml'
-    # 2) مكتبة العبارات: الأقسام الـ16 وصفحاتها
-    idx=pages.get('https://yallarussi.com/عبارات/','')
-    sec_links=[]
+    return pages
+def main(d,sitemap=None):
+    pages=load_site(d); B='https://yallarussi.com'
+    # صفحات الموقع: <loc> من الـsitemap، ولو مش موجود نقول إننا عدّينا صفحات فيها canonical
+    if sitemap and os.path.exists(sitemap):
+        site_pages=len(re.findall(r'<loc>',open(sitemap,encoding='utf-8').read()))
+        site_src='عدد <loc> في sitemap.xml'
+    else:
+        site_pages=len(pages)
+        site_src='عدد الصفحات المبنية اللي فيها <link rel="canonical"> (الـsitemap مش موجود في مجلد البناء)'
+    # الأقسام الـ16 من صفحة الفهرس
+    idx=pages.get(B+'/عبارات/','')
+    secs=[]
     for i in range(1,17):
         part=idx.split(f'<section class="section" id="s{i}">')
         if len(part)<2: continue
         b=part[1].split('<section class="section"')[0]
         fl=re.search(r'href="(/[^"]+)"[^>]*>صفحة القسم الكاملة',b)
         nm=re.search(r'<h2>([^<]+)</h2>',b)
-        if fl: sec_links.append((nm.group(1).strip() if nm else '', 'https://yallarussi.com'+urllib.parse.unquote(fl.group(1))))
-    secs=[]
-    for name,u in sec_links:
-        p=pages.get(u)
-        if not p: continue
-        secs.append({'name':name,'url':u,'cards':p.count('class="phrase"')})
-    lib=[t for _,u in sec_links for t in ru(pages.get(u,''))]
-    lib_unique=set(lib)
-    # 3) صفحات العبارات والكلمات والحروف
-    phrase_pages=[u for u in urls if '/عبارات/' in u and u!='https://yallarussi.com/عبارات/']
-    word_pages=[u for u in urls if '/نطق/' in u]
-    letter_pages=[u for u in urls if u.startswith('https://yallarussi.com/الحروف-والأصوات-بالروسي/')]
-    # 4) كلمات مختلفة في المكتبة
-    def toks(s): return re.findall(r'[а-я]+', s.lower().replace('ё','е'))
-    words=set(w for t in lib_unique for w in toks(t))
-    # 5) التدريبات: مجموع صفوف صفحة المكتبة نفسها
-    def rows(u,pat):
-        t=text(pages.get(u,''))
-        return [to_int(m.group(1)) for m in re.finditer(pat,t)]
-    tr_rows=rows('https://yallarussi.com/library',r'([٠-٩0-9]{1,4})\s*عبارة\s*·\s*دقيقتين\s*تدريب')
-    tr_rows_listen=rows('https://yallarussi.com/listen',r'([٠-٩0-9]{1,4})\s*عبارة\s*·\s*دقيقتين\s*تدريب')
-    # 6) الكورس: صفوف الجدول + مجموع العبارات + الدقايق (من data-audio مجموع الثواني)
-    course=pages.get('https://yallarussi.com/كورس-روسي','')
-    crows=re.findall(r'(?s)<tr>(.*?)</tr>',course)
-    body=[r for r in crows if 'phrase__' in r or re.search(r'[٠-٩0-9]+\s*عبارة',r) or re.search(r'\d+\s*عبارة',r)]
-    csum=sum(to_int(m.group(1)) for r in body for m in re.finditer(r'([٠-٩0-9]{1,3})\s*عبارة',r))
-    lessons=len(body)
-    # 7) العبارات اللي ليها صوت: بطاقة -> data-audio -> الملف موجود؟
-    audio_dir=os.path.join(d,'audio')
-    have_files=os.path.isdir(audio_dir)
-    audio_refs=[]; cards_with_audio=0
+        if not fl: continue
+        url=B+urllib.parse.unquote(fl.group(1))
+        p=pages.get(url,'')
+        secs.append({'name':nm.group(1).strip() if nm else '','url':url,'cards':p.count('class="phrase"')})
+    # عبارات ليها صفحة: من breadcrumb صفحات العبارات
+    phrase_pages=[u for u in pages if '/عبارات/' in u and u!=B+'/عبارات/']
+    from collections import Counter
+    withpage=Counter()
+    for u in phrase_pages:
+        m=re.search(r'عبارة واحدة\s*·\s*([^<]{2,40})<',pages[u])
+        if m: withpage[m.group(1).strip()]+=1
+    for s in secs: s['with_page']=withpage.get(s['name'],0)
+    # كروت الرئيسية اللي مش أقسام: بتتقاس من الصفحة اللي بتروح لها
+    home=pages.get(B+'/','')
+    extra=[]
+    for block in re.findall(r'(?s)<a class="(?:g)?card[^"]*"[^>]*>.*?</a>',home):
+        h=re.search(r'href="([^"]+)"',block)
+        if not h: continue
+        u=B+'/'+urllib.parse.unquote(h.group(1)).lstrip('/')
+        if u in [x['url'] for x in secs]: continue
+        if u==B+'/': continue
+        t=pages.get(u)
+        if t is None: continue
+        cnt=max(t.count('class="phrase"'),t.count('class="ph"'))
+        if cnt: extra.append({'url':u,'value':cnt,'source':'عناصر العبارات في الصفحة نفسها (phrase/ph)'})
     for s_ in secs:
         p=pages.get(s_['url'],'')
-        for c in re.findall(r'(?s)<li class="phrase".*?</li>',p):
+        mu=re.search(r'<ul class="meta-row">\s*<li>[٠-٩0-9]+ (عبارة|عنصر|مثال|جملة)',p)
+        s_['unit']=mu.group(1) if mu else 'عبارة'
+    # العبارات المسموعة
+    refs=[];cards_audio=0
+    for s in secs:
+        for c in re.findall(r'(?s)<li class="phrase".*?</li>',pages.get(s['url'],'')):
             a=re.search(r'data-audio="([^"]+)"',c)
-            if a:
-                cards_with_audio+=1; audio_refs.append(a.group(1).lstrip('/'))
-    if have_files:
-        phrase_audio=sum(1 for r in audio_refs if os.path.exists(os.path.join(d,r)))
-        asrc='ملفات /audio على الديسك'
+            if a: cards_audio+=1; refs.append(a.group(1).lstrip('/'))
+    adir=os.path.join(d,'audio')
+    if os.path.isdir(adir):
+        phrase_audio=sum(1 for r in refs if os.path.exists(os.path.join(d,r)))
+        asrc='وجود ملف الصوت على الديسك لكل بطاقة فيها data-audio'
     else:
-        phrase_audio=cards_with_audio
-        asrc='data-audio في البطاقات (مجلد الصوت مش موجود في مجلد البناء)'
-    secs_total=sum(s['cards'] for s in secs)
+        phrase_audio=cards_audio
+        asrc='data-audio في البطاقات (مجلد audio/ مش موجود في مجلد البناء، فالملفات مش متفحوصة هنا)'
+    # كلمات مختلفة
+    lib=[t for s in secs for t in re.findall(r'(?s)<p class="phrase__ru"[^>]*>(.*?)</p>',pages.get(s['url'],''))]
+    lib=[re.sub(r'<[^>]+>','',t).strip() for t in lib]
+    words={w for t in set(lib) for w in re.findall(r'[а-я]+',t.lower().replace('ё','е'))}
+    # صفوف التدريب
+    def rows(u):
+        t=re.sub(r'\s+',' ',re.sub(r'(?s)<[^>]+>',' ',pages.get(u,'')))
+        return [int(''.join(str(AR.index(c)) if c in AR else c for c in m.group(1)))
+                for m in re.finditer(r'([٠-٩0-9]{1,4})\s*عبارة\s*·\s*دقيقتين\s*تدريب',t)]
+    tr=rows(B+'/library'); trl=rows(B+'/listen')
+    course=pages.get(B+'/كورس-روسي','')
+    body=[r for r in re.findall(r'(?s)<tr>(.*?)</tr>',course) if re.search(r'[٠-٩0-9]{1,3}\s*عبارة',r)]
+    cphr=sum(int(''.join(str(AR.index(c)) if c in AR else c for c in m.group(1))) for r in body for m in re.finditer(r'([٠-٩0-9]{1,3})\s*عبارة',r))
     out={
-      'site_pages':{'value':site_pages,'label':'صفحة على الموقع','source':ssrc},
-      'phrase_pages':{'value':len(phrase_pages),'label':'صفحة عبارة ليها صفحتها','source':'روابط /عبارات/* في الـsitemap'},
-      'phrase_cards':{'value':secs_total,'label':'عبارة في مكتبة الأقسام (بطاقات)','source':'بطاقات الصفحات الـ16'},
-      'phrase_audio':{'value':phrase_audio,'label':'عبارة ليها ملف صوت موجود','source':asrc},
-      'phrase_unique':{'value':len(lib_unique),'label':'عبارة مختلفة في مكتبة الأقسام','source':'نصوص العبارات بعد إزالة التكرار'},
-      'sections':{'value':len(secs),'label':'قسم في مكتبة العبارات','source':'صفحات الأقسام'},
-      'word_pages':{'value':len(word_pages),'label':'كلمة ليها صفحة نطق','source':'روابط /نطق/*'},
-      'words_unique':{'value':len(words),'label':'كلمة روسية مختلفة في المكتبة','source':'كلمات العبارات بعد إزالة التكرار'},
-      'letter_pages':{'value':len(letter_pages),'label':'صفحة حرف','source':'روابط /الحروف-والأصوات-بالروسي/*'},
-      'trainings':{'value':len(tr_rows),'label':'تدريب في المكتبة','source':'صفوف صفحة /library'},
-      'training_phrases':{'value':sum(tr_rows),'label':'عبارة في التدريبات','source':'مجموع صفوف /library'},
-      'training_phrases_listen':{'value':sum(tr_rows_listen),'label':'عبارة في تدريب السمع','source':'مجموع صفوف /listen'},
-      'course_lessons':{'value':lessons,'label':'درس في الكورس','source':'صفوف جدول /كورس-روسي'},
-      'course_phrases':{'value':csum,'label':'عبارة في الكورس','source':'مجموع صفوف جدول /كورس-روسي'},
-      'path_lessons':{'value':pages.get('https://yallarussi.com/دروس-الروسي','').count('class="lesson__n"'),'label':'درس في مسار الدروس','source':'بلوكات الدروس في /دروس-الروسي'},
-      'sections_detail':[{'name':s['name'],'cards':s['cards']} for s in secs],
+     'site_pages':{'value':site_pages,'label':'صفحة على الموقع','source':site_src},
+     'phrase_pages':{'value':len(phrase_pages),'label':'صفحة عبارة ليها صفحتها','source':'روابط /عبارات/*'},
+     'phrase_cards':{'value':sum(s['cards'] for s in secs),'label':'عبارة في مكتبة الأقسام (بطاقات)','source':'بطاقات الصفحات الـ16'},
+     'phrase_with_page':{'value':sum(s['with_page'] for s in secs),'label':'عبارة ليها صفحة','source':'breadcrumb في صفحات العبارات'},
+     'phrase_audio':{'value':phrase_audio,'label':'عبارة ليها ملف صوت موجود','source':asrc},
+     'phrase_unique':{'value':len(set(lib)),'label':'عبارة مختلفة في المكتبة','source':'نصوص العبارات بعد إزالة التكرار'},
+     'sections':{'value':len(secs),'label':'قسم في مكتبة العبارات','source':'صفحات الأقسام'},
+     'word_pages':{'value':len([u for u in pages if '/نطق/' in u]),'label':'كلمة ليها صفحة نطق','source':'روابط /نطق/*'},
+     'words_unique':{'value':len(words),'label':'كلمة روسية مختلفة في المكتبة','source':'كلمات العبارات بعد إزالة التكرار'},
+     'letter_pages':{'value':len([u for u in pages if u.startswith(B+'/الحروف-والأصوات-بالروسي/')]),'label':'صفحة حرف','source':'روابط الحروف'},
+     'trainings':{'value':len(tr),'label':'تدريب في المكتبة','source':'صفوف /library'},
+     'training_phrases':{'value':sum(tr),'label':'عبارة في التدريبات','source':'مجموع صفوف /library'},
+     'training_phrases_listen':{'value':sum(trl),'label':'عبارة في تدريب السمع','source':'مجموع صفوف /listen'},
+     'course_lessons':{'value':len(body),'label':'درس في الكورس','source':'صفوف جدول /كورس-روسي'},
+     'course_phrases':{'value':cphr,'label':'عبارة في الكورس','source':'مجموع صفوف جدول /كورس-روسي'},
+     'path_lessons':{'value':pages.get(B+'/دروس-الروسي','').count('class="lesson__n"'),'label':'درس في مسار الدروس','source':'بلوكات /دروس-الروسي'},
+     'sections_detail':secs,
+     'extra_cards':extra,
     }
+    zero=[k for k,v in out.items() if isinstance(v,dict) and v.get('value')==0]
+    if zero:
+        print('BUILD FAIL: أرقام محسوبة = صفر (المولّد مش لاقي البيانات): '+', '.join(zero),file=sys.stderr); sys.exit(2)
     for k,v in out.items():
         if isinstance(v,dict): v['ar']=ar(v['value'])
     print(json.dumps(out,ensure_ascii=False,indent=1))
-if __name__=='__main__':
-    main(sys.argv[1])
+if __name__=='__main__': main(*sys.argv[1:3])
