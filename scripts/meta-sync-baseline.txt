@@ -4,16 +4,6 @@
 # share text on pages about something else. Remove a line when its page is fixed; the gate
 # prints every baseline line that no longer mismatches.
 7-days.html
-7-days/day-1.html
-7-days/day-10.html
-7-days/day-2.html
-7-days/day-3.html
-7-days/day-4.html
-7-days/day-5.html
-7-days/day-6.html
-7-days/day-7.html
-7-days/day-8.html
-7-days/day-9.html
 en/about.html
 en/all-phrases.html
 en/alphabet.html
@@ -91,7 +81,6 @@ en/taking-orders.html
 en/waiters-sharm.html
 index.html
 library.html
-listen.html
 tr/hotel-reception.html
 tr/index.html
 tr/phrases/index.html
