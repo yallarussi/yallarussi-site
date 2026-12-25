@@ -1,0 +1,36 @@
+{
+ "step_name": "gate:lang-switch",
+ "runs_on": "built HTML (--html-dir), before deploy; never on live",
+ "blocks_deploy": true,
+ "self_test_per_run": {
+  "fixtures": 4,
+  "expected_outcomes": "4/4",
+  "meaning": "if the gate itself is broken, the build stops"
+ },
+ "run_1_clean_build": {
+  "dir": "dist/ (35 pages: 34 Arabic letter pages + housekeeping)",
+  "result": "checked 35 pages, 0 failed",
+  "exit": 0
+ },
+ "run_2_tampered_build": {
+  "injected": [
+   "Türkçe switcher link removed from /الحروف-والأصوات-بالروسي/be",
+   "one English note in /الروسي-للهاوس-كيبينج"
+  ],
+  "result": "checked 35 pages, 2 failed",
+  "exit": 1,
+  "messages": [
+   "FAIL الروسي-للهاوس-كيبينج.html :: latin-only text in body: ['Say when, not just that you will.']",
+   "FAIL الحروف-والأصوات-بالروسي/be.html :: switcher ['en'] != expected ['en','tr'] (missing ['tr'], extra [])"
+  ]
+ },
+ "run_3_restored": {
+  "result": "checked 35 pages, 0 failed",
+  "exit": 0
+ },
+ "notes_recorded": {
+  "file": "notes.json",
+  "notes": 10,
+  "with_english_before": 3
+ }
+}

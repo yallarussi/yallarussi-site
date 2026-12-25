@@ -1,0 +1,76 @@
+{
+ "route": "/الروسي-للهاوس-كيبينج",
+ "captured_from": "live page, 2026-12-25 07:33 Cairo",
+ "notes": [
+  {
+   "id": "hotel-reception-005",
+   "russian": "Одну минуту, пожалуйста.",
+   "note_text": "قولها وإنت بتدور في السيستم. السكوت الطويل بيلخبط الضيف أكتر من الانتظار نفسه.",
+   "note_html": "قولها وإنت بتدور في السيستم. السكوت الطويل بيلخبط الضيف أكتر من الانتظار نفسه.",
+   "english_before": null
+  },
+  {
+   "id": "hotel-reception-041",
+   "russian": "Я принесу вам полотенце.",
+   "note_text": "قول إمتى، مش بس إنك هتعمل. Через пятнадцать минут (بعد ربع ساعة) هي الجزء اللي الضيف بيفتكره، واللي بيخلي الطلب قابل للمتابعة.",
+   "note_html": "قول إمتى، مش بس إنك هتعمل. <span dir=\"ltr\" lang=\"ru\">Через пятнадцать минут</span> (بعد ربع ساعة) هي الجزء اللي الضيف بيفتكره، واللي بيخلي الطلب قابل للمتابعة.",
+   "english_before": "Say when, not just that you will. Через пятнадцать минут (in fifteen minutes) is the part the guest remembers, and the part that makes the request checkable."
+  },
+  {
+   "id": "hotel-reception-044",
+   "russian": "Извините за неудобства.",
+   "note_text": "جملة رسمية ومتوقعة في الفنادق. قولها وإنت بتتحرك تحل، مش وإنت واقف.",
+   "note_html": "جملة رسمية ومتوقعة في الفنادق. قولها وإنت بتتحرك تحل، مش وإنت واقف.",
+   "english_before": null
+  },
+  {
+   "id": "hotel-reception-045",
+   "russian": "Сейчас всё исправим.",
+   "note_text": "اقفلها بعدد دقايق، مش بكلمة «قريب». ولو مش هتتحل النهاردة، السطر اللي بعده هو تغيير أوضة: Могу поменять номер.",
+   "note_html": "اقفلها بعدد دقايق، مش بكلمة «قريب». ولو مش هتتحل النهاردة، السطر اللي بعده هو تغيير أوضة: <span dir=\"ltr\" lang=\"ru\">Могу поменять номер</span>.",
+   "english_before": "Follow it with a number of minutes, not with the word soon. If it cannot be fixed today, the next line is a room move: Могу поменять номер."
+  },
+  {
+   "id": "hotel-reception-046",
+   "russian": "Я отправлю техника.",
+   "note_text": "لو عارف إن المشكلة في العمارة كلها، قولها وقول الساعة اللي هترجع فيها. الضيف بيسامح على البويلر. اللي مش بيسامح عليه إنك تقوله الفني جاي ومحدش جاي.",
+   "note_html": "لو عارف إن المشكلة في العمارة كلها، قولها وقول الساعة اللي هترجع فيها. الضيف بيسامح على البويلر. اللي مش بيسامح عليه إنك تقوله الفني جاي ومحدش جاي.",
+   "english_before": "If you already know it is the whole building, say so and give the time it comes back. A guest forgives a boiler. A guest does not forgive being told a technician is coming when nobody is coming."
+  },
+  {
+   "id": "hotel-reception-047",
+   "russian": "Могу поменять номер.",
+   "note_text": "متقولش الجملة دي قبل ما تتأكد إن فيه أوضة فاضية فعلاً. الوعد اللي مش بيتنفذ بيزعل أكتر من المشكلة نفسها.",
+   "note_html": "متقولش الجملة دي قبل ما تتأكد إن فيه أوضة فاضية فعلاً. الوعد اللي مش بيتنفذ بيزعل أكتر من المشكلة نفسها.",
+   "english_before": null
+  },
+  {
+   "id": "hotel-reception-048",
+   "russian": "В номере не работает кондиционер.",
+   "note_text": "موجودة كمان في صفحة الاستقبال",
+   "note_html": "<a href=\"/الروسية-للاستقبال-في-الفنادق\">موجودة كمان في صفحة الاستقبال</a>",
+   "english_before": null
+  },
+  {
+   "id": "hotel-reception-049",
+   "russian": "В номере очень шумно.",
+   "note_text": "موجودة كمان في صفحة الاستقبال",
+   "note_html": "<a href=\"/الروسية-للاستقبال-في-الفنادق\">موجودة كمان في صفحة الاستقبال</a>",
+   "english_before": null
+  },
+  {
+   "id": "hotel-reception-050",
+   "russian": "Нет горячей воды.",
+   "note_text": "بعد «нет» الصفة والاسم بيتغيروا: горячая вода ← горячей воды.",
+   "note_html": "بعد «<span dir=\"ltr\" lang=\"ru\">нет</span>» الصفة والاسم بيتغيروا: <span dir=\"ltr\" lang=\"ru\">горячая вода</span> ← <span dir=\"ltr\" lang=\"ru\">горячей воды</span>.",
+   "english_before": null
+  },
+  {
+   "id": "hotel-reception-051",
+   "russian": "Это не работает.",
+   "note_text": "جملة قصيرة هتسمعها على كل حاجة: التكييف، التليفزيون، اللمبة، الكارت. اسأل بعدها «что именно?» يعني «إيه بالظبط؟»",
+   "note_html": "جملة قصيرة هتسمعها على كل حاجة: التكييف، التليفزيون، اللمبة، الكارت. اسأل بعدها <bdi dir=\"ltr\">«что именно?»</bdi> يعني «إيه بالظبط؟»",
+   "english_before": null
+  }
+ ]
+}

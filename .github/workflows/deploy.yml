@@ -137,6 +137,16 @@ jobs:
           done
           echo "files to upload: $(find dist -type f | wc -l)"
 
+      - name: gate:lang-switch
+        # The language switcher must equal the hreflang cluster minus x-default minus the
+        # page's own language, and an Arabic page must carry no Latin-only sentence. Runs on
+        # the built HTML before wrangler uploads it. continue-on-error stays false: a gate
+        # that warns is a gate nobody reads.
+        continue-on-error: false
+        run: |
+          BUILD_DIR=dist GATE_DIR=scripts/gate-lang-switch \
+            sh scripts/gate-lang-switch/gate-lang-switch.sh
+
       - name: Check the sitemaps the live site advertises
         # Runs after the deploy, so it checks what is actually served rather than
         # what was built: every sitemap robots.txt names answers 200 and carries at
