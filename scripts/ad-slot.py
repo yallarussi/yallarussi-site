@@ -4,10 +4,15 @@
 Banner and native here. The popunder is a separate unit with its own policy, and the policy is
 per site (decision of 26 December 2026):
 
-  - yallarussi.com  : popunder ALLOWED (abscloud.org/1/c9d05a596b7b972b32925b2c2a06d336).
-  - emtehanaty.com  : popunder BANNED until Adsterra ticket #171185606 closes with a written
-                      confirmation that the deceptive creative is blocked, or until two clean
-                      days of the yallarussi popunder with no deceptive creative seen by eye.
+  - yallarussi.com  : popunder REMOVED 26 Dec 2026, about an hour after it went live. It was not
+                      removed by a policy decision: a real browser session clicked the live page
+                      and the popunder opened bramble-finch.com/sienna.html, a page that pretends
+                      to be a Chrome extension install ("Stop Ads with Ad Block Ghost", "Add to
+                      Chrome") on a domain that is not chromewebstore.google.com. Deceptive
+                      creative proven by screenshot. That is the Safe Browsing path, so the unit
+                      stays off every site until Adsterra confirms in writing that it is blocked.
+  - emtehanaty.com  : popunder BANNED. Same deceptive creative, and a student looking for an
+                      exam date is the worst place for a fake Chrome notice.
                       A student looking for an exam date is the worst place for a fake Chrome
                       notice, and a Safe Browsing flag would take the whole January window down.
   - mintkash.com    : popunder BANNED (no popunder unit exists for it on the account).
