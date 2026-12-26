@@ -28,10 +28,7 @@ BASE = "https://yallarussi.com"
 UA = {"User-Agent": "yallarussi-sitemap-check/1.0"}
 
 # Sitemaps that are deliberately not advertised in robots.txt.
-UNLISTED = {
-    "sitemap-en.xml": "every URL in it is already listed in sitemap.xml; "
-                      "it exists for Search Console, which has it submitted",
-}
+UNLISTED = {}
 
 
 def get(url, timeout=30):

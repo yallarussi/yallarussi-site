@@ -51,8 +51,9 @@ Two checks, and they are not the same kind of thing.
   were built to stop.
 
 The unlisted list is the part of either check that can quietly undo it, so every
-entry carries its reason in the code. Today it holds one: `sitemap-en.xml`, whose
-URLs are all already in `sitemap.xml` and which exists for Search Console.
+entry carries its reason in the code. It is empty today: `sitemap-en.xml` was
+deleted on 26 Dec 2026 — every URL in it was already in `sitemap.xml`, so it was a
+second list of the same thing, and two lists drift apart.
 
 ## Cache
 

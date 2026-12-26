@@ -86,7 +86,7 @@ jobs:
           # unlisted; and every URL in every sitemap must map to a file in the tree.
           # The old check only read sitemap.xml, so a page that was never listed
           # passed it silently.
-          UNLISTED={'sitemap-en.xml':'a duplicate of sitemap.xml kept for Search Console'}
+          UNLISTED={}
           listed=re.findall(r'(?im)^\s*Sitemap:\s*(\S+)', open('robots.txt',encoding='utf-8').read())
           named={u.rsplit('/',1)[-1] for u in listed}
           present={os.path.basename(x) for x in glob.glob('sitemap*.xml')}
@@ -218,11 +218,11 @@ jobs:
 
       - name: English template gate (live)
         # العيب بيبان في الـHTML اللي بيتخدم، مش في الشجرة. الفحص بعد النشر على صفحات
-        # اللايف نفسها: ٤٠ رابط من sitemap-en (how-to-say + russian-letter).
+        # اللايف نفسها: ٤٠ رابط من sitemap.xml (how-to-say + russian-letter).
         run: |
           set -e
           BASE="https://yallarussi.com"
-          URLS=$(curl -sS "$BASE/sitemap-en.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' \
+          URLS=$(curl -sS "$BASE/sitemap.xml" | grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' \
                  | grep -E '/en/(how-to-say-|russian-letter-)' | shuf -n 40 --random-source=<(yes))
           # البوابة بتستنى الكاش: النشر بياخد ١٠–٣٠ ثانية قبل ما الـCDN يخدم الشجرة الجديدة،
           # وبوابة بتفشل على كاش بتعلّم الناس إنها تتجاهلها. ٣ محاولات بفاصل ٣٠ ثانية.
