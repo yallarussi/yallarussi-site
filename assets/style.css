@@ -593,6 +593,19 @@ body.has-dock { padding-bottom: calc(var(--tabbar-h) + 6.6rem); }
 .lang-switch:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 719px) { .lang-switch { font-size: .72rem; padding: .3rem .48rem; } }
 
+/* لينك لغة على صفحة مالهاش نسخة مترجَمة: نفس شكل المبدّل، بس من غير وعد بنسخة.
+   (مبدّل بـclass="lang-switch" معناها «فيه نسخة باللغة دي»، والبوابات بتفحص الوعد ده.) */
+.nav-lang {
+  flex: 0 0 auto;
+  display: inline-flex; align-items: center;
+  font-family: var(--font-dp); font-size: .8rem; font-weight: 700;
+  color: var(--gold); text-decoration: none;
+  padding: .34rem .6rem; border: 1px solid var(--line); border-radius: 999px;
+  white-space: nowrap; line-height: 1.2;
+}
+.nav-lang:hover { border-color: var(--line-2); background: var(--paper-2); }
+.nav-lang:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
 /* ---------- ملاحظة مؤقتة للمحتوى ---------- */
 .todo-note {
   display: inline-block;
