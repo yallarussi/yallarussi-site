@@ -1,8 +1,21 @@
 #!/usr/bin/env python3
 """Put a banner ad unit into the emtehanaty / yallarussi pages, check it is there, or take it out.
 
-Banner and native only. No popunder, ever: it risks the AdSense appeal and it breaks the rule
-that nothing sits between a reader and the drill.
+Banner and native here. The popunder is a separate unit with its own policy, and the policy is
+per site (decision of 26 December 2026):
+
+  - yallarussi.com  : popunder ALLOWED (abscloud.org/1/c9d05a596b7b972b32925b2c2a06d336).
+  - emtehanaty.com  : popunder BANNED until Adsterra ticket #171185606 closes with a written
+                      confirmation that the deceptive creative is blocked, or until two clean
+                      days of the yallarussi popunder with no deceptive creative seen by eye.
+                      A student looking for an exam date is the worst place for a fake Chrome
+                      notice, and a Safe Browsing flag would take the whole January window down.
+  - mintkash.com    : popunder BANNED (no popunder unit exists for it on the account).
+
+Why the old rule changed: the AdSense appeal is closed for good, and Basel decided that ads are
+an income source on every site, with no category blocking "whatever they are". The earlier
+"No popunder, ever" line here recorded the AdSense objection; that objection no longer applies.
+
 
     python3 scripts/ad-slot.py apply  <site-dir> --key <adsterra-key> [--insert-if-missing]
     python3 scripts/ad-slot.py check  <site-dir> [--key <adsterra-key>]   # exit 1 if a page lacks it
