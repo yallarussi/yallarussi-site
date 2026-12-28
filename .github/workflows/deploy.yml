@@ -37,6 +37,11 @@ jobs:
         # when the page and the data disagree.
         run: python3 scripts/phrase_count.py --check
 
+      - name: Rebuild the English sitemaps from sitemap.xml
+        # ٢٨ ديسمبر: sitemap-en.xml وsitemap-letters-en.xml كانوا مسجّلين في Search
+        # Console وبيرجعوا ٤٠٤. بيتولّدوا من sitemap.xml كل نشر.
+        run: python3 scripts/build_sitemaps.py
+
       - name: Every page names itself and is listed
         # A page whose canonical points at another page is dropped from the index,
         # and a page in no sitemap is never found. Both happened here on 2026-12-21:

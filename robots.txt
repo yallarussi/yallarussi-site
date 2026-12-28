@@ -8,3 +8,5 @@ Sitemap: https://yallarussi.com/sitemap-letters.xml
 Sitemap: https://yallarussi.com/sitemap-grammar.xml
 Sitemap: https://yallarussi.com/sitemap-numbers.xml
 Sitemap: https://yallarussi.com/sitemap-names.xml
+Sitemap: https://yallarussi.com/sitemap-en.xml
+Sitemap: https://yallarussi.com/sitemap-letters-en.xml
