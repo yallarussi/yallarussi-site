@@ -1,17 +1,5 @@
 # عناوين أطول من ٦٠ حرف والزيادة فيها هي العبارة نفسها أو الجزء الروسي.
 # بوابة scripts/gate_seo.py بتقبلهم بالاسم؛ أي عنوان تاني فوق ٦٠ بيفشّل النشر.
-/en/greetings.html
-/en/guest-says-late-checkout.html
-/en/guest-says-what-time-is-breakfast.html
-/en/how-to-say-do-you-have-any-allergies-to-anything-in-russian.html
-/en/how-to-say-how-many-nights-are-you-staying-in-russian.html
-/en/how-to-say-shall-i-bring-the-water-straight-away-in-russian.html
-/en/how-to-say-the-hot-food-will-be-fifteen-minutes-in-russian.html
-/en/how-to-say-unfortunately-we-don-t-have-this-dish-today-in-russian.html
-/en/job-interview.html
-/en/russian-for-complaints.html
-/en/taking-orders.html
-/en/waiters-sharm.html
 /tr/grammar.html
 /tr/greetings.html
 /tr/taking-orders.html
