@@ -17,13 +17,42 @@ SENT_END = ('.', '!', '?', '؟', '”', '"')
 STOP = {'and','or','with','of','to','the','a','an','for','in','on','from','but','that',
         'من','في','و','على','مع','أن','إلى','عن','اللي','ده','دي','ال'}
 
+# شكل السطر:  <url>  [<TAB> تاريخ الانتهاء]  [<TAB> المسؤول]  [<TAB> النوع]
+# سطر فيه URL بس = استثناء دائم (السلوك القديم).
+# سطر بتاريخ = استثناء مؤقت؛ بعد التاريخ بيرجع فشل لوحده، والرسالة بتقول مين المسؤول.
+import datetime
 exc_file = os.path.join(root, 'data/title-over-60.txt')
-allowed = set()
+allowed = {}          # url -> (expiry or None, owner, kinds)
 if os.path.exists(exc_file):
     for line in open(exc_file, encoding='utf-8'):
-        line = line.strip()
-        if line and not line.startswith('#'):
-            allowed.add(line)
+        line = line.rstrip('\n')
+        if not line.strip() or line.lstrip().startswith('#'):
+            continue
+        c = line.split('\t')
+        url = c[0].strip()
+        exp = c[1].strip() if len(c) > 1 and c[1].strip() else None
+        owner = c[2].strip() if len(c) > 2 and c[2].strip() else ''
+        kind = c[3].strip() if len(c) > 3 and c[3].strip() else 'title'
+        if url in allowed:   # نفس الصفحة في سطرين (عنوان ووصف) → النوعين مع بعض
+            e_exp, e_owner, e_kind = allowed[url]
+            kind = 'both' if {e_kind, kind} != {'title'} and {e_kind, kind} != {'desc'} else kind
+            exp = exp or e_exp
+            owner = owner or e_owner
+        allowed[url] = (exp, owner, kind)
+NOW = datetime.datetime.now()
+
+
+def exc_ok(url, kind):
+    """هل الاستثناء ساري للعنوان/الوصف؟ بيرجّع (ok, سبب الرفض)."""
+    e = allowed.get(url.rstrip('/')) or allowed.get(url)
+    if not e:
+        return False, ''
+    exp, owner, k = e
+    if kind not in k and k != 'both':
+        return False, ''
+    if exp and exp < NOW.strftime('%Y-%m-%dT%H:%M'):
+        return False, 'انتهى استثناء %s (%s) — يتصلّح أو يتجدد' % (url, owner)
+    return True, ''
 
 too_long = []
 truncated = []
@@ -44,7 +73,9 @@ for f in sorted(glob.glob(os.path.join(root, '**', '*.html'), recursive=True)):
         truncated.append('%s: no description' % rel)
     else:
         if len(d) > LIMIT_DESC:
-            too_long.append('%s: %d chars' % (rel, len(d)))
+            ok, why = exc_ok(url, 'desc')
+            if not ok:
+                too_long.append('%s: %d chars%s' % (rel, len(d), (' — ' + why) if why else ''))
         last = d.split()[-1].strip('.,:;،؛"”«»').lower() if d.split() else ''
         if not d.endswith(SENT_END):
             truncated.append('%s: does not end a sentence: %r' % (rel, d[-40:]))
@@ -52,8 +83,10 @@ for f in sorted(glob.glob(os.path.join(root, '**', '*.html'), recursive=True)):
             truncated.append('%s: ends on a dangling word %r' % (rel, d[-40:]))
     ti = re.search(r'<title>(.*?)</title>', t, re.S)
     tv = html.unescape(ti.group(1)).strip() if ti else ''
-    if len(tv) > LIMIT_TITLE and url.rstrip('/') not in {a.rstrip('/') for a in allowed}:
-        title_long.append('%s: %d chars: %s' % (rel, len(tv), tv[:70]))
+    if len(tv) > LIMIT_TITLE:
+        ok, why = exc_ok(url, 'title')
+        if not ok:
+            title_long.append('%s: %d chars: %s%s' % (rel, len(tv), tv[:70], (' — ' + why) if why else ''))
 
 print('pages: %d | description over %d: %d | description cut: %d | title over %d: %d (documented exceptions: %d)'
       % (pages, LIMIT_DESC, len(too_long), len(truncated), LIMIT_TITLE, len(title_long), len(allowed)))

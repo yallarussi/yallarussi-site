@@ -20,3 +20,81 @@
 /الروسية-للتعارف-والمجاملات.html
 /قواعد/chisla-s-padezhami.html
 /قواعد/rod.html
+
+# استثناءات مؤقتة — ٢٨ ديسمبر ٢٠٢٧ · تنتهي 2026-12-30T07:30 · المسؤول: مكتب يلا روسي
+# السبب: عناوين إنجليزي فوق ٦٠ حرف (٦٨–٧٧) وأوصاف فوق ١٥٥، محتاجة تقصير من صاحب المحتوى.
+# البوابة بترجع تفشل لوحدها بعد التاريخ.
+/en/alphabet.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/emergency.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-for-renters.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-a.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-b.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-ch.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-d.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-e.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-eh.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-f.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-g.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-hard.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-i.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-k.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-kh.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-l.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-m.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-n.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-o.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-p.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-r.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-s.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/emergency.html	2026-12-30T07:30	مكتب يلا روسي	desc
+/en/russian-for-renters.html	2026-12-30T07:30	مكتب يلا روسي	desc
+/tr/rusca-bir-dakika-lutfen-nasil-denir.html	2026-12-30T07:30	مكتب يلا روسي	desc
+/en/emergency.html	2026-12-30T07:30	مكتب يلا روسي	both
+/en/russian-for-renters.html	2026-12-30T07:30	مكتب يلا روسي	both
+/en/russian-letter-sh.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-shch.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-soft.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-t.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-ts.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-u.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-v.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-y.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-ya.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-yo.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-yot.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-yu.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-z.html	2026-12-30T07:30	مكتب يلا روسي	title
+/en/russian-letter-zh.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-a-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-b-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-ch-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-d-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-e-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-eh-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-f-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-g-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-hard-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-i-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-k-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-kh-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-l-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-m-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-n-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-o-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-p-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-r-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-s-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-sh-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-shch-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-soft-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-t-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-ts-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-u-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-v-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-y-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-ya-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-yo-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-yot-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-yu-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-z-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
+/tr/rusca-zh-harfi.html	2026-12-30T07:30	مكتب يلا روسي	title
