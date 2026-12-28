@@ -23,6 +23,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # لازم التاريخ الكامل: lastmod بيتحسب من آخر كوميت مسّ كل ملف.
+          # بكولون ضحل (افتراضي fetch-depth: 1) كل ملف بيطلع «آخر كوميت» = HEAD،
+          # فكل lastmod بيبقى النهاردة — نفس بصمة التوليد اللي بنصلحها.
+          fetch-depth: 0
 
       - name: Render the home page banner from its config
         # The personal message on the Arabic home page is driven by data/banner.json.
