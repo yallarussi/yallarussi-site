@@ -85,7 +85,11 @@ def pages(root):
             if not f.endswith('.html'):
                 continue
             rel = os.path.relpath(os.path.join(base, f), root).replace(os.sep, '/')
-            if any(rel == x or rel.startswith(x + '/') for x in EXCLUDE):
+            if any(rel == x or rel.startswith(x.split('.html')[0] + '/') for x in EXCLUDE):
+                continue
+            # صفحات مالهاش </main> (404 · أوفلاين): مفيش مكان للوحدة، ومش المفروض
+            # تاخدها. الاستثناء هنا في الكود عشان إعادة البناء ما ترجّعهاش.
+            if rel in ('404.html', 'en/404.html', 'tr/404.html', 'offline.html'):
                 continue
             if not carries_ad(rel):
                 continue
@@ -163,6 +167,11 @@ def check(root, key):
     total = with_loader = multi = 0
     missing = []
     for p in pages(root):
+        rel = os.path.relpath(p, root)
+        # نفس استثناءات `apply`: صفحات مالهاش </main> (404 · أوفلاين) وصفحات
+        # EXCLUDE (7-days) مش بتاخد وحدة إعلانية، فمش معقول البوابة تطلبها فيهم.
+        if rel in EXCLUDE or rel in ('404.html', 'en/404.html', 'tr/404.html', 'offline.html'):
+            continue
         total += 1
         s = open(p, encoding='utf-8', errors='replace').read()
         n = s.count(f'bauval.org/22/{key}')
@@ -196,7 +205,10 @@ if __name__ == '__main__':
                     help='comma separated path prefixes that must never carry an ad, '
                          'e.g. app/ for the drill path')
     a = ap.parse_args()
-    EXCLUDE[:] = [x.strip().rstrip('/') for x in a.exclude.split(',') if x.strip()]
+    # --exclude بيضيف على الاستثناءات المكتوبة، مش بيمسحها. كان بيمسحها، فتشغيل
+    # البوابة من غير --exclude كان بيطلب وحدة إعلانية على 7-days.html (اللي
+    # apply نفسه بيستثنيها) — بوابة بتفشل على حاجة الإعداد بيقول إنها مش مطلوبة.
+    EXCLUDE[:] = EXCLUDE + [x.strip().rstrip('/') for x in a.exclude.split(',') if x.strip()]
     if a.action == 'apply':
         apply(a.root, a.key, a.insert_if_missing)
     elif a.action == 'revert':
