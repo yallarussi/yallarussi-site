@@ -29,7 +29,7 @@ def parse(page):
     own=re.search(r'<html[^>]*\blang="([^"]+)"',page)
     hl=set(re.findall(r'hreflang="([^"]+)"',page))
     sw={}   # language -> href, so a link to another language's site root can be told from a twin link
-    for m in re.finditer(r'<a[^>]*class="lang-switch"[^>]*>',page):
+    for m in re.finditer(r'<a[^>]*(?:class="(?:lang-switch|nav-lang)"|href="/(?:en/|tr/)?")[^>]*>',page):
         a=m.group(0)
         l=re.search(r'\blang="([^"]+)"',a); h=re.search(r'\bhref="([^"]+)"',a)
         if l and h: sw[l.group(1)]=h.group(1)
