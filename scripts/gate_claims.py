@@ -13,11 +13,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 BAN = ['تسجيل حقيقي', 'تسجيلات حقيقية', 'بصوت مسجّل', 'بصوت مسجل', 'صوت حقيقي',
        'مسجّلة بصوت حقيقي', 'مسجلة بصوت حقيقي', 'تسجيل صوتي', 'تسجيلات صوتية',
-       'التسجيل نفسه', 'التسجيلات', 'مسجّلة بصوت', 'مسجلة بصوت', 'مسجّل بصوت', 'مسجل بصوت']
+       'التسجيل نفسه', 'التسجيلات', 'مسجّلة بصوت', 'مسجلة بصوت', 'مسجّل بصوت', 'مسجل بصوت', 'ومعاها تسجيل صوتي']
 
 
 def main():
-    pages = [p for p in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)]
+    pages = [p for p in glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)
+             if not os.path.relpath(p, ROOT).startswith('dist' + os.sep)]
     bad = []
     for p in pages:
         try:

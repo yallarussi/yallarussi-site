@@ -117,6 +117,12 @@ jobs:
           print('tree ok')
           PY
 
+      - name: No page claims the audio is a real recording
+        # ٢٨ ديسمبر: ٨٢١ صفحة كانت بتقول «تسجيل حقيقي»، و٧١١ صفحة تانية في وصف
+        # الميتا «ومعاها تسجيل صوتي». الصوت على الموقع مُصنّع (TTS). القايمة
+        # المعتمدة من المكتب (١٠ استبدالات) مطبّقة، وأي لفظ منها هنا = فشل بناء.
+        run: python3 scripts/gate_claims.py
+
       - name: Build the staging directory
         # A copy, never a move: the working tree stays exactly as committed.
         # The Pages uploader ignores .assetsignore (measured 2026-12-20: 5866 files
