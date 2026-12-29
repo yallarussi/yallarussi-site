@@ -8,6 +8,7 @@
 //
 // Only the exact project host redirects. Preview deployments (<hash>.rossi-lel-shoghl.pages.dev)
 // keep working: they are how a deploy is checked before it is promoted.
+import NATQ from './natq-map.json';
 const CANONICAL = 'https://yallarussi.com';
 const PROJECT_HOST = 'rossi-lel-shoghl.pages.dev';
 
@@ -16,5 +17,10 @@ export async function onRequest(context) {
   if (url.hostname === PROJECT_HOST) {
     return Response.redirect(CANONICAL + url.pathname + url.search, 301);
   }
+  // ٤٣٨ صفحة نطق اتشالت بقرار ٣٠ ديسمبر: كل واحدة بتتحوّل لصفحة الحرف اللي فيه كلمتها.
+  // التحويل في الكود مش في _redirects: الملف ده بيتوقف عن الشغل بعد ~١٠٣ سطر على Pages
+  // (مقيس على الدومين، مش من التوثيق)، فـ٤٣٨ سطر فيه كانوا هيتجاهلوا في صمت.
+  const natq = NATQ[url.pathname];
+  if (natq) return Response.redirect(natq, 301);
   return context.next();
 }
