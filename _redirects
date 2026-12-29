@@ -1,8 +1,9 @@
-# Cloudflare Pages stops applying this file after its first ~103 rules. Measured on
-# the live domain, not taken from the docs: the rule on line 108 answered 301 and the
-# one on line 109 answered 404, with every rule in between answering correctly.
-# Past that point a rule is silently ignored, which is worse than no rule: the next
-# person reads it and believes the URL is handled.
+# قِيس ٣٠ ديسمبر ٢٠٢٦: الملف كله شغال. الـ١٥٣ قاعدة كلهم بيردّوا ٣٠١ —
+# جرّبت ١ و٦٠ و١٠٣ و١٠٤ و١٣٠ و١٥٠ و١٥٣، كلهم ٣٠١. التعليق القديم اللي كان
+# بيقول «الملف بيتوقف بعد ~١٠٣ سطر» بقى غلط (الحد اتغيّر على Pages).
+# سايبه هنا للتاريخ: أي حد بيضيف قاعدة جديدة يعرف إن الملف مش بيتوقف.
+# ملاحظة: تحويلات النطق (٤٣٨) في functions/natq-map.json — مكانها هناك لأنها
+# بتتحسب من الكلمة الروسية، مش لأن الملف ليه حد.
 #
 # So this file stays small and holds only rules that matter to a visitor: the six
 # 404s that hide repository files, and the page aliases below. The retired audio
