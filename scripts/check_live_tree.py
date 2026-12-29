@@ -7,7 +7,7 @@
 
     python3 check_live_tree.py https://yallarussi.com dist [عدد الصفحات]
 """
-import sys, re, os, time, urllib.request, urllib.parse
+import sys, re, os, time, urllib.request, urllib.parse, urllib.error
 
 BASE = sys.argv[1].rstrip('/')
 DIST = sys.argv[2] if len(sys.argv) > 2 else 'dist'
@@ -17,6 +17,28 @@ UA = {'User-Agent': 'live-tree-check/1.0'}
 # سكربت البيكن اللي Cloudflare بيحقنه في الاستجابة (type=module + integrity) مش من
 # الموقع؛ سكربت الموقع نفسه (defer + token) جزء من الشجرة ومينفعش يتشال.
 CF = re.compile(r'<script[^>]*src="https://static\.cloudflareinsights\.com/beacon\.min\.js/[^"]*"[^>]*>\s*</script>\s*', re.S)
+
+
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
+_OPENER = urllib.request.build_opener(_NoRedirect)
+
+
+def get_status(url):
+    """(status, body) من غير متابعة التحويل.
+
+    ٣٠ ديسمبر: ٤٣٨ صفحة /نطق/ بقت ٣٠١ للميدلوير. urllib كان بيتبع التحويل ويقارن
+    صفحة الحرف بملف صفحة النطق، فالفحص كان بيفشل على تحويل شغال صح. التحويل مش
+    اختلاف بين اللايف والشجرة — التحويل هو الشجرة.
+    """
+    try:
+        with _OPENER.open(urllib.request.Request(url, headers=UA), timeout=30) as f:
+            return f.status, f.read().decode('utf-8', 'replace')
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode('utf-8', 'replace') if e.fp else ''
 
 
 def get(url):
@@ -41,7 +63,10 @@ sample = locs[::step][:N]
 bad, assets, missing_assets = [], set(), []
 for u in sample:
     path = urllib.parse.unquote(urllib.parse.urlparse(u).path)
-    live = CF.sub('', get(BASE + urllib.parse.quote(path, safe='/') + '?livecheck=1'))
+    status, body = get_status(BASE + urllib.parse.quote(path, safe='/') + '?livecheck=1')
+    if status in (301, 302, 307, 308):
+        continue          # صفحة اتحوّلت بقرار موثّق (natq-map / _redirects) — مش اختلاف
+    live = CF.sub('', body)
     f = local(path)
     if not os.path.exists(f):
         bad.append('%s: live page has no file in the tree' % path)
