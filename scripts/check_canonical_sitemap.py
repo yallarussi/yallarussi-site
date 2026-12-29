@@ -63,14 +63,6 @@ def main():
                 if len(parts) >= 2 and parts[1] != "/404.html":
                     redirected.add(urllib.parse.unquote(parts[0]))
 
-    # التحويلات اللي في الميدلوير مش في _redirects: الملف ده بيتوقف عن الشغل بعد ~١٠٣ سطر
-    # على Pages (مقيس على الدومين ٢٢ ديسمبر)، فـ٤٣٨ تحويل نطق مكانهم functions/natq-map.json
-    # والكود بيلاقيهم. البوابة لازم تقرا نفس المصدر، وإلا هتفشل على ٤٣٨ صفحة شغالة صح.
-    natq = os.path.join(root, "functions", "natq-map.json")
-    if os.path.isfile(natq):
-        for path in json.load(open(natq, encoding="utf-8")):
-            redirected.add(urllib.parse.unquote(path))
-
     bad_canon, missing = [], []
     for rel, html in pages.items():
         url = page_url(rel)
