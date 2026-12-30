@@ -1,7 +1,7 @@
 /* صف الكلمة في صفحة الحرف (٣٠ ديسمبر ٢٠٢٦): كلمة + لفظ + سماع + عبارة مترجمة.
    الصف بياخد عرض الشبكة كله، لأن العبارة محتاجة سطر كامل — والـcontent-visibility
    في .cards--links li بيحجز ٥٦px، فصف فيه ٣ سطور كان بيتداخل مع اللي بعده. */
-.cards--links li:has(> .wrow) { grid-column: 1 / -1; max-width: 520px; content-visibility: visible; contain-intrinsic-size: none; }
+.cards--links li:has(> .wrow) { grid-column: 1 / -1; max-width: 460px; content-visibility: visible; contain-intrinsic-size: none; }
 .cards--links .wrow {
   display: flex; align-items: flex-start; gap: .5rem .9rem; flex-wrap: wrap;
   padding: .75rem .9rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface);
