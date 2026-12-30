@@ -20,6 +20,10 @@ export async function onRequest(context) {
   // ٤٣٨ صفحة نطق اتشالت بقرار ٣٠ ديسمبر: كل واحدة بتتحوّل لصفحة الحرف اللي فيه كلمتها.
   // التحويل في الكود مش في _redirects: الملف ده بيتوقف عن الشغل بعد ~١٠٣ سطر على Pages
   // (مقيس على الدومين، مش من التوثيق)، فـ٤٣٨ سطر فيه كانوا هيتجاهلوا في صمت.
+  // /نطق نفسها كانت ٤٠٤: أي لينك قديم كان بيقع على صفحة ميتة.
+  if (url.pathname === '/نطق' || url.pathname === '/نطق/') {
+    return Response.redirect(CANONICAL + '/كل-الكلمات-الروسية/', 301);
+  }
   const natq = NATQ[url.pathname];
   if (natq) return Response.redirect(natq, 301);
   return context.next();
