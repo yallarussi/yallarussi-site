@@ -25,3 +25,6 @@
   text-decoration: underline; text-underline-offset: 3px;
 }
 .wrow .play { flex: 0 0 auto; }
+/* صف الكلمة اللي مالوش عبارة (عنده صفحة كلمة كاملة): الشريحة والزرار في سطر، واللينك تحتها. */
+.cards--links li:has(> .wrow__more) { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .3rem .5rem; }
+.cards--links li > .wrow__more { grid-column: 1 / -1; justify-self: start; }
