@@ -17,6 +17,7 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LETTERS = os.path.join(ROOT, 'كل-الكلمات-الروسية')
+CSS_V = '2'  # زوّد الرقم مع أي تعديل في assets/words.css
 ROWS = os.path.join(ROOT, 'data', 'natq-rows.json')
 PATHS = os.path.join(ROOT, 'data', 'natq-paths.json')
 
@@ -92,8 +93,10 @@ def main():
         src, n_linkid = LINK_ID.subn(r'\1', src)
         if n_linkid:
             linkid_fixed += n_linkid
-        if '/assets/words.css' not in src:
-            src = src.replace('</head>', '<link rel="stylesheet" href="/assets/words.css?v=1">\n</head>', 1)
+        if '/assets/words.css' in src:
+            src = re.sub(r'href="/assets/words\.css\?v=\d+"', 'href="/assets/words.css?v=%s"' % CSS_V, src)
+        else:
+            src = src.replace('</head>', '<link rel="stylesheet" href="/assets/words.css?v=%s">\n</head>' % CSS_V, 1)
 
         def repl(m):
             nonlocal filled, linked, missing_id
