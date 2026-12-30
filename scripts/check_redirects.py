@@ -24,12 +24,44 @@ Warns at 80% of either limit. A warning says "close"; only the limit stops a dep
 
     python3 scripts/check_redirects.py
 """
-import sys
+import glob, json, os, re, sys, urllib.parse
 
 FILE = "_redirects"
+NATQ = os.path.join("functions", "natq-map.json")
 MAX_STATIC = 150         # measured 2026-12-30, not the documented 2000
 MAX_DYNAMIC = 100        # documented: sources containing * or :
 WARN_AT = 0.8
+
+
+def redirected_link_problems():
+    """روابط داخلية بتشاور على مسار الميدلوير بيحوّله.
+
+    التحويل شغّال، فالزائر بيوصل — بس بعد قفزة زيادة على أبطأ حاجة في الموقع، وأول
+    ما خريطة التحويلات تتقلّم الرابط بيقع. الرابط لازم يروح على العنوان النهائي
+    والأنكور مباشرة. (المصدر: data/natq-paths.json، متولّد من نفس الخريطة.)
+    """
+    if not os.path.exists(NATQ):
+        return []
+    slugs = {urllib.parse.unquote(k.rsplit("/", 1)[-1])
+             for k in json.load(open(NATQ, encoding="utf-8"))}
+    patterns = [re.compile(r'href="/نطق/([^"/]+)"'),
+                re.compile(r'"path":"/نطق/([^"]+)"'),
+                re.compile(r'href="/%D9%86%D8%B7%D9%82/([^"/]+)"', re.I),
+                re.compile(r'"path":"/%D9%86%D8%B7%D9%82/([^"]+)"', re.I)]
+    skip = {".git", "dist", "docs", "scripts", "نطق", "node_modules"}
+    bad = []
+    for root, dirs, files in os.walk("."):
+        dirs[:] = [d for d in dirs if d not in skip]
+        for f in files:
+            if not f.endswith(".html"):
+                continue
+            path = os.path.join(root, f)
+            text = open(path, encoding="utf-8", errors="ignore").read()
+            for rx in patterns:
+                for m in rx.finditer(text):
+                    if urllib.parse.unquote(m.group(1)) in slugs:
+                        bad.append("%s: %s" % (path, m.group(0)))
+    return bad
 
 
 def main():
@@ -43,6 +75,11 @@ def main():
     print("%s: %d static rules (limit %d), %d dynamic rules (limit %d)"
           % (FILE, len(static), MAX_STATIC, len(dynamic), MAX_DYNAMIC))
     problems = []
+    links = redirected_link_problems()
+    if links:
+        problems.append("%d رابط داخلي على /نطق/<كلمة> والميدلوير بيحوّلها — "
+                        "خلّي المولّد يطلّع data/natq-paths.json (العنوان + الأنكور): %s"
+                        % (len(links), "; ".join(links[:5])))
     if len(static) > MAX_STATIC:
         problems.append(
             "%d static rules, والـ_redirects بيسلّم لحد ~%d قاعدة (مقاس ٣٠ ديسمبر ٢٠٢٦) — "

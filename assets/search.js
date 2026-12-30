@@ -132,7 +132,10 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (j) {
         data = j.e.map(function (e) { return [e[0], e[1], e[2], j.p[e[3]] + '#' + e[4], 'p']; })
-          .concat(j.w.map(function (w) { return ['', w[0], w[1], '/نطق/' + encodeURIComponent(w[2]), 'w']; }));
+          .concat(j.w.map(function (w) {
+            var p = (j.np && j.np[w[2]]) || ('/نطق/' + encodeURIComponent(w[2]));
+            return ['', w[0], w[1], p, 'w'];
+          }));
         secs = (j.s || []).map(function (x) { return [x[0] + ' ' + (x[1] || ''), x[2], x[1] || x[0]]; });
         hint.textContent = '';
         run();
