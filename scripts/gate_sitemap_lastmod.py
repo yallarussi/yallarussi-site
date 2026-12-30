@@ -5,11 +5,15 @@
 بتاريخ واحد) — بصمة توليد. وجوجل بيقرا التاريخ الواحد للكل «الموقع مش بيتحدّث».
 
 القاعدة (أدق من «أكتر من ٩٠٪ تاريخ واحد»): التاريخ المتكرر مسموح لو حقيقي. اللي
-ممنوع: lastmod مختلف عن آخر كوميت للملف، أو lastmod في المستقبل.
+ممنوع:
+  (أ) الريبو كولون ضحل — ساعتها git بيقول «كل ملف اتغيّر في HEAD» فالبوابة
+      بتقارن الغلط بالغلط وتعدّي (ده اللي حصل ٣٠ ديسمبر: ٢٧٠٠ لينك = النهاردة).
+  (ب) lastmod في المستقبل.
+  (ج) lastmod لصفحة ≠ تاريخ آخر كوميت مسّ ملفها.
 
     python3 scripts/gate_sitemap_lastmod.py
 """
-import glob, os, re, subprocess, sys
+import datetime, glob, os, re, subprocess, sys
 from urllib.parse import unquote, urlparse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -38,10 +42,23 @@ def page_path(url):
     return None
 
 
+def is_shallow():
+    out = subprocess.run(['git', 'rev-parse', '--is-shallow-repository'], cwd=ROOT,
+                         capture_output=True, text=True)
+    return out.stdout.strip() == 'true'
+
+
 def main():
+    if is_shallow():
+        print('FAIL: الريبو كولون ضحل — git بيقول «كل ملف آخر كوميت = HEAD»، '
+              'فأي lastmod هيتقارن بغلط. شغّل fetch-depth: 0 أو git fetch --unshallow',
+              file=sys.stderr)
+        return 1
     dates = git_dates()
-    head = subprocess.run(['git', 'log', '-1', '--format=%cI'], cwd=ROOT,
-                          capture_output=True, text=True).stdout.strip()[:10]
+    if not dates:
+        print('FAIL: git log رجع مفيش تواريخ — مفيش مقارنة تتعمل', file=sys.stderr)
+        return 1
+    today = datetime.date.today().isoformat()
     bad, checked = [], 0
     for sm in sorted(glob.glob(os.path.join(ROOT, 'sitemap*.xml'))):
         s = open(sm, encoding='utf-8').read()
@@ -58,10 +75,11 @@ def main():
             want = dates[f][:10]
             if not lm:
                 bad.append((os.path.basename(sm), loc.group(1), 'مفيش lastmod (المطلوب %s)' % want))
+            elif lm.group(1)[:10] > today:
+                bad.append((os.path.basename(sm), loc.group(1),
+                            'lastmod في المستقبل (%s > %s)' % (lm.group(1)[:10], today)))
             elif lm.group(1)[:10] != want:
                 bad.append((os.path.basename(sm), loc.group(1), 'lastmod %s والمطلوب %s' % (lm.group(1)[:10], want)))
-            elif lm.group(1)[:10] > head:
-                bad.append((os.path.basename(sm), loc.group(1), 'lastmod في المستقبل (%s)' % lm.group(1)[:10]))
     for sm, u, why in bad[:20]:
         print('  FAIL %s — %s — %s' % (sm, u[:70], why), file=sys.stderr)
     if bad:
