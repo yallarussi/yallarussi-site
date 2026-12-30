@@ -21,10 +21,13 @@ export async function onRequest(context) {
   // التحويل في الكود مش في _redirects: الملف ده بيتوقف عن الشغل بعد ~١٠٣ سطر على Pages
   // (مقيس على الدومين، مش من التوثيق)، فـ٤٣٨ سطر فيه كانوا هيتجاهلوا في صمت.
   // /نطق نفسها كانت ٤٠٤: أي لينك قديم كان بيقع على صفحة ميتة.
-  if (url.pathname === '/نطق' || url.pathname === '/نطق/') {
+  // url.pathname بييجي مشفّر (%D9%86%D8%B7%D9%82)، فالمقارنة بالنص العربي لازم تفكّه.
+  let decoded = url.pathname;
+  try { decoded = decodeURIComponent(url.pathname); } catch (e) { /* مشفّر غلط: نسيبها زي ما هي */ }
+  if (decoded === '/نطق' || decoded === '/نطق/') {
     return Response.redirect(CANONICAL + '/كل-الكلمات-الروسية/', 301);
   }
-  const natq = NATQ[url.pathname];
+  const natq = NATQ[url.pathname] || NATQ[decoded];
   if (natq) return Response.redirect(natq, 301);
   return context.next();
 }
