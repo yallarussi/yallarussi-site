@@ -694,3 +694,10 @@ body.has-dock { padding-bottom: calc(var(--tabbar-h) + 6.6rem); }
 .search { background: var(--surface); border: 0; box-shadow: var(--shadow); border-radius: var(--r-lg); padding: 1.15rem 1.25rem; margin: 1rem 0 0; }
 .search .tool__row { display: flex; gap: .6rem; margin-top: .5rem; }
 .search .tool__input { flex: 1 1 auto; min-width: 0; }
+
+/* ---------- فهرس الصفحة: إشارة بصرية إن فيه لينكات على اليمين ---------- */
+.toc::after {
+  content: ""; position: absolute; inset-inline-end: 0; top: 0; bottom: 0;
+  width: 2.5rem; pointer-events: none;
+  background: linear-gradient(to left, rgba(247,244,237,.98), rgba(247,244,237,0));
+}
