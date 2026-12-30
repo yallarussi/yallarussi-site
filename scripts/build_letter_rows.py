@@ -17,7 +17,7 @@ import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LETTERS = os.path.join(ROOT, 'كل-الكلمات-الروسية')
-CSS_V = '2'  # زوّد الرقم مع أي تعديل في assets/words.css
+CSS_V = '3'  # زوّد الرقم مع أي تعديل في assets/words.css
 ROWS = os.path.join(ROOT, 'data', 'natq-rows.json')
 PATHS = os.path.join(ROOT, 'data', 'natq-paths.json')
 
