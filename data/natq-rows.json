@@ -1,0 +1,4396 @@
+{
+ "rule": "prefer >=3-word phrases, shortest Russian, tie-break phrase_id; translit from /data/translit-words.json then the letter page row; phrase_ar de-numbered for single-word glosses",
+ "count": 438,
+ "tiers": {
+  "sentence": 330,
+  "two": 79,
+  "gloss": 29
+ },
+ "rows": [
+  {
+   "word": "адрес",
+   "translit": "أَدْرِيسْ",
+   "audio": "/audio/w-adres.mp3",
+   "phrase_id": "emergency-068",
+   "phrase_ru": "Вот мой адрес.",
+   "phrase_tr": "ڤُوتْ مُويْ آدْرِيس",
+   "phrase_ar": "ده عنواني.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "адреса",
+   "translit": "أَدْرِيسَا",
+   "audio": "/audio/w-adresa.mp3",
+   "phrase_id": "taxi-044",
+   "phrase_ru": "Здесь нет адреса.",
+   "phrase_tr": "زْدْيِسْ نْيِتْ أَدْرِيسَا",
+   "phrase_ar": "العنوان ده مش موجود",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "аллергия",
+   "translit": "أَلِّيرْگِيَا",
+   "audio": "/audio/w-allergiya.mp3",
+   "phrase_id": "waiters-sharm-031",
+   "phrase_ru": "У вас есть аллергия?",
+   "phrase_tr": "أُو ڤَاسْ يِسْتْ أَلِّيرْگِيَا",
+   "phrase_ar": "عندك حساسية؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "аптека",
+   "translit": "أَپْتِيكَا",
+   "audio": "/audio/w-apteka.mp3",
+   "phrase_id": "doctor-030",
+   "phrase_ru": "Где аптека?",
+   "phrase_tr": "گْدْيِ أَپْتِيكَا",
+   "phrase_ar": "فين الصيدلية؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "автобус",
+   "translit": "أَفْتُوبُوسْ",
+   "audio": "/audio/w-avtobus.mp3",
+   "phrase_id": "airport-039",
+   "phrase_ru": "Мне нужен автобус в отель.",
+   "phrase_tr": "مْنِيِ نُوژِنْ أَفْتُوبُوسْ ڤْ أَتِيلْ",
+   "phrase_ar": "محتاج أتوبيس للفندق",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "автобуса",
+   "translit": "أَفْتُوبُوسَا",
+   "audio": "/audio/w-avtobusa.mp3",
+   "phrase_id": "taxi-027",
+   "phrase_ru": "Где остановка автобуса?",
+   "phrase_tr": "گْدْيِ أُوسْتَانُوڤْكَا أَفْتُوبُوسَا",
+   "phrase_ar": "فين موقف الأتوبيس؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "багаж",
+   "translit": "بَاگَاژْ",
+   "audio": "/audio/w-bagazh.mp3",
+   "phrase_id": "airport-025",
+   "phrase_ru": "Можно оставить багаж?",
+   "phrase_tr": "مُوژْنَا أُوسْتَاڤِيتْ بَاگَاژْ",
+   "phrase_ar": "ممكن أسيب الشنط؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "баланс",
+   "translit": "بَالَانْسْ",
+   "audio": "/audio/w-balans.mp3",
+   "phrase_id": "phone-025",
+   "phrase_ru": "Как проверить баланс?",
+   "phrase_tr": "كَاكْ پْرَاڤِيرِيتْ بَالَانْسْ",
+   "phrase_ar": "أتأكد من الرصيد إزاي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "бесплатный",
+   "translit": "بِيسْپْلَاتْنِي",
+   "audio": "/audio/w-besplatnyy.mp3",
+   "phrase_id": "hotel-reception-033",
+   "phrase_ru": "Вай-фай бесплатный.",
+   "phrase_tr": "ڤَايْ-فَايْ بْيِسْپْلَاتْنِى",
+   "phrase_ar": "الواي فاي مجاني",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "ближайшая",
+   "translit": "بْلِيزَايْژَايَا",
+   "audio": "/audio/w-blizhayshaya.mp3",
+   "phrase_id": "doctor-003",
+   "phrase_ru": "Где ближайшая больница?",
+   "phrase_tr": "گْدْيِ بْلِيزَايْژَايَا بَالْنِيتْسَا",
+   "phrase_ar": "فين أقرب مستشفى؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "блюде",
+   "translit": "بْلْيُودِي",
+   "audio": "/audio/w-blyude.mp3",
+   "phrase_id": "taking-orders-034",
+   "phrase_ru": "В этом блюде есть орехи?",
+   "phrase_tr": "ڤْ إِيتَمْ بْلْيُودِي يِسْتْ أُورْيِخِي",
+   "phrase_ar": "فيه مكسرات في الطبق ده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "блюдо",
+   "translit": "بْلْيُودَا",
+   "audio": "/audio/w-blyudo.mp3",
+   "phrase_id": "waiters-sharm-025",
+   "phrase_ru": "Это местное блюдо.",
+   "phrase_tr": "إِيتَا مْيِسْنَايَه بْلْيُودَا",
+   "phrase_ar": "ده أكل بلدي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "бокал",
+   "translit": "بَاكَالْ",
+   "audio": "/audio/w-bokal.mp3",
+   "phrase_id": "taking-orders-010",
+   "phrase_ru": "Ещё один бокал?",
+   "phrase_tr": "يِشُّو أَدِينْ بَاكَالْ",
+   "phrase_ar": "كاس كمان؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "боли",
+   "translit": "بُولِي",
+   "audio": "/audio/w-boli.mp3",
+   "phrase_id": "doctor-031",
+   "phrase_ru": "Мне нужно лекарство от боли.",
+   "phrase_tr": "مْنِيِ نُوژْنَا لِيكَارْسْتْڤَا أَتْ بُولِي",
+   "phrase_ar": "محتاج دوا للوجع",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "большие",
+   "translit": "بَالْشِيِه",
+   "audio": "/audio/w-bolshie.mp3",
+   "phrase_id": "taking-orders-018",
+   "phrase_ru": "У нас большие порции.",
+   "phrase_tr": "أُو نَاسْ بَالْشِيِه پُورْتْسِى",
+   "phrase_ar": "عندنا الطبق كبير",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "большую",
+   "translit": "بَالْشُويُو",
+   "audio": "/audio/w-bolshuyu.mp3",
+   "phrase_id": "taking-orders-007",
+   "phrase_ru": "Вам большую бутылку или маленькую?",
+   "phrase_tr": "ڤَامْ بَالْشُويُو بُوتِيلْكُو إِيلِي مَالِينْكُويُو",
+   "phrase_ar": "إزازة كبيرة ولا صغيرة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "бронь",
+   "translit": "بْرُونْ",
+   "audio": "/audio/w-bron.mp3",
+   "phrase_id": "airport-018",
+   "phrase_ru": "Вот бронь отеля.",
+   "phrase_tr": "ڤُوتْ بْرُونْ أَتِيلْيَا",
+   "phrase_ar": "دي حجز الفندق",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "будем",
+   "translit": "بُودِيمْ",
+   "audio": "/audio/w-budem.mp3",
+   "phrase_id": "restaurant-006",
+   "phrase_ru": "Мы будем вдвоём.",
+   "phrase_tr": "مِى بُودِيمْ ڤْدْڤَايُومْ",
+   "phrase_ar": "إحنا اتنين",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "буду",
+   "translit": "بُودُو",
+   "audio": "/audio/w-budu.mp3",
+   "phrase_id": "restaurant-017",
+   "phrase_ru": "Я буду это.",
+   "phrase_tr": "يَا بُودُو إِيتَا",
+   "phrase_ar": "هطلب ده",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "было",
+   "translit": "بِلَا",
+   "audio": "/audio/w-bylo.mp3",
+   "phrase_id": "restaurant-044",
+   "phrase_ru": "Всё было вкусно.",
+   "phrase_tr": "فْسُّو بِلَا ڤْكُوسْنَا",
+   "phrase_ar": "كله كان حلو",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "чаевые",
+   "translit": "تشَايِڤِىِ",
+   "audio": "/audio/w-chaevye.mp3",
+   "phrase_id": "restaurant-040",
+   "phrase_ru": "Чаевые включены?",
+   "phrase_tr": "تشَايِڤِىِ ڤْكْلْيُوتْشِينِى",
+   "phrase_ar": "البقشيش شامل؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "часы",
+   "translit": "تْشَاسِى",
+   "audio": "/audio/w-chasy.mp3",
+   "phrase_id": "job-interview-049",
+   "phrase_ru": "Какие часы работы?",
+   "phrase_tr": "كَاكِيِه تْشَاسِى رَابُوتِى",
+   "phrase_ar": "ساعات الشغل إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "чай",
+   "translit": "تشَايْ",
+   "audio": "/audio/w-chay.mp3",
+   "phrase_id": "waiters-sharm-019",
+   "phrase_ru": "Чай или кофе?",
+   "phrase_tr": "تشَايْ إِيلِي كُوفِي",
+   "phrase_ar": "شاي ولا قهوة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "чехол",
+   "translit": "تشِخُولْ",
+   "audio": "/audio/w-chekhol.mp3",
+   "phrase_id": "phone-042",
+   "phrase_ru": "Мне нужен чехол.",
+   "phrase_tr": "مْنِيِ نُوژِنْ تشِخُولْ",
+   "phrase_ar": "محتاج جراب",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "чем",
+   "translit": "تْشِيمْ",
+   "audio": "/audio/w-chem.mp3",
+   "phrase_id": "hotel-reception-002",
+   "phrase_ru": "Чем я могу вам помочь?",
+   "phrase_tr": "تْشِيمْ يَا مَاگُو ڤَامْ بَامُوتْشْ",
+   "phrase_ar": "أقدر أساعدك في إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "чемодан",
+   "translit": "تْشِيمَادَانْ",
+   "audio": "/audio/w-chemodan.mp3",
+   "phrase_id": "airport-022",
+   "phrase_ru": "Мой чемодан потерялся.",
+   "phrase_tr": "مُويْ تْشِيمَادَانْ پَاتْيِرْيَالْسْيَا",
+   "phrase_ar": "شنطتي ضاعت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "через",
+   "translit": "تشِرِيزْ",
+   "audio": "/audio/w-cherez.mp3",
+   "phrase_id": "housing-046",
+   "phrase_ru": "Я уезжаю через месяц.",
+   "phrase_tr": "يَا أُوِيِژَايُو تْشِيرِيزْ مْيِسْيَتْسْ",
+   "phrase_ar": "مسافر بعد شهر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "четвёртом",
+   "translit": "تْشِيتْڤْيُورْتَمْ",
+   "audio": "/audio/w-chetvyortom.mp3",
+   "phrase_id": "hotel-reception-021",
+   "phrase_ru": "Ваш номер на четвёртом этаже.",
+   "phrase_tr": "ڤَاشْ نُومِيرْ نَا تْشِيتْڤْيُورْتَمْ إِيتَاژِي",
+   "phrase_ar": "أوضتك في الدور الرابع",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "четыре",
+   "translit": "تْشِيتِيرِي",
+   "audio": "/audio/w-chetyre.mp3",
+   "phrase_id": "numbers-005",
+   "phrase_ru": "четыре",
+   "phrase_tr": "تْشِيتِيرِي",
+   "phrase_ar": "أربعة",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "четырнадцать",
+   "translit": "تْشِيتِيرْنَاتْسَاتْ",
+   "audio": "/audio/w-chetyrnadtsat.mp3",
+   "phrase_id": "numbers-015",
+   "phrase_ru": "четырнадцать",
+   "phrase_tr": "تْشِيتِيرْنَاتْسَاتْ",
+   "phrase_ar": "أربعتاشر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "что-нибудь",
+   "translit": "تشْتَا-نِيبُودْ",
+   "audio": "/audio/w-chto-nibud.mp3",
+   "phrase_id": "taking-orders-043",
+   "phrase_ru": "Хотите что-нибудь ещё?",
+   "phrase_tr": "خَاتِيتِي شْتُو-نِيبُوتْ يِشُّو",
+   "phrase_ar": "عايز حاجة كمان؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "давно",
+   "translit": "دَاڤْنُو",
+   "audio": "/audio/w-davno.mp3",
+   "phrase_id": "doctor-024",
+   "phrase_ru": "Как давно?",
+   "phrase_tr": "كَاكْ دَاڤْنُو",
+   "phrase_ar": "من إمتى؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "даю",
+   "translit": "دَايُو",
+   "audio": "/audio/w-dayu.mp3",
+   "phrase_id": "grammar-009",
+   "phrase_ru": "Я даю счёт гостю.",
+   "phrase_tr": "يَا دَايُو شُّوتْ گُوسْتْيُو",
+   "phrase_ar": "بدي الحساب للضيف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "дела",
+   "translit": "دْيِلَا",
+   "audio": "/audio/w-dela.mp3",
+   "phrase_id": "greetings-007",
+   "phrase_ru": "Как дела?",
+   "phrase_tr": "كَاكْ دْيِلَا",
+   "phrase_ar": "إيه الأخبار؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "день",
+   "translit": "دْيِنْ",
+   "audio": "/audio/w-den.mp3",
+   "phrase_id": "doctor-037",
+   "phrase_ru": "Сколько раз в день?",
+   "phrase_tr": "سْكُولْكَا رَازْ ڤْ دْيِنْ",
+   "phrase_ar": "كام مرة في اليوم؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "деньги",
+   "translit": "دْنْيِگِي",
+   "audio": "/audio/w-dengi.mp3",
+   "phrase_id": "phone-021",
+   "phrase_ru": "Деньги не пришли.",
+   "phrase_tr": "دْنْيِگِي نِيِ پْرِيشْلِي",
+   "phrase_ar": "الفلوس مجاتش",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "депозит",
+   "translit": "دِيپَازِيتْ",
+   "audio": "/audio/w-depozit.mp3",
+   "phrase_id": "housing-025",
+   "phrase_ru": "У меня есть депозит.",
+   "phrase_tr": "أُو مِينْيَا يِسْتْ دِيپَازِيتْ",
+   "phrase_ar": "عندي مقدم",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "десерт",
+   "translit": "دِيسْيِرْتْ",
+   "audio": "/audio/w-desert.mp3",
+   "phrase_id": "taking-orders-045",
+   "phrase_ru": "Ещё один десерт?",
+   "phrase_tr": "يِشُّو أَدِينْ دِيسْيِرْتْ",
+   "phrase_ar": "حلو كمان؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "десять",
+   "translit": "دِيسْيَتْ",
+   "audio": "/audio/w-desyat.mp3",
+   "phrase_id": "complaints-060",
+   "phrase_ru": "Я вернусь через десять минут.",
+   "phrase_tr": "يَا ڤِيرْنُوسْ تْشِيرِيزْ دْيِسْيَتْ مِينُوتْ",
+   "phrase_ar": "هرجع بعد عشر دقايق",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "десяти",
+   "translit": "دِيسْيَاتِي",
+   "audio": "/audio/w-desyati.mp3",
+   "phrase_id": "hotel-reception-030",
+   "phrase_ru": "Завтрак с семи до десяти.",
+   "phrase_tr": "زَاڤْتْرَاكْ سْ سِيمِي دَا دِيسْيَاتِي",
+   "phrase_ar": "الفطار من ٧ لـ١٠",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "девяносто",
+   "translit": "دِڤِينُوسْتَا",
+   "audio": "/audio/w-devyanosto.mp3",
+   "phrase_id": "numbers-028",
+   "phrase_ru": "девяносто",
+   "phrase_tr": "دِڤِينُوسْتَا",
+   "phrase_ar": "تسعين",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "девять",
+   "translit": "دْيِڤِيتْ",
+   "audio": "/audio/w-devyat.mp3",
+   "phrase_id": "numbers-010",
+   "phrase_ru": "девять",
+   "phrase_tr": "دْيِڤِيتْ",
+   "phrase_ar": "تسعة",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "девятнадцать",
+   "translit": "دِڤِتْنَاتْسَاتْ",
+   "audio": "/audio/w-devyatnadtsat.mp3",
+   "phrase_id": "numbers-020",
+   "phrase_ru": "девятнадцать",
+   "phrase_tr": "دِڤِتْنَاتْسَاتْ",
+   "phrase_ar": "تسعتاشر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "дней",
+   "translit": "دْنْيِيْ",
+   "audio": "/audio/w-dney.mp3",
+   "phrase_id": "university-020",
+   "phrase_ru": "На сколько дней?",
+   "phrase_tr": "نَا سْكُولْكَا دْنِيَيْ؟",
+   "phrase_ar": "لمدة كام يوم؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "дня",
+   "translit": "دْنْيَا",
+   "audio": "/audio/w-dnya.mp3",
+   "phrase_id": "greetings-047",
+   "phrase_ru": "Хорошего дня!",
+   "phrase_tr": "خَارُوشِگَا دْنْيَا",
+   "phrase_ar": "يوم سعيد",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "добавлю",
+   "translit": "دَابَاڤْلْيُو",
+   "audio": "/audio/w-dobavlyu.mp3",
+   "phrase_id": "taking-orders-046",
+   "phrase_ru": "Я добавлю в заказ.",
+   "phrase_tr": "يَا دَابَاڤْلْيُو ڤْ زَاكَاسْ",
+   "phrase_ar": "هزوّد في الطلب",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "доброго",
+   "translit": "دُوبْرَاڤَا",
+   "audio": "/audio/w-dobrogo.mp3",
+   "phrase_id": "greetings-046",
+   "phrase_ru": "Всего доброго!",
+   "phrase_tr": "ڤْسِيڤُو دُوبْرَاڤَا",
+   "phrase_ar": "كل الخير",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "доехали",
+   "translit": "دَايِخَالِي",
+   "audio": "/audio/w-doekhali.mp3",
+   "phrase_id": "taxi-051",
+   "phrase_ru": "Спасибо, хорошо доехали.",
+   "phrase_tr": "سْپَاسِيبَا، خَارُوشُو دَايِخَالِي",
+   "phrase_ar": "شكراً، وصلنا بسلامة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "договор",
+   "translit": "دَگَاڤُورْ",
+   "audio": "/audio/w-dogovor.mp3",
+   "phrase_id": "problems-012",
+   "phrase_ru": "Я хочу расторгнуть договор.",
+   "phrase_tr": "يَا خَاتْشُو رَاسْتَرْگْنُوتْ دَاگَاڤُورْ",
+   "phrase_ar": "عايز أفسخ العقد.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "документы",
+   "translit": "دَاكُومِينْتِى",
+   "audio": "/audio/w-dokumenty.mp3",
+   "phrase_id": "problems-005",
+   "phrase_ru": "Вот мои документы.",
+   "phrase_tr": "ڤُوتْ مُويْ دَاكُومِينْتِي",
+   "phrase_ar": "دي ورقي.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "долго",
+   "translit": "دُولْگَا",
+   "audio": "/audio/w-dolgo.mp3",
+   "phrase_id": "taxi-014",
+   "phrase_ru": "Долго ехать?",
+   "phrase_tr": "دُولْگَا يِخَاتْ",
+   "phrase_ar": "المشوار طويل؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "доллар",
+   "translit": "دُولَّارْ",
+   "audio": "/audio/w-dollar.mp3",
+   "phrase_id": "numbers-035",
+   "phrase_ru": "доллар",
+   "phrase_tr": "دُولَّارْ",
+   "phrase_ar": "دولار (واحد)",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "доллара",
+   "translit": "دُولَّارَا",
+   "audio": "/audio/w-dollara.mp3",
+   "phrase_id": "numbers-036",
+   "phrase_ru": "доллара",
+   "phrase_tr": "دُولَّارَا",
+   "phrase_ar": "دولار (اتنين لتلاتة)",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "долларов",
+   "translit": "دُولَّارَافْ",
+   "audio": "/audio/w-dollarov.mp3",
+   "phrase_id": "numbers-037",
+   "phrase_ru": "долларов",
+   "phrase_tr": "دُولَّارَڤْ",
+   "phrase_ar": "دولار (خمسة وأكتر)",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "доллары",
+   "translit": "دُولَّارِى",
+   "audio": "/audio/w-dollary.mp3",
+   "phrase_id": "bank-016",
+   "phrase_ru": "Мне нужны доллары.",
+   "phrase_tr": "مْنِيِ نُوژْنِى دُولَّارِى",
+   "phrase_ar": "محتاج دولارات",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "дорого",
+   "translit": "دُورَاگُو",
+   "audio": "/audio/w-dorogo.mp3",
+   "phrase_id": "restaurant-041",
+   "phrase_ru": "Это слишком дорого.",
+   "phrase_tr": "إِيتَا سْلِيشْكُمْ دُورَاگُو",
+   "phrase_ar": "ده غالي أوي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "другого",
+   "translit": "دْرُوگُوڤَا",
+   "audio": "/audio/w-drugogo.mp3",
+   "phrase_id": "shopping-014",
+   "phrase_ru": "Другого цвета есть?",
+   "phrase_tr": "دْرُوگُوڤَا تْسْڤْيِتَا يِسْتْ",
+   "phrase_ar": "فيه لون تاني؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "другой",
+   "translit": "دْرُوگُويْ",
+   "audio": "/audio/w-drugoy.mp3",
+   "phrase_id": "shopping-016",
+   "phrase_ru": "Можно другой цвет?",
+   "phrase_tr": "مُوژْنَا دْرُوگُويْ تْسْڤْيِتْ",
+   "phrase_ar": "ممكن لون تاني؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "два",
+   "translit": "دْڤَا",
+   "audio": "/audio/w-dva.mp3",
+   "phrase_id": "job-interview-016",
+   "phrase_ru": "Я работал два года.",
+   "phrase_tr": "يَا رَابُوتَالْ دْڤَا گُودَا",
+   "phrase_ar": "اشتغلت سنتين",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "двенадцать",
+   "translit": "دْڤِينَاتْسَاتْ",
+   "audio": "/audio/w-dvenadtsat.mp3",
+   "phrase_id": "university-031",
+   "phrase_ru": "Я из группы двенадцать.",
+   "phrase_tr": "يَا إِيزْ گْرُوپِّي دْڤِينَاتْسَاتْ",
+   "phrase_ar": "أنا من جروب ١٢.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "двенадцати",
+   "translit": "دْڤِينَاتْتْسَاتِي",
+   "audio": "/audio/w-dvenadtsati.mp3",
+   "phrase_id": "hotel-reception-054",
+   "phrase_ru": "Выезд до двенадцати.",
+   "phrase_tr": "ڤِيِيزْدْ دَا دْڤِينَاتْتْسَاتِي",
+   "phrase_ar": "الخروج قبل ١٢",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "двести",
+   "translit": "دْڤِيسْتِي",
+   "audio": "/audio/w-dvesti.mp3",
+   "phrase_id": "numbers-043",
+   "phrase_ru": "двести пятьдесят",
+   "phrase_tr": "دْڤِيسْتِي پِتْدِيسْيَاتْ",
+   "phrase_ar": "250مية وخمسين",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "двоих",
+   "translit": "دْڤَايِخْ",
+   "audio": "/audio/w-dvoikh.mp3",
+   "phrase_id": "taking-orders-017",
+   "phrase_ru": "Это блюдо на двоих.",
+   "phrase_tr": "إِيتَا بْلْيُودَا نَا دْڤَايِخْ",
+   "phrase_ar": "الطبق ده لاتنين",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "двухместный",
+   "translit": "دْڤُوخْمْيِسْنِى",
+   "audio": "/audio/w-dvukhmestnyy.mp3",
+   "phrase_id": "hotel-reception-017",
+   "phrase_ru": "Одноместный или двухместный?",
+   "phrase_tr": "أَدْنَامْيِسْنِى إِيلِي دْڤُوخْمْيِسْنِى",
+   "phrase_ar": "فردية ولا مزدوجة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "дышите",
+   "translit": "دِيشِيتِي",
+   "audio": "/audio/w-dyshite.mp3",
+   "phrase_id": "doctor-026",
+   "phrase_ru": "Дышите глубоко.",
+   "phrase_tr": "دِيشِيتِي گْلُوبُوكُو",
+   "phrase_ar": "خد نفس عميق",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "еды",
+   "translit": "يِدِى",
+   "audio": "/audio/w-edy.mp3",
+   "phrase_id": "doctor-036",
+   "phrase_ru": "До еды или после еды?",
+   "phrase_tr": "دَا يِدِى إِيلِي پُوسْلِي يِدِى",
+   "phrase_ar": "قبل الأكل ولا بعده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ехать",
+   "translit": "يِخَاتْ",
+   "audio": "/audio/w-ekhat.mp3",
+   "phrase_id": "taxi-014",
+   "phrase_ru": "Долго ехать?",
+   "phrase_tr": "دُولْگَا يِخَاتْ",
+   "phrase_ar": "المشوار طويل؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "экран",
+   "translit": "إِيكْرَانْ",
+   "audio": "/audio/w-ekran.mp3",
+   "phrase_id": "phone-027",
+   "phrase_ru": "Экран разбился.",
+   "phrase_tr": "إِيكْرَانْ رَازْبِيلْسْيَا",
+   "phrase_ar": "الشاشة اتكسرت",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "ем",
+   "translit": "يِمْ",
+   "audio": "/audio/w-em.mp3",
+   "phrase_id": "restaurant-013",
+   "phrase_ru": "Я не ем мяса.",
+   "phrase_tr": "يَا نِيِ يِمْ مْيَاسَا",
+   "phrase_ar": "أنا مش باكل لحمة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ему",
+   "translit": "يِمُو",
+   "audio": "/audio/w-emu.mp3",
+   "phrase_id": "emergency-046",
+   "phrase_ru": "Помогите ему!",
+   "phrase_tr": "پَامَگِيتِي يِمُو",
+   "phrase_ar": "ساعدوه!",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "это",
+   "translit": "إِيتَا",
+   "audio": "/audio/w-eto.mp3",
+   "phrase_id": "restaurant-017",
+   "phrase_ru": "Я буду это.",
+   "phrase_tr": "يَا بُودُو إِيتَا",
+   "phrase_ar": "هطلب ده",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "этом",
+   "translit": "إِيتَمْ",
+   "audio": "/audio/w-etom.mp3",
+   "phrase_id": "taking-orders-034",
+   "phrase_ru": "В этом блюде есть орехи?",
+   "phrase_tr": "ڤْ إِيتَمْ بْلْيُودِي يِسْتْ أُورْيِخِي",
+   "phrase_ar": "فيه مكسرات في الطبق ده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "евро",
+   "translit": "يِڤْرَا",
+   "audio": "/audio/w-evro.mp3",
+   "phrase_id": "numbers-038",
+   "phrase_ru": "евро",
+   "phrase_tr": "يِڤْرَا",
+   "phrase_ar": "يورو",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "гарнир",
+   "translit": "گَارْنِيرْ",
+   "audio": "/audio/w-garnir.mp3",
+   "phrase_id": "taking-orders-029",
+   "phrase_ru": "Гарнир подать отдельно?",
+   "phrase_tr": "گَارْنِيرْ پَادَاتْ أَتْدْيِلْنَا",
+   "phrase_ar": "الجانبي أجيبه لوحده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "где",
+   "translit": "گْدْيِ",
+   "audio": "/audio/w-gde.mp3",
+   "phrase_id": "airport-028",
+   "phrase_ru": "Где мой выход?",
+   "phrase_tr": "گْدْيِ مُويْ ڤِىخَاتْ",
+   "phrase_ar": "فين البوابة بتاعتي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "глютена",
+   "translit": "گْلْيُوتِينَا",
+   "audio": "/audio/w-glyutena.mp3",
+   "phrase_id": "taking-orders-035",
+   "phrase_ru": "Это без глютена?",
+   "phrase_tr": "إِيتَا بْيِسْ گْلْيُوتِينَا",
+   "phrase_ar": "ده بدون جلوتين؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "гостя",
+   "translit": "گُوسْتْيَا",
+   "audio": "/audio/w-gostya.mp3",
+   "phrase_id": "grammar-008",
+   "phrase_ru": "Я вижу гостя.",
+   "phrase_tr": "يَا ڤِیژُو گُوسْتْيَا",
+   "phrase_ar": "شايف الضيف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "гостями",
+   "translit": "گُوسْتْيَامِي",
+   "audio": "/audio/w-gostyami.mp3",
+   "phrase_id": "job-interview-020",
+   "phrase_ru": "Я работал с русскими гостями.",
+   "phrase_tr": "يَا رَابُوتَالْ سْ رُوسْكِيمِي گُوسْتْيَامِي",
+   "phrase_ar": "اشتغلت مع ضيوف روس",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "гостю",
+   "translit": "گُوسْتْيُو",
+   "audio": "/audio/w-gostyu.mp3",
+   "phrase_id": "grammar-013",
+   "phrase_ru": "Я звоню гостю.",
+   "phrase_tr": "يَا زْڤَانْيُو گُوسْتْيُو",
+   "phrase_ar": "بكلم الضيف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "готовы",
+   "translit": "گَاتُوڤِى",
+   "audio": "/audio/w-gotovy.mp3",
+   "phrase_id": "taking-orders-019",
+   "phrase_ru": "Закуски уже готовы.",
+   "phrase_tr": "زَاكُوسْكِي أُوژِي گَاتُوڤِى",
+   "phrase_ar": "المقبلات جاهزة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "говорю",
+   "translit": "گَاڤَارْيُو",
+   "audio": "/audio/w-govoryu.mp3",
+   "phrase_id": "grammar-011",
+   "phrase_ru": "Я говорю о госте.",
+   "phrase_tr": "يَا گَاڤَارْيُو أَ گُوسْتِي",
+   "phrase_ar": "بتكلم عن الضيف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "график",
+   "translit": "گْرَافِيكْ",
+   "audio": "/audio/w-grafik.mp3",
+   "phrase_id": "job-interview-037",
+   "phrase_ru": "Мне нужен график.",
+   "phrase_tr": "مْنِيِ نُوژِنْ گْرَافِيكْ",
+   "phrase_ar": "محتاج جدول",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "извините",
+   "translit": "إِيزْڤِينِيتِي",
+   "audio": "/audio/w-izvinite.mp3",
+   "phrase_id": "complaints-013",
+   "phrase_ru": "Ещё раз извините.",
+   "phrase_tr": "يِشُّو رَازْ إِيزْڤِينِيتِي",
+   "phrase_ar": "آسفين تاني",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "как",
+   "translit": "كَاكْ",
+   "audio": "/audio/w-kak.mp3",
+   "phrase_id": "grammar-032",
+   "phrase_ru": "Как вас зовут?",
+   "phrase_tr": "كَاكْ ڤَاسْ زَاڤُوتْ",
+   "phrase_ar": "اسمك إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "какое",
+   "translit": "كَاكُويِه",
+   "audio": "/audio/w-kakoe.mp3",
+   "phrase_id": "hotel-reception-009",
+   "phrase_ru": "На какое имя бронь?",
+   "phrase_tr": "نَا كَاكُويِه إِيمْيَا بْرُونْ",
+   "phrase_ar": "الحجز باسم مين؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "какой",
+   "translit": "كَاكُويْ",
+   "audio": "/audio/w-kakoy.mp3",
+   "phrase_id": "airport-029",
+   "phrase_ru": "На какой выход?",
+   "phrase_tr": "نَا كَاكُويْ ڤِىخَاتْ",
+   "phrase_ar": "البوابة كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "карта",
+   "translit": "كَارْتَ",
+   "audio": "/audio/w-karta.mp3",
+   "phrase_id": "bank-004",
+   "phrase_ru": "Мне нужна карта.",
+   "phrase_tr": "مْنِيِ نُوژْنَا كَارْتَ",
+   "phrase_ar": "محتاج كارت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "карточка",
+   "translit": "كَارْتَاتْشْكَا",
+   "audio": "/audio/w-kartochka.mp3",
+   "phrase_id": "hotel-reception-006",
+   "phrase_ru": "Вот ваша карточка гостя.",
+   "phrase_tr": "ڤُوتْ ڤَاشَا كَارْتَاتْشْكَا گُوسْتْيَا",
+   "phrase_ar": "دي كارت الضيف بتاعك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "картошка",
+   "translit": "كَارْتُوشْكَا",
+   "audio": "/audio/w-kartoshka.mp3",
+   "phrase_id": "taking-orders-028",
+   "phrase_ru": "Картошка, рис или овощи?",
+   "phrase_tr": "كَارْتُوشْكَا، رِيسْ إِيلِي أُوڤَاشْشِى",
+   "phrase_ar": "بطاطس ولا رز ولا خضار؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "кассе",
+   "translit": "كَاسِّي",
+   "audio": "/audio/w-kasse.mp3",
+   "phrase_id": "job-interview-028",
+   "phrase_ru": "Я умею работать на кассе.",
+   "phrase_tr": "يَا أُومِيُو رَابُوتَاتْ نَا كَاسِّي",
+   "phrase_ar": "أعرف أشتغل على الكاشير",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "хлопок",
+   "translit": "خْلُوپُوكْ",
+   "audio": "/audio/w-khlopok.mp3",
+   "phrase_id": "shopping-018",
+   "phrase_ru": "Это хлопок?",
+   "phrase_tr": "إِيتَا خْلُوپُوكْ",
+   "phrase_ar": "ده قطن؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "холодильник",
+   "translit": "خَالَادِيلْنِيكْ",
+   "audio": "/audio/w-kholodilnik.mp3",
+   "phrase_id": "complaints-048",
+   "phrase_ru": "Холодильник не работает.",
+   "phrase_tr": "خَالَادِيلْنِيكْ نِيِ رَابُوتَايِتْ",
+   "phrase_ar": "التلاجة مش شغالة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "хорошая",
+   "translit": "خَارُوشَايَا",
+   "audio": "/audio/w-khoroshaya.mp3",
+   "phrase_id": "greetings-037",
+   "phrase_ru": "Хорошая погода сегодня.",
+   "phrase_tr": "خَارُوشَايَا پَاكُودَا سِڤُودْنِيَا",
+   "phrase_ar": "الجو حلو النهاردة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "хорошего",
+   "translit": "خَارُوشِگَا",
+   "audio": "/audio/w-khoroshego.mp3",
+   "phrase_id": "greetings-047",
+   "phrase_ru": "Хорошего дня!",
+   "phrase_tr": "خَارُوشِگَا دْنْيَا",
+   "phrase_ar": "يوم سعيد",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "хорошо",
+   "translit": "خَارُوشُو",
+   "audio": "/audio/w-khorosho.mp3",
+   "phrase_id": "taxi-051",
+   "phrase_ru": "Спасибо, хорошо доехали.",
+   "phrase_tr": "سْپَاسِيبَا، خَارُوشُو دَايِخَالِي",
+   "phrase_ar": "شكراً، وصلنا بسلامة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "кладь",
+   "translit": "كْلَادْ",
+   "audio": "/audio/w-klad.mp3",
+   "phrase_id": "airport-007",
+   "phrase_ru": "У вас есть ручная кладь?",
+   "phrase_tr": "أُو ڤَاسْ يِسْتْ رُوتْشْنَايَا كْلَادْ",
+   "phrase_ar": "معاك شنطة يد؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ключ",
+   "translit": "كْلْيُوتْشْ",
+   "audio": "/audio/w-klyuch.mp3",
+   "phrase_id": "grammar-035",
+   "phrase_ru": "Это мой ключ.",
+   "phrase_tr": "إِيتَا مُويْ كْلْيُوتْشْ",
+   "phrase_ar": "ده مفتاحي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ключ-карта",
+   "translit": "كْليُوتشْ-كَارْتَا",
+   "audio": "/audio/w-klyuch-karta.mp3",
+   "phrase_id": "hotel-reception-024",
+   "phrase_ru": "Вот ваша ключ-карта.",
+   "phrase_tr": "ڤُوتْ ڤَاشَا كْلْيُوتْشْ-كَارْتَ",
+   "phrase_ar": "دي كارت الأوضة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "код",
+   "translit": "پِينْ-كُوتْ",
+   "audio": "/audio/w-kod.mp3",
+   "phrase_id": "bank-040",
+   "phrase_ru": "Код не приходит.",
+   "phrase_tr": "كُوتْ نِيِ پْرِيخُودِيتْ",
+   "phrase_ar": "الكود مجاش",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "когда",
+   "translit": "كَاگْدَا",
+   "audio": "/audio/w-kogda.mp3",
+   "phrase_id": "housing-037",
+   "phrase_ru": "Когда вы придёте?",
+   "phrase_tr": "كَاكْدَا ڤِى پْرِيدْيُوتِي",
+   "phrase_ar": "هتيجي إمتى؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "команде",
+   "translit": "كَامَانْدِي",
+   "audio": "/audio/w-komande.mp3",
+   "phrase_id": "job-interview-022",
+   "phrase_ru": "Я умею работать в команде.",
+   "phrase_tr": "يَا أُومِيُو رَابُوتَاتْ ڤْ كَامَانْدِي",
+   "phrase_ar": "أعرف أشتغل في فريق",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "комиссия",
+   "translit": "كَامِيسْيَا",
+   "audio": "/audio/w-komissiya.mp3",
+   "phrase_id": "university-001",
+   "phrase_ru": "Где приёмная комиссия?",
+   "phrase_tr": "گْدِيه پرِييُومْنَايَا كَامِيسْيَا؟",
+   "phrase_ar": "فين مكتب القبول؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "комнатной",
+   "translit": "كَامْنَتْنَايْ",
+   "audio": "/audio/w-komnatnoy.mp3",
+   "phrase_id": "waiters-sharm-018",
+   "phrase_ru": "Холодную или комнатной температуры?",
+   "phrase_tr": "خُولُودْنُويُو إِيلِي كَامْنَتْنَايْ تِمْپِيرَاتُورِى",
+   "phrase_ar": "ساقع ولا عادي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "кожа",
+   "translit": "كُوژَا",
+   "audio": "/audio/w-kozha.mp3",
+   "phrase_id": "shopping-017",
+   "phrase_ru": "Это кожа?",
+   "phrase_tr": "إِيتَا كُوژَا",
+   "phrase_ar": "ده جلد؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "красивая",
+   "translit": "كْرَاسِيڤَاييَا",
+   "audio": "/audio/w-krasivaya.mp3",
+   "phrase_id": "greetings-036",
+   "phrase_ru": "Египет — красивая страна.",
+   "phrase_tr": "يِگِيپِتْ — كْرَاسِيفَايَا سْتْرَانَا",
+   "phrase_ar": "مصر بلد جميل",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "красный",
+   "translit": "كْرَاسْنِى",
+   "audio": "/audio/w-krasnyy.mp3",
+   "phrase_id": "shopping-015",
+   "phrase_ru": "Красный, синий, чёрный, белый, зелёный.",
+   "phrase_tr": "كْرَاسْنِى، سِينِى، تشُّورْنِى، بْيِلِى، زِيلْيُونِى",
+   "phrase_ar": "أحمر، أزرق، أسود، أبيض، أخضر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "кровь",
+   "translit": "كْرُوڤْ",
+   "audio": "/audio/w-krov.mp3",
+   "phrase_id": "emergency-045",
+   "phrase_ru": "У него кровь.",
+   "phrase_tr": "أُو نِيڤُو كْرُوڤْ",
+   "phrase_ar": "فيه دم",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "крупные",
+   "translit": "كْرُوپْنِى",
+   "audio": "/audio/w-krupnye.mp3",
+   "phrase_id": "bank-018",
+   "phrase_ru": "Дайте крупные купюры.",
+   "phrase_tr": "دَايْتِي كْرُوپْنِى كُوپْيُورِى",
+   "phrase_ar": "إديني فئات كبيرة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "купюры",
+   "translit": "كُوپْيُورِى",
+   "audio": "/audio/w-kupyury.mp3",
+   "phrase_id": "bank-018",
+   "phrase_ru": "Дайте крупные купюры.",
+   "phrase_tr": "دَايْتِي كْرُوپْنِى كُوپْيُورِى",
+   "phrase_ar": "إديني فئات كبيرة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "куртку",
+   "translit": "كُورْتْكُو",
+   "audio": "/audio/w-kurtku.mp3",
+   "phrase_id": "waiters-sharm-007",
+   "phrase_ru": "Могу я взять вашу куртку?",
+   "phrase_tr": "مَاگُو يَا ڤْزْيَاتْ ڤَاشُو كُورْتْكُو",
+   "phrase_ar": "أقدر آخد الجاكيت؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "квартиру",
+   "translit": "كْڤَارْتِيرُو",
+   "audio": "/audio/w-kvartiru.mp3",
+   "phrase_id": "housing-001",
+   "phrase_ru": "Я ищу квартиру.",
+   "phrase_tr": "يَا إِيشُّو كْڤَارْتِيرُو",
+   "phrase_ar": "بدور على شقة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "льда",
+   "translit": "لْيُودَا",
+   "audio": "/audio/w-lda.mp3",
+   "phrase_id": "taking-orders-008",
+   "phrase_ru": "Со льдом или без льда?",
+   "phrase_tr": "سُو لْيُودَمْ إِيلِي بْيِسْ لْيُودَا",
+   "phrase_ar": "بتلج ولا من غير تلج؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "льдом",
+   "translit": "لْيُودَمْ",
+   "audio": "/audio/w-ldom.mp3",
+   "phrase_id": "taking-orders-008",
+   "phrase_ru": "Со льдом или без льда?",
+   "phrase_tr": "سُو لْيُودَمْ إِيلِي بْيِسْ لْيُودَا",
+   "phrase_ar": "بتلج ولا من غير تلج؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "лекарство",
+   "translit": "لِيكَارْسْتْڤَا",
+   "audio": "/audio/w-lekarstvo.mp3",
+   "phrase_id": "doctor-032",
+   "phrase_ru": "У вас есть это лекарство?",
+   "phrase_tr": "أُو ڤَاسْ يِسْتْ إِيتَا لِيكَارْسْتْڤَا",
+   "phrase_ar": "عندك الدوا ده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ли",
+   "translit": "لِي",
+   "audio": "/audio/w-li.mp3",
+   "phrase_id": "hotel-reception-022",
+   "phrase_ru": "Есть ли номер побольше?",
+   "phrase_tr": "يِسْتْ لِي نُومِيرْ پَابُولْشِه",
+   "phrase_ar": "فيه أوضة أكبر؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "лифт",
+   "translit": "لِيفْتْ",
+   "audio": "/audio/w-lift.mp3",
+   "phrase_id": "hotel-reception-020",
+   "phrase_ru": "Лифт направо.",
+   "phrase_tr": "لِيفْتْ نَاپْرَاڤَا",
+   "phrase_ar": "الأسانسير على اليمين",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "лёд",
+   "translit": "لْيُوتْ",
+   "audio": "/audio/w-lyod.mp3",
+   "phrase_id": "waiters-sharm-022",
+   "phrase_ru": "Могу принести лёд?",
+   "phrase_tr": "مَاگُو پْرِينِيسْتِي لْيُوتْ",
+   "phrase_ar": "أجيب تلج؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "мастера",
+   "translit": "مَاسْتِيرَا",
+   "audio": "/audio/w-mastera.mp3",
+   "phrase_id": "housing-036",
+   "phrase_ru": "Я вызову мастера.",
+   "phrase_tr": "يَا ڤِىزَاڤُو مَاسْتِيرَا",
+   "phrase_ar": "هنادي الفني",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "мебель",
+   "translit": "مْيِبِيلْ",
+   "audio": "/audio/w-mebel.mp3",
+   "phrase_id": "housing-011",
+   "phrase_ru": "Есть мебель?",
+   "phrase_tr": "يِسْتْ مْيِبِيلْ",
+   "phrase_ar": "فيه فرش؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "медленный",
+   "translit": "مْيِدْلِينِى",
+   "audio": "/audio/w-medlennyy.mp3",
+   "phrase_id": "complaints-040",
+   "phrase_ru": "Вай-фай очень медленный.",
+   "phrase_tr": "ڤَايْ-فَايْ أُوتْشِنْ مِيدْلِينْنِي",
+   "phrase_ar": "الواي فاي بطيء أوي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "менеджер",
+   "translit": "مِينِيدْژِرْ",
+   "audio": "/audio/w-menedzher.mp3",
+   "phrase_id": "bank-044",
+   "phrase_ru": "Мне нужен менеджер.",
+   "phrase_tr": "مْنِيِ نُوژِنْ مِينِيدْژِرْ",
+   "phrase_ar": "محتاج موظف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "менеджера",
+   "translit": "مِينِيدْژِرَا",
+   "audio": "/audio/w-menedzhera.mp3",
+   "phrase_id": "complaints-071",
+   "phrase_ru": "Я позову менеджера.",
+   "phrase_tr": "يَا پَازَڤُو مِينِيدْژِرَا",
+   "phrase_ar": "هنادي المدير",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "место",
+   "translit": "مْيِسْتَا",
+   "audio": "/audio/w-mesto.mp3",
+   "phrase_id": "airport-009",
+   "phrase_ru": "Можно место у окна?",
+   "phrase_tr": "مُوژْنَا مْيِسْتَا أُو أَكْنَا",
+   "phrase_ar": "ممكن مكان عند الشباك؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "месяц",
+   "translit": "مْيِسْيَتْسْ",
+   "audio": "/audio/w-mesyats.mp3",
+   "phrase_id": "job-interview-041",
+   "phrase_ru": "Зарплата в месяц?",
+   "phrase_tr": "زَارْپْلَاتَا ڤْ مْيِسْيَتْسْ",
+   "phrase_ar": "المرتب في الشهر؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "метро",
+   "translit": "مِيتْرُو",
+   "audio": "/audio/w-metro.mp3",
+   "phrase_id": "taxi-020",
+   "phrase_ru": "Где ближайшая станция метро?",
+   "phrase_tr": "گْدْيِ بْلِيزَايْژَايَا سْتَانْتْسِيَا مِيتْرُو",
+   "phrase_ar": "فين أقرب محطة مترو؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "минуту",
+   "translit": "مِينُوتُو",
+   "audio": "/audio/w-minutu.mp3",
+   "phrase_id": "hotel-reception-005",
+   "phrase_ru": "Одну минуту, пожалуйста.",
+   "phrase_tr": "أَدْنُو مِينُوتُو، بَاژَالُوسْتَا",
+   "phrase_ar": "لحظة لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "море",
+   "translit": "مُورِي",
+   "audio": "/audio/w-more.mp3",
+   "phrase_id": "hotel-reception-018",
+   "phrase_ru": "Номер с видом на море.",
+   "phrase_tr": "نُومِيرْ سْ ڤِيدَمْ نَا مُورِي",
+   "phrase_ar": "أوضة بفيو على البحر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "можно",
+   "translit": "مُوژْنَا",
+   "audio": "/audio/w-mozhno.mp3",
+   "phrase_id": "waiters-sharm-021",
+   "phrase_ru": "Можно ещё воды?",
+   "phrase_tr": "مُوژْنَا يِشُّو ڤُودِى",
+   "phrase_ar": "ممكن مياه كمان؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "на",
+   "translit": "نَا",
+   "audio": "/audio/w-na.mp3",
+   "phrase_id": "waiters-sharm-029",
+   "phrase_ru": "Это на гриле.",
+   "phrase_tr": "إِيتَا نَا گْرِيلِي",
+   "phrase_ar": "ده مشوي على الفحم",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "начальник",
+   "translit": "نَاتْشَالْنِيكْ",
+   "audio": "/audio/w-nachalnik.mp3",
+   "phrase_id": "job-interview-050",
+   "phrase_ru": "Кто мой начальник?",
+   "phrase_tr": "كْتُو مُويْ نَاتْشَالْنِيكْ",
+   "phrase_ar": "مديري مين؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "начнём",
+   "translit": "نَاتْشْنْيُومْ",
+   "audio": "/audio/w-nachnyom.mp3",
+   "phrase_id": "taking-orders-014",
+   "phrase_ru": "Начнём с салата?",
+   "phrase_tr": "نَاتْشْنْيُومْ سْ سَالَاتَا",
+   "phrase_ar": "نبدأ بسلطة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "напишите",
+   "translit": "نَاپِيشِيتِي",
+   "audio": "/audio/w-napishite.mp3",
+   "phrase_id": "shopping-048",
+   "phrase_ru": "Напишите цену, пожалуйста.",
+   "phrase_tr": "نَاپِيشِيتِي تْسِينُو، بَاژَالُوسْتَا",
+   "phrase_ar": "اكتب السعر لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "наш",
+   "translit": "نَاشْ",
+   "audio": "/audio/w-nash.mp3",
+   "phrase_id": "hotel-reception-057",
+   "phrase_ru": "Спасибо, что выбрали наш отель.",
+   "phrase_tr": "سْپَاسِيبَا، شْتُو ڤِىبْرَالِي نَاشْ أَتِيلْ",
+   "phrase_ar": "شكراً إنك اخترت فندقنا",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "не",
+   "translit": "نِيِ",
+   "audio": "/audio/w-ne.mp3",
+   "phrase_id": "grammar-029",
+   "phrase_ru": "Я не знаю.",
+   "phrase_tr": "يَا نِيِ زْنَايُو",
+   "phrase_ar": "معرفش",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ноль",
+   "translit": "نُولْ",
+   "audio": "/audio/w-nol.mp3",
+   "phrase_id": "numbers-001",
+   "phrase_ru": "ноль",
+   "phrase_tr": "نُولْ",
+   "phrase_ar": "صفر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "номер",
+   "translit": "نُومِيرْ",
+   "audio": "/audio/w-nomer.mp3",
+   "phrase_id": "grammar-031",
+   "phrase_ru": "Где ваш номер?",
+   "phrase_tr": "گْدْيِ ڤَاشْ نُومِيرْ",
+   "phrase_ar": "فين أوضتك؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "новое",
+   "translit": "نُوڤَايِه",
+   "audio": "/audio/w-novoe.mp3",
+   "phrase_id": "grammar-004",
+   "phrase_ru": "Это новое меню.",
+   "phrase_tr": "إِيتَا نُوڤَايِه مِينْيُو",
+   "phrase_ar": "دي منيو جديدة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "нужна",
+   "translit": "نُوژْنَا",
+   "audio": "/audio/w-nuzhna.mp3",
+   "phrase_id": "airport-036",
+   "phrase_ru": "Мне нужна вода.",
+   "phrase_tr": "مْنِيِ نُوژْنَا ڤُودَا",
+   "phrase_ar": "محتاج مية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "обгорел",
+   "translit": "أَبْگَارِيلْ",
+   "audio": "/audio/w-obgorel.mp3",
+   "phrase_id": "doctor-019",
+   "phrase_ru": "Я обгорел на солнце.",
+   "phrase_tr": "يَا أَبْگَارِيلْ نَا سُونْتْسِي",
+   "phrase_ar": "اتحرقت من الشمس",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "обмен",
+   "translit": "أَبْمِينْ",
+   "audio": "/audio/w-obmen.mp3",
+   "phrase_id": "airport-032",
+   "phrase_ru": "Где обмен валюты?",
+   "phrase_tr": "گْدْيِ أَبْمِينْ ڤَالْيُوتِى",
+   "phrase_ar": "فين الصرافة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "обучение",
+   "translit": "أُوبُوتْشِينِيِه",
+   "audio": "/audio/w-obuchenie.mp3",
+   "phrase_id": "job-interview-051",
+   "phrase_ru": "Есть обучение?",
+   "phrase_tr": "يِسْتْ أُوبُوتْشِينِيِه",
+   "phrase_ar": "فيه تدريب؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "очень",
+   "translit": "أُوتْشِنْ",
+   "audio": "/audio/w-ochen.mp3",
+   "phrase_id": "complaints-016",
+   "phrase_ru": "В номере очень жарко.",
+   "phrase_tr": "ڤْ نُومِيرِي أُوتْشِنْ ژَارْكَا",
+   "phrase_ar": "الأوضة حر أوي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "одиннадцать",
+   "translit": "أَدِينَاتْسَاتْ",
+   "audio": "/audio/w-odinnadtsat.mp3",
+   "phrase_id": "numbers-012",
+   "phrase_ru": "одиннадцать",
+   "phrase_tr": "أَدِينَاتْسَاتْ",
+   "phrase_ar": "حداشر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "одноместный",
+   "translit": "أَدْنَامْيِسْنِى",
+   "audio": "/audio/w-odnomestnyy.mp3",
+   "phrase_id": "hotel-reception-017",
+   "phrase_ru": "Одноместный или двухместный?",
+   "phrase_tr": "أَدْنَامْيِسْنِى إِيلِي دْڤُوخْمْيِسْنِى",
+   "phrase_ar": "فردية ولا مزدوجة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "официантом",
+   "translit": "أُوفِيتْسِيَانْتَمْ",
+   "audio": "/audio/w-ofitsiantom.mp3",
+   "phrase_id": "job-interview-005",
+   "phrase_ru": "Я работал официантом.",
+   "phrase_tr": "يَا رَابُوتَالْ أُوفِيتْسِيَانْتَمْ",
+   "phrase_ar": "اشتغلت ويتر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "оформить",
+   "translit": "أُوفَارْمِيتْ",
+   "audio": "/audio/w-oformit.mp3",
+   "phrase_id": "job-interview-046",
+   "phrase_ru": "Можно оформить документы?",
+   "phrase_tr": "مُوژْنَا أُوفَارْمِيتْ دَاكُومِينْتِى",
+   "phrase_ar": "ممكن تعملوا الورق؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "она",
+   "translit": "أَنَا",
+   "audio": "/audio/w-ona.mp3",
+   "phrase_id": "grammar-006",
+   "phrase_ru": "Она готова.",
+   "phrase_tr": "أَنَا گَاتُوڤَا",
+   "phrase_ar": "هي جاهزة",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "онлайн",
+   "translit": "أُنْلَايْنْ",
+   "audio": "/audio/w-onlayn.mp3",
+   "phrase_id": "bank-008",
+   "phrase_ru": "Можно открыть онлайн?",
+   "phrase_tr": "مُوژْنَا أَتْكْرِيتْ أُنْلَايْنْ",
+   "phrase_ar": "ممكن أفتح أونلاين؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "оператор",
+   "translit": "أُوپِيرَاتُورْ",
+   "audio": "/audio/w-operator.mp3",
+   "phrase_id": "phone-002",
+   "phrase_ru": "Какой оператор лучше?",
+   "phrase_tr": "كَاكُويْ أُوپِيرَاتُورْ لُوتْشِه",
+   "phrase_ar": "أنهي شبكة أحسن؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "оригинал",
+   "translit": "أُورِيگِينَالْ",
+   "audio": "/audio/w-original.mp3",
+   "phrase_id": "shopping-045",
+   "phrase_ru": "Это оригинал?",
+   "phrase_tr": "إِيتَا أُورِيگِينَالْ",
+   "phrase_ar": "ده أصلي؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "отдельно",
+   "translit": "أَتْدْيِلْنَا",
+   "audio": "/audio/w-otdelno.mp3",
+   "phrase_id": "taking-orders-029",
+   "phrase_ru": "Гарнир подать отдельно?",
+   "phrase_tr": "گَارْنِيرْ پَادَاتْ أَتْدْيِلْنَا",
+   "phrase_ar": "الجانبي أجيبه لوحده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "отель",
+   "translit": "أَتِيلْ",
+   "audio": "/audio/w-otel.mp3",
+   "phrase_id": "taxi-005",
+   "phrase_ru": "Отвезите меня в отель.",
+   "phrase_tr": "أَتْڤِيزِيتِي مِينْيَا ڤْ أَتِيلْ",
+   "phrase_ar": "وديني الفندق",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "откройте",
+   "translit": "أَتْكْرُويْتِي",
+   "audio": "/audio/w-otkroyte.mp3",
+   "phrase_id": "doctor-025",
+   "phrase_ru": "Откройте рот, пожалуйста.",
+   "phrase_tr": "أَتْكْرُويْتِي رُوتْ، بَاژَالُوسْتَا",
+   "phrase_ar": "افتح بقك لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "открыто",
+   "translit": "أَتْكْرِىتَا",
+   "audio": "/audio/w-otkryto.mp3",
+   "phrase_id": "shopping-008",
+   "phrase_ru": "Открыто до скольки?",
+   "phrase_tr": "أَتْكْرِىتَا دَا سْكُولْكِي",
+   "phrase_ar": "فاتح لحد كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "отлично",
+   "translit": "أَتْلِيتْشْنَا",
+   "audio": "/audio/w-otlichno.mp3",
+   "phrase_id": "restaurant-045",
+   "phrase_ru": "Спасибо, всё отлично.",
+   "phrase_tr": "سْپَاسِيبَا، فْسُّو أَتْلِيتْشْنَا",
+   "phrase_ar": "شكراً، كله تمام",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "отопление",
+   "translit": "أَتَاپْلِينِيِه",
+   "audio": "/audio/w-otoplenie.mp3",
+   "phrase_id": "problems-010",
+   "phrase_ru": "У меня не работает отопление.",
+   "phrase_tr": "أُو مِينْيَا نِيه رَابُوتَايِت أَتَاپْلِينِيِه",
+   "phrase_ar": "التدفئة مش شغالة.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пакет",
+   "translit": "پَاكِيتْ",
+   "audio": "/audio/w-paket.mp3",
+   "phrase_id": "shopping-031",
+   "phrase_ru": "У вас есть пакет?",
+   "phrase_tr": "أُو ڤَاسْ يِسْتْ پَاكِيتْ",
+   "phrase_ar": "عندك كيس؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пароль",
+   "translit": "پَارُولْ",
+   "audio": "/audio/w-parol.mp3",
+   "phrase_id": "complaints-042",
+   "phrase_ru": "Пароль от вай-фая.",
+   "phrase_tr": "پَارُولْ أَتْ ڤَايْ-فَايَا",
+   "phrase_ar": "باسورد الواي فاي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пару",
+   "translit": "پَارُو",
+   "audio": "/audio/w-paru.mp3",
+   "phrase_id": "taking-orders-003",
+   "phrase_ru": "Я подожду пару минут.",
+   "phrase_tr": "يَا پَادَژْدُو پَارُو مِينُوتْ",
+   "phrase_ar": "هستنى كام دقيقة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пенициллин",
+   "translit": "پِينِيتْسِيلِّينْ",
+   "audio": "/audio/w-penitsillin.mp3",
+   "phrase_id": "doctor-018",
+   "phrase_ru": "У меня аллергия на пенициллин.",
+   "phrase_tr": "أُو مِينْيَا أَلِّيرْگِيَا نَا پِينِيتْسِيلِّينْ",
+   "phrase_ar": "عندي حساسية من البنسلين",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пересадка",
+   "translit": "پِيرِيسَادْكَا",
+   "audio": "/audio/w-peresadka.mp3",
+   "phrase_id": "taxi-034",
+   "phrase_ru": "Где пересадка?",
+   "phrase_tr": "گْدْيِ پِيرِيسَادْكَا",
+   "phrase_ar": "فين التغيير؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "перевод",
+   "translit": "پِيرِڤُوتْ",
+   "audio": "/audio/w-perevod.mp3",
+   "phrase_id": "problems-017",
+   "phrase_ru": "Перевод не пришёл.",
+   "phrase_tr": "پِيرِيفُوتْ نِيه پرِيشُولْ",
+   "phrase_ar": "التحويل مجاش.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "перрон",
+   "translit": "پِيرُونْ",
+   "audio": "/audio/w-perron.mp3",
+   "phrase_id": "taxi-031",
+   "phrase_ru": "Какой перрон?",
+   "phrase_tr": "كَاكُويْ پِيرُونْ",
+   "phrase_ar": "رصيف كام؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "первом",
+   "translit": "پْيِرْڤَمْ",
+   "audio": "/audio/w-pervom.mp3",
+   "phrase_id": "hotel-reception-031",
+   "phrase_ru": "Завтрак на первом этаже.",
+   "phrase_tr": "زَاڤْتْرَاكْ نَا پْيِرْڤَمْ إِيتَاژِي",
+   "phrase_ar": "الفطار في الدور الأول",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пейте",
+   "translit": "پِيْتِي",
+   "audio": "/audio/w-peyte.mp3",
+   "phrase_id": "doctor-029",
+   "phrase_ru": "Пейте много воды.",
+   "phrase_tr": "پِيْتِي مْنُوگَا ڤُودِى",
+   "phrase_ar": "اشرب مية كتير",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пить",
+   "translit": "پِيتْ",
+   "audio": "/audio/w-pit.mp3",
+   "phrase_id": "waiters-sharm-016",
+   "phrase_ru": "Что будете пить?",
+   "phrase_tr": "شْتُو بُودِيتِي پِيتْ",
+   "phrase_ar": "هتشرب إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "питание",
+   "translit": "پِيتَانِيِه",
+   "audio": "/audio/w-pitanie.mp3",
+   "phrase_id": "job-interview-043",
+   "phrase_ru": "Есть питание?",
+   "phrase_tr": "يِسْتْ پِيتَانِيِه",
+   "phrase_ar": "فيه أكل؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "плачу",
+   "translit": "پْلَاتْشُو",
+   "audio": "/audio/w-plachu.mp3",
+   "phrase_id": "restaurant-035",
+   "phrase_ru": "Я плачу за всех.",
+   "phrase_tr": "يَا پْلَاتْشُو زَا فْسْيِخْ",
+   "phrase_ar": "أنا بدفع للكل",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "платить",
+   "translit": "پْلَاتِيتْ",
+   "audio": "/audio/w-platit.mp3",
+   "phrase_id": "housing-021",
+   "phrase_ru": "Можно платить картой?",
+   "phrase_tr": "مُوژْنَا پْلَاتِيتْ كَارْتَيْ",
+   "phrase_ar": "أقدر أدفعلك بالكارت؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "по-русски",
+   "translit": "پَا-رُوسْسْكِي",
+   "audio": "/audio/w-po-russki.mp3",
+   "phrase_id": "greetings-032",
+   "phrase_ru": "Как это по-русски?",
+   "phrase_tr": "كَاكْ إِيتَا پَا-رُوسْكِي",
+   "phrase_ar": "ده بالروسي إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "побольше",
+   "translit": "پَابُولْشِه",
+   "audio": "/audio/w-pobolshe.mp3",
+   "phrase_id": "shopping-011",
+   "phrase_ru": "У вас есть побольше?",
+   "phrase_tr": "أُو ڤَاسْ يِسْتْ پَابُولْشِه",
+   "phrase_ar": "عندك أكبر؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "почему",
+   "translit": "پَاتشِمُو",
+   "audio": "/audio/w-pochemu.mp3",
+   "phrase_id": "complaints-066",
+   "phrase_ru": "Почему здесь два раза?",
+   "phrase_tr": "پَاتشِمُو زْدِيسْ دْڤَا رَازَا",
+   "phrase_ar": "ليه ده مكرر مرتين؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "починить",
+   "translit": "پَاتْشِينِيتْ",
+   "audio": "/audio/w-pochinit.mp3",
+   "phrase_id": "housing-035",
+   "phrase_ru": "Нужно починить.",
+   "phrase_tr": "نُوژْنَا پَاتْشِينِيتْ",
+   "phrase_ar": "محتاج يتصلح",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "подарок",
+   "translit": "پَادَارَكْ",
+   "audio": "/audio/w-podarok.mp3",
+   "phrase_id": "shopping-005",
+   "phrase_ru": "Я ищу подарок.",
+   "phrase_tr": "يَا إِيشُّو پَادَارَكْ",
+   "phrase_ar": "بدور على هدية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "подать",
+   "translit": "پَادَاتْ",
+   "audio": "/audio/w-podat.mp3",
+   "phrase_id": "taking-orders-029",
+   "phrase_ru": "Гарнир подать отдельно?",
+   "phrase_tr": "گَارْنِيرْ پَادَاتْ أَتْدْيِلْنَا",
+   "phrase_ar": "الجانبي أجيبه لوحده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "подешевле",
+   "translit": "پَادِيشِيڤْلِيِه",
+   "audio": "/audio/w-podeshevle.mp3",
+   "phrase_id": "housing-023",
+   "phrase_ru": "Можно подешевле?",
+   "phrase_tr": "مُوژْنَا پَادِيشِيڤْلِيِه",
+   "phrase_ar": "ممكن أرخص؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "подходит",
+   "translit": "پَادْخُودِيتْ",
+   "audio": "/audio/w-podkhodit.mp3",
+   "phrase_id": "shopping-026",
+   "phrase_ru": "Мне это не подходит.",
+   "phrase_tr": "مْنِيِ إِيتَا نِيِ پَادْخُودِيتْ",
+   "phrase_ar": "ده مش مناسب ليا",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "подключается",
+   "translit": "پَادْكْلْيُوتْشَايِتْسَا",
+   "audio": "/audio/w-podklyuchaetsya.mp3",
+   "phrase_id": "phone-014",
+   "phrase_ru": "Не подключается.",
+   "phrase_tr": "نِيِ پَادْكْلْيُوتْشَايِتْسَا",
+   "phrase_ar": "مش بيتوصل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "подключиться",
+   "translit": "پَادْكْلْيُوتْشِيتْسَا",
+   "audio": "/audio/w-podklyuchitsya.mp3",
+   "phrase_id": "phone-013",
+   "phrase_ru": "Как подключиться?",
+   "phrase_tr": "كَاكْ پَادْكْلْيُوتْشِيتْسَا",
+   "phrase_ar": "أوصله إزاي؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "подождите",
+   "translit": "پَادَژْدِيتِي",
+   "audio": "/audio/w-podozhdite.mp3",
+   "phrase_id": "taxi-008",
+   "phrase_ru": "Подождите меня, пожалуйста.",
+   "phrase_tr": "پَادَژْدِيتِي مِينْيَا، بَاژَالُوسْتَا",
+   "phrase_ar": "استنى عليّ لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "подожду",
+   "translit": "پَادَژْدُو",
+   "audio": "/audio/w-podozhdu.mp3",
+   "phrase_id": "taking-orders-003",
+   "phrase_ru": "Я подожду пару минут.",
+   "phrase_tr": "يَا پَادَژْدُو پَارُو مِينُوتْ",
+   "phrase_ar": "هستنى كام دقيقة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "подпишите",
+   "translit": "پَاتْپِيشِيتِي",
+   "audio": "/audio/w-podpishite.mp3",
+   "phrase_id": "housing-044",
+   "phrase_ru": "Подпишите здесь.",
+   "phrase_tr": "پَاتْپِيشِيتِي زْدْيِسْ",
+   "phrase_ar": "امضي هنا",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "подумаю",
+   "translit": "پَادُومَايُو",
+   "audio": "/audio/w-podumayu.mp3",
+   "phrase_id": "shopping-025",
+   "phrase_ru": "Я подумаю.",
+   "phrase_tr": "يَا پَادُومَايُو",
+   "phrase_ar": "هفكر",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "поезд",
+   "translit": "پَايِيزْدْ",
+   "audio": "/audio/w-poezd.mp3",
+   "phrase_id": "taxi-030",
+   "phrase_ru": "Во сколько поезд?",
+   "phrase_tr": "ڤَاسْكُولْكَا پُويِيزْدْ",
+   "phrase_ar": "القطر الساعة كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "поездка",
+   "translit": "پُويِيزْدْكَا",
+   "audio": "/audio/w-poezdka.mp3",
+   "phrase_id": "taxi-022",
+   "phrase_ru": "Одна поездка.",
+   "phrase_tr": "أَدْنَا پُويِيزْدْكَا",
+   "phrase_ar": "تذكرة مشوار واحد",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "погода",
+   "translit": "پَاكُودَا",
+   "audio": "/audio/w-pogoda.mp3",
+   "phrase_id": "greetings-037",
+   "phrase_ru": "Хорошая погода сегодня.",
+   "phrase_tr": "خَارُوشَايَا پَاكُودَا سِڤُودْنِيَا",
+   "phrase_ar": "الجو حلو النهاردة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "поговорите",
+   "translit": "پَاگَاڤَارِيتِي",
+   "audio": "/audio/w-pogovorite.mp3",
+   "phrase_id": "housing-041",
+   "phrase_ru": "Поговорите с соседями.",
+   "phrase_tr": "پَاگَاڤَارِيتِي سْ سَاسْيِدْيَامِي",
+   "phrase_ar": "اتكلم مع الجيران",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "покрепче",
+   "translit": "پَاكْرِيپْتشِ",
+   "audio": "/audio/w-pokrepche.mp3",
+   "phrase_id": "taking-orders-012",
+   "phrase_ru": "Что-нибудь покрепче?",
+   "phrase_tr": "شْتُو-نِيبُوتْ پَاكْرْيِيپْتْشِي",
+   "phrase_ar": "حاجة أقوى؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "поликлиника",
+   "translit": "پَالِيكْلِينِيكَا",
+   "audio": "/audio/w-poliklinika.mp3",
+   "phrase_id": "doctor-004",
+   "phrase_ru": "Где поликлиника?",
+   "phrase_tr": "گْدْيِ پَالِيكْلِينِيكَا",
+   "phrase_ar": "فين العيادة؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "полиция",
+   "translit": "پَالِيتْسِيَا",
+   "audio": "/audio/w-politsiya.mp3",
+   "phrase_id": "emergency-013",
+   "phrase_ru": "Где полиция?",
+   "phrase_tr": "گْدْيِ پَالِيتْسِيَا",
+   "phrase_ar": "فين البوليس؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "полицию",
+   "translit": "پَالِيتْسِيُو",
+   "audio": "/audio/w-politsiyu.mp3",
+   "phrase_id": "airport-044",
+   "phrase_ru": "Вызовите полицию.",
+   "phrase_tr": "ڤِىزَاڤِيتِي پَالِيتْسِيُو",
+   "phrase_ar": "نادي البوليس",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "полотенца",
+   "translit": "پَالَاتْيِينْتْسَا",
+   "audio": "/audio/w-polotentsa.mp3",
+   "phrase_id": "hotel-reception-043",
+   "phrase_ru": "Нужно поменять полотенца.",
+   "phrase_tr": "نُوژْنَا پَامِينْيَاتْ پَالَاتْيِينْتْسَا",
+   "phrase_ar": "محتاج تغيير الفوط",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "полотенце",
+   "translit": "پَالَاتْيِينْتْسِه",
+   "audio": "/audio/w-polotentse.mp3",
+   "phrase_id": "hotel-reception-042",
+   "phrase_ru": "Я принесу вам полотенце.",
+   "phrase_tr": "يَا پْرِينِيسُو ڤَامْ پَالَاتْيِينْتْسِه",
+   "phrase_ar": "هجيبلك فوطة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "получше",
+   "translit": "پَالُوتْشِه",
+   "audio": "/audio/w-poluchshe.mp3",
+   "phrase_id": "taking-orders-024",
+   "phrase_ru": "Прожарьте, пожалуйста, получше.",
+   "phrase_tr": "پْرَاژَارْتِي، بَاژَالُوسْتَا، پَالُوتْشِه",
+   "phrase_ar": "خليه مستوي كويس لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пользуйтесь",
+   "translit": "پُولْزُويْتِيسْ",
+   "audio": "/audio/w-polzuytes.mp3",
+   "phrase_id": "emergency-040",
+   "phrase_ru": "Не пользуйтесь лифтом.",
+   "phrase_tr": "نِيِ پُولْزُويْتِيسْ لِيفْتَمْ",
+   "phrase_ar": "متستخدمش الأسانسير",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "помочь",
+   "translit": "بَامُوتْشْ",
+   "audio": "/audio/w-pomoch.mp3",
+   "phrase_id": "hotel-reception-002",
+   "phrase_ru": "Чем я могу вам помочь?",
+   "phrase_tr": "تْشِيمْ يَا مَاگُو ڤَامْ بَامُوتْشْ",
+   "phrase_ar": "أقدر أساعدك في إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "помогите",
+   "translit": "پَامَگِيتِي",
+   "audio": "/audio/w-pomogite.mp3",
+   "phrase_id": "doctor-040",
+   "phrase_ru": "Помогите!",
+   "phrase_tr": "پَامَگِيتِي",
+   "phrase_ar": "ساعدوني!",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "помогу",
+   "translit": "پَامَگُو",
+   "audio": "/audio/w-pomogu.mp3",
+   "phrase_id": "hotel-reception-037",
+   "phrase_ru": "Я помогу с багажом.",
+   "phrase_tr": "يَا پَامَگُو سْ بَاگَاژُومْ",
+   "phrase_ar": "هساعدك في الشنط",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "помощь",
+   "translit": "پُومَاشّ",
+   "audio": "/audio/w-pomoshch.mp3",
+   "phrase_id": "airport-049",
+   "phrase_ru": "Мне нужна помощь.",
+   "phrase_tr": "مْنِيِ نُوژْنَا پُومَاشّ",
+   "phrase_ar": "محتاج مساعدة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "понедельника",
+   "translit": "پَانِيدْيِلْنِيكَا",
+   "audio": "/audio/w-ponedelnika.mp3",
+   "phrase_id": "job-interview-034",
+   "phrase_ru": "Я свободен с понедельника.",
+   "phrase_tr": "يَا سْڤَابُودِينْ سْ پَانِيدْيِلْنِيكَا",
+   "phrase_ar": "فاضي من الاتنين",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "понимаю",
+   "translit": "پَانِيمَايُو",
+   "audio": "/audio/w-ponimayu.mp3",
+   "phrase_id": "airport-051",
+   "phrase_ru": "Я не понимаю.",
+   "phrase_tr": "يَا نِيِ پَانِيمَايُو",
+   "phrase_ar": "مش فاهم",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "понос",
+   "translit": "پَانُوسْ",
+   "audio": "/audio/w-ponos.mp3",
+   "phrase_id": "doctor-017",
+   "phrase_ru": "У меня понос.",
+   "phrase_tr": "أُو مِينْيَا پَانُوسْ",
+   "phrase_ar": "عندي إسهال",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пополнил",
+   "translit": "پَاپُولْنِيلْ",
+   "audio": "/audio/w-popolnil.mp3",
+   "phrase_id": "phone-022",
+   "phrase_ru": "Я пополнил вчера.",
+   "phrase_tr": "يَا پَاپُولْنِيلْ ڤْتْشِيرَا",
+   "phrase_ar": "شحنت إمبارح",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пополнить",
+   "translit": "پَاپُولْنِيتْ",
+   "audio": "/audio/w-popolnit.mp3",
+   "phrase_id": "phone-017",
+   "phrase_ru": "Как пополнить счёт?",
+   "phrase_tr": "كَاكْ پَاپُولْنِيتْ شُّوتْ",
+   "phrase_ar": "أشحن الرصيد إزاي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "порций",
+   "translit": "پُورْتْسِى",
+   "audio": "/audio/w-portsiy.mp3",
+   "phrase_id": "taking-orders-015",
+   "phrase_ru": "Сколько порций?",
+   "phrase_tr": "سْكُولْكَا پُورْتْسِى",
+   "phrase_ar": "كام طبق؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "порция",
+   "translit": "پُورْتْسِيَا",
+   "audio": "/audio/w-portsiya.mp3",
+   "phrase_id": "waiters-sharm-027",
+   "phrase_ru": "Порция большая.",
+   "phrase_tr": "پُورْتْسِيَا بَالْشَايَه",
+   "phrase_ar": "الطبق كبير",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "посадочный",
+   "translit": "پَاسَادَاتْشْنِى",
+   "audio": "/audio/w-posadochnyy.mp3",
+   "phrase_id": "airport-008",
+   "phrase_ru": "Вот ваш посадочный талон.",
+   "phrase_tr": "ڤُوتْ ڤَاشْ پَاسَادَاتْشْنِى تَالُونْ",
+   "phrase_ar": "دي بطاقة الصعود",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "посидим",
+   "translit": "پَاسِيدِيمْ",
+   "audio": "/audio/w-posidim.mp3",
+   "phrase_id": "restaurant-048",
+   "phrase_ru": "Мы ещё посидим.",
+   "phrase_tr": "مِى يِشُّو پَاسِيدِيمْ",
+   "phrase_ar": "هنقعد شوية كمان",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "после",
+   "translit": "پُوسْلِي",
+   "audio": "/audio/w-posle.mp3",
+   "phrase_id": "doctor-036",
+   "phrase_ru": "До еды или после еды?",
+   "phrase_tr": "دَا يِدِى إِيلِي پُوسْلِي يِدِى",
+   "phrase_ar": "قبل الأكل ولا بعده؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "последняя",
+   "translit": "پَاسْلِيدْنِيَايَا",
+   "audio": "/audio/w-poslednyaya.mp3",
+   "phrase_id": "shopping-023",
+   "phrase_ru": "Это последняя цена?",
+   "phrase_tr": "إِيتَا پَاسْلِيدْنِيَايَا تْسِينَا",
+   "phrase_ar": "ده آخر سعر؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "поставьте",
+   "translit": "پَاسْتَاڤْتِي",
+   "audio": "/audio/w-postavte.mp3",
+   "phrase_id": "airport-006",
+   "phrase_ru": "Поставьте сумку на весы.",
+   "phrase_tr": "پَاسْتَاڤْتِي سُومْكُو نَا ڤْيِسِى",
+   "phrase_ar": "حط الشنطة على الميزان",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "постное",
+   "translit": "پُوسْنَايِه",
+   "audio": "/audio/w-postnoe.mp3",
+   "phrase_id": "restaurant-012",
+   "phrase_ru": "Есть постное?",
+   "phrase_tr": "يِسْتْ پُوسْنَايِه",
+   "phrase_ar": "فيه صيامي؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "потерялся",
+   "translit": "پَاتْيِرْيَالْسْيَا",
+   "audio": "/audio/w-poteryalsya.mp3",
+   "phrase_id": "airport-022",
+   "phrase_ru": "Мой чемодан потерялся.",
+   "phrase_tr": "مُويْ تْشِيمَادَانْ پَاتْيِرْيَالْسْيَا",
+   "phrase_ar": "شنطتي ضاعت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "повара",
+   "translit": "پُوڤَارَا",
+   "audio": "/audio/w-povara.mp3",
+   "phrase_id": "taking-orders-036",
+   "phrase_ru": "Я уточню у повара.",
+   "phrase_tr": "يَا أُوتَاتْشْنْيُو أُو پُوڤَارَا",
+   "phrase_ar": "هسأل الشيف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "повторяю",
+   "translit": "پَڤْتُورْيَايُو",
+   "audio": "/audio/w-povtoryayu.mp3",
+   "phrase_id": "taking-orders-037",
+   "phrase_ru": "Повторяю ваш заказ.",
+   "phrase_tr": "پَڤْتُورْيَايُو ڤَاشْ زَاكَاسْ",
+   "phrase_ar": "بأعيد طلبك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "поздний",
+   "translit": "پُوزْنِيْ",
+   "audio": "/audio/w-pozdniy.mp3",
+   "phrase_id": "hotel-reception-041",
+   "phrase_ru": "Можно поздний выезд?",
+   "phrase_tr": "مُوژْنَا پُوزْنِيْ ڤِيِيزْدْ",
+   "phrase_ar": "ممكن خروج متأخر؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пожалуйста",
+   "translit": "بَاژَالُوسْتَا",
+   "audio": "/audio/w-pozhaluysta.mp3",
+   "phrase_id": "hotel-reception-004",
+   "phrase_ru": "Ваше имя, пожалуйста.",
+   "phrase_tr": "ڤَاشِه إِيمْيَا، بَاژَالُوسْتَا",
+   "phrase_ar": "اسمك لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пожар",
+   "translit": "پَاژَارْ",
+   "audio": "/audio/w-pozhar.mp3",
+   "phrase_id": "emergency-037",
+   "phrase_ru": "Пожар! Вызовите пожарных!",
+   "phrase_tr": "پَاژَارْ! ڤِىزَاڤِيتِي پَاژَارْنِىخْ",
+   "phrase_ar": "حريقة! نادي المطافي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пожарных",
+   "translit": "پَاژَارْنِىخْ",
+   "audio": "/audio/w-pozharnykh.mp3",
+   "phrase_id": "emergency-037",
+   "phrase_ru": "Пожар! Вызовите пожарных!",
+   "phrase_tr": "پَاژَارْ! ڤِىزَاڤِيتِي پَاژَارْنِىخْ",
+   "phrase_ar": "حريقة! نادي المطافي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "поживаете",
+   "translit": "پَاژِىڤَايِتِي",
+   "audio": "/audio/w-pozhivaete.mp3",
+   "phrase_id": "greetings-008",
+   "phrase_ru": "Как вы поживаете?",
+   "phrase_tr": "كَاكْ ڤِى پَاژِىڤَايِتِي",
+   "phrase_ar": "إيه أخبارك؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "познакомиться",
+   "translit": "پَازْنَاكُومِيتْسَا",
+   "audio": "/audio/w-poznakomitsya.mp3",
+   "phrase_id": "greetings-050",
+   "phrase_ru": "Приятно было познакомиться.",
+   "phrase_tr": "پْرِيْيَاتْنَا بِلَا پَازْنَاكُومِيتْسَا",
+   "phrase_ar": "كان يوم جميل لما عرفتك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "позовите",
+   "translit": "پَازَاڤِيتِي",
+   "audio": "/audio/w-pozovite.mp3",
+   "phrase_id": "restaurant-027",
+   "phrase_ru": "Позовите менеджера, пожалуйста.",
+   "phrase_tr": "پَازَاڤِيتِي مِينِيدْژِرَا، بَاژَالُوسْتَا",
+   "phrase_ar": "نادي المدير لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "позову",
+   "translit": "پَازَڤُو",
+   "audio": "/audio/w-pozovu.mp3",
+   "phrase_id": "complaints-071",
+   "phrase_ru": "Я позову менеджера.",
+   "phrase_tr": "يَا پَازَڤُو مِينِيدْژِرَا",
+   "phrase_ar": "هنادي المدير",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "позвонить",
+   "translit": "پَازْڤَانِيتْ",
+   "audio": "/audio/w-pozvonit.mp3",
+   "phrase_id": "problems-008",
+   "phrase_ru": "Можно позвонить в университет?",
+   "phrase_tr": "مُوژْنَا پَازْڤَانِيتْ ڤْ أُونِڤِيرْسِيتِيت؟",
+   "phrase_ar": "ممكن أتصل بالجامعة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "позвоню",
+   "translit": "پَازْڤَانْيُو",
+   "audio": "/audio/w-pozvonyu.mp3",
+   "phrase_id": "job-interview-054",
+   "phrase_ru": "Я вам позвоню.",
+   "phrase_tr": "يَا ڤَامْ پَازْڤَانْيُو",
+   "phrase_ar": "هكلمك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "представитель",
+   "translit": "پْرِيدْسْتَاڤِيتِيلْ",
+   "audio": "/audio/w-predstavitel.mp3",
+   "phrase_id": "airport-048",
+   "phrase_ru": "Где представитель авиакомпании?",
+   "phrase_tr": "گْدْيِ پْرِيدْسْتَاڤِيتِيلْ أَفِيَاكَامْپَانِي",
+   "phrase_ar": "فين مندوب الشركة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "придёте",
+   "translit": "پْرِيدْيُوتِي",
+   "audio": "/audio/w-pridyote.mp3",
+   "phrase_id": "housing-037",
+   "phrase_ru": "Когда вы придёте?",
+   "phrase_tr": "كَاكْدَا ڤِى پْرِيدْيُوتِي",
+   "phrase_ar": "هتيجي إمتى؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "приехал",
+   "translit": "پْرِيْيِخَالْ",
+   "audio": "/audio/w-priekhal.mp3",
+   "phrase_id": "airport-014",
+   "phrase_ru": "Я приехал работать.",
+   "phrase_tr": "يَا پْرِيْيِخَالْ رَابُوتَاتْ",
+   "phrase_ar": "جاي أشتغل",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "приехали",
+   "translit": "پْرِيْيِخَالِي",
+   "audio": "/audio/w-priekhali.mp3",
+   "phrase_id": "taxi-016",
+   "phrase_ru": "Приехали?",
+   "phrase_tr": "پْرِيْيِخَالِي",
+   "phrase_ar": "وصلنا؟",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "приехать",
+   "translit": "پْرِيْيِخَاتْ",
+   "audio": "/audio/w-priekhat.mp3",
+   "phrase_id": "housing-005",
+   "phrase_ru": "Когда можно приехать?",
+   "phrase_tr": "كَاكْدَا مُوژْنَا پْرِيْيِخَاتْ",
+   "phrase_ar": "أمتى أقدر آجي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пригласили",
+   "translit": "پْرِيگْلَاسِيلِي",
+   "audio": "/audio/w-priglasili.mp3",
+   "phrase_id": "job-interview-002",
+   "phrase_ru": "Спасибо, что пригласили.",
+   "phrase_tr": "سْپَاسِيبَا، شْتُو پْرِيگْلَاسِيلِي",
+   "phrase_ar": "شكراً إنك عزمتني",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "приготовить",
+   "translit": "پْرِيگَاتُوڤِيتْ",
+   "audio": "/audio/w-prigotovit.mp3",
+   "phrase_id": "taking-orders-021",
+   "phrase_ru": "Как вам приготовить?",
+   "phrase_tr": "كَاكْ ڤَامْ پْرِيگَاتُوڤِيتْ",
+   "phrase_ar": "أعمله إزاي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "приходит",
+   "translit": "پْرِيخُودِيتْ",
+   "audio": "/audio/w-prikhodit.mp3",
+   "phrase_id": "bank-040",
+   "phrase_ru": "Код не приходит.",
+   "phrase_tr": "كُوتْ نِيِ پْرِيخُودِيتْ",
+   "phrase_ar": "الكود مجاش",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "приходите",
+   "translit": "پْرِيخَادِيتِي",
+   "audio": "/audio/w-prikhodite.mp3",
+   "phrase_id": "waiters-sharm-053",
+   "phrase_ru": "Спасибо, приходите ещё!",
+   "phrase_tr": "سْپَاسِيبَا، پْرِيخَادِيتِي يِشُّو",
+   "phrase_ar": "شكراً، تعالى تاني",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "приложение",
+   "translit": "پْرِيلُوژِينِيِه",
+   "audio": "/audio/w-prilozhenie.mp3",
+   "phrase_id": "bank-038",
+   "phrase_ru": "Приложение не работает.",
+   "phrase_tr": "پْرِيلُوژِينِيِه نِيِ رَابُوتَايِتْ",
+   "phrase_ar": "الأبلكيشن مش شغال",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "примерить",
+   "translit": "پْرِيمِيرِيتْ",
+   "audio": "/audio/w-primerit.mp3",
+   "phrase_id": "shopping-007",
+   "phrase_ru": "Можно примерить?",
+   "phrase_tr": "مُوژْنَا پْرِيمِيرِيتْ",
+   "phrase_ar": "ممكن أقيس؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "примерочная",
+   "translit": "پْرِيمِيرَاتْشْنَايَا",
+   "audio": "/audio/w-primerochnaya.mp3",
+   "phrase_id": "shopping-006",
+   "phrase_ru": "Где примерочная?",
+   "phrase_tr": "گْدْيِ پْرِيمِيرَاتْشْنَايَا",
+   "phrase_ar": "فين غرفة القياس؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "принесите",
+   "translit": "بْرِينِيسِيتِي",
+   "audio": "/audio/w-prinesite.mp3",
+   "phrase_id": "hotel-reception-040",
+   "phrase_ru": "Принесите ещё полотенца, пожалуйста.",
+   "phrase_tr": "بْرِينِيسِيتِي يِشُّو پَالَاتْيِينْتْسَا، بَاژَالُوسْتَا",
+   "phrase_ar": "هات فوط كمان لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "принесу",
+   "translit": "پْرِينِيسُو",
+   "audio": "/audio/w-prinesu.mp3",
+   "phrase_id": "hotel-reception-042",
+   "phrase_ru": "Я принесу вам полотенце.",
+   "phrase_tr": "يَا پْرِينِيسُو ڤَامْ پَالَاتْيِينْتْسِه",
+   "phrase_ar": "هجيبلك فوطة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "принимать",
+   "translit": "پْرِينِيمَاتْ",
+   "audio": "/audio/w-prinimat.mp3",
+   "phrase_id": "doctor-035",
+   "phrase_ru": "Как принимать?",
+   "phrase_tr": "كَاكْ پْرِينِيمَاتْ",
+   "phrase_ar": "آخده إزاي؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "принимайте",
+   "translit": "پْرِينِيمَايْتِي",
+   "audio": "/audio/w-prinimayte.mp3",
+   "phrase_id": "doctor-028",
+   "phrase_ru": "Принимайте два раза в день.",
+   "phrase_tr": "پْرِينِيمَايْتِي دْڤَا رَازَا ڤْ دْيِنْ",
+   "phrase_ar": "خده مرتين في اليوم",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "принят",
+   "translit": "پْرِينْيَاتْ",
+   "audio": "/audio/w-prinyat.mp3",
+   "phrase_id": "taking-orders-042",
+   "phrase_ru": "Заказ принят.",
+   "phrase_tr": "زَاكَاسْ پْرِينْيَاتْ",
+   "phrase_ar": "تم استلام الطلب",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "принять",
+   "translit": "پْرِينْيَاتْ",
+   "audio": "/audio/w-prinyat-2.mp3",
+   "phrase_id": "taking-orders-001",
+   "phrase_ru": "Можно принять заказ?",
+   "phrase_tr": "مُوژْنَا پْرِينْيَاتْ زَاكَاسْ",
+   "phrase_ar": "أقدر آخد طلبك؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "присаживайтесь",
+   "translit": "بْرِيسَاژِيفَايْتِيسْ",
+   "audio": "/audio/w-prisazhivaytes.mp3",
+   "phrase_id": "hotel-reception-007",
+   "phrase_ru": "Присаживайтесь, пожалуйста.",
+   "phrase_tr": "بْرِيسَاژِيفَايْتِيسْ، بَاژَالُوسْتَا",
+   "phrase_ar": "اتفضل اقعد",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "пришли",
+   "translit": "پْرِيشْلِي",
+   "audio": "/audio/w-prishli.mp3",
+   "phrase_id": "phone-021",
+   "phrase_ru": "Деньги не пришли.",
+   "phrase_tr": "دْنْيِگِي نِيِ پْرِيشْلِي",
+   "phrase_ar": "الفلوس مجاتش",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "привет",
+   "translit": "پْرِيْڤْيِتْ",
+   "audio": "/audio/w-privet.mp3",
+   "phrase_id": "greetings-002",
+   "phrase_ru": "Привет!",
+   "phrase_tr": "پْرِيْڤْيِتْ",
+   "phrase_ar": "أهلاً",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "приёмное",
+   "translit": "پْرِيْيُومْنَايِه",
+   "audio": "/audio/w-priyomnoe.mp3",
+   "phrase_id": "doctor-047",
+   "phrase_ru": "Где приёмное отделение?",
+   "phrase_tr": "گْدْيِ پْرِيْيُومْنَايِه أَتْدْيِلِينِيِه",
+   "phrase_ar": "فين الطوارئ؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пробки",
+   "translit": "پْرُوپْكِي",
+   "audio": "/audio/w-probki.mp3",
+   "phrase_id": "taxi-048",
+   "phrase_ru": "Пробки?",
+   "phrase_tr": "پْرُوپْكِي",
+   "phrase_ar": "فيه زحمة؟",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "проходит",
+   "translit": "پْرَاخُودِيتْ",
+   "audio": "/audio/w-prokhodit.mp3",
+   "phrase_id": "shopping-034",
+   "phrase_ru": "Оплата картой не проходит.",
+   "phrase_tr": "أُوپْلَاتَا كَارْتَيْ نِيِ پْرَاخُودِيتْ",
+   "phrase_ar": "الدفع بالكارت مش بيمشي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "проходите",
+   "translit": "بْرَخَادِيتِي",
+   "audio": "/audio/w-prokhodite.mp3",
+   "phrase_id": "waiters-sharm-005",
+   "phrase_ru": "Проходите, пожалуйста.",
+   "phrase_tr": "بْرَخَادِيتِي، بَاژَالُوسْتَا",
+   "phrase_ar": "اتفضل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "пропал",
+   "translit": "پْرَاپَالْ",
+   "audio": "/audio/w-propal.mp3",
+   "phrase_id": "airport-027",
+   "phrase_ru": "У меня пропал телефон.",
+   "phrase_tr": "أُو مِينْيَا پْرَاپَالْ تِيلِيفُونْ",
+   "phrase_ar": "تليفوني ضاع",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "просто",
+   "translit": "پْرُوسْتَا",
+   "audio": "/audio/w-prosto.mp3",
+   "phrase_id": "shopping-002",
+   "phrase_ru": "Я просто смотрю.",
+   "phrase_tr": "يَا پْرُوسْتَا سْمَاتْرْيُو",
+   "phrase_ar": "بتفرج بس",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "проверю",
+   "translit": "پْرَاڤِيريُو",
+   "audio": "/audio/w-proveryu.mp3",
+   "phrase_id": "complaints-011",
+   "phrase_ru": "Я проверю и вернусь.",
+   "phrase_tr": "يَا پْرَاڤِيريُو إِي ڤِيرْنُوسْ",
+   "phrase_ar": "هراجع وأرجعلك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "прожарить",
+   "translit": "پْرَاژَارِيتْ",
+   "audio": "/audio/w-prozharit.mp3",
+   "phrase_id": "taking-orders-023",
+   "phrase_ru": "Сильно прожарить или с кровью?",
+   "phrase_tr": "سِيلْنَا پْرَاژَارِيتْ إِيلِي سْ كْرُوڤْيُو",
+   "phrase_ar": "مستوي كويس ولا دم؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "прожарку",
+   "translit": "پْرَاژَارْكُو",
+   "audio": "/audio/w-prozharku.mp3",
+   "phrase_id": "taking-orders-022",
+   "phrase_ru": "Какую прожарку?",
+   "phrase_tr": "كَاكُويُو پْرَاژَارْكُو",
+   "phrase_ar": "مستوي إزاي؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "прожарьте",
+   "translit": "پْرَاژَارْتِي",
+   "audio": "/audio/w-prozharte.mp3",
+   "phrase_id": "taking-orders-024",
+   "phrase_ru": "Прожарьте, пожалуйста, получше.",
+   "phrase_tr": "پْرَاژَارْتِي، بَاژَالُوسْتَا، پَالُوتْشِه",
+   "phrase_ar": "خليه مستوي كويس لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "пути",
+   "translit": "پُوتِي",
+   "audio": "/audio/w-puti.mp3",
+   "phrase_id": "waiters-sharm-055",
+   "phrase_ru": "Счастливого пути!",
+   "phrase_tr": "شَّاسْلِيفَاگَا پُوتِي",
+   "phrase_ar": "رحلة سعيدة",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "пятьдесят",
+   "translit": "پِتْدِيسْيَتْ",
+   "audio": "/audio/w-pyatdesyat.mp3",
+   "phrase_id": "numbers-024",
+   "phrase_ru": "пятьдесят",
+   "phrase_tr": "پِتْدِيسْيَاتْ",
+   "phrase_ar": "خمسين",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "работаем",
+   "translit": "رَابُوتَايِمْ",
+   "audio": "/audio/w-rabotaem.mp3",
+   "phrase_id": "grammar-019",
+   "phrase_ru": "Мы работаем.",
+   "phrase_tr": "مِى رَابُوتَايِمْ",
+   "phrase_ar": "إحنا بنشتغل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "работаешь",
+   "translit": "رَابُوتَايِشْ",
+   "audio": "/audio/w-rabotaesh.mp3",
+   "phrase_id": "grammar-016",
+   "phrase_ru": "Ты работаешь.",
+   "phrase_tr": "تِى رَابُوتَايِشْ",
+   "phrase_ar": "إنت بتشتغل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "работает",
+   "translit": "رَابُوتَايِتْ",
+   "audio": "/audio/w-rabotaet.mp3",
+   "phrase_id": "complaints-046",
+   "phrase_ru": "Это не работает.",
+   "phrase_tr": "إِيتَا نِيِ رَابُوتَايِتْ",
+   "phrase_ar": "ده مش شغال",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "работал",
+   "translit": "رَابُوتَالْ",
+   "audio": "/audio/w-rabotal.mp3",
+   "phrase_id": "job-interview-007",
+   "phrase_ru": "Я работал в отеле.",
+   "phrase_tr": "يَا رَابُوتَالْ ڤْ أَتِيلْ",
+   "phrase_ar": "اشتغلت في فندق",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "работала",
+   "translit": "رَابُوتَالَا",
+   "audio": "/audio/w-rabotala.mp3",
+   "phrase_id": "job-interview-008",
+   "phrase_ru": "Я работала в отеле.",
+   "phrase_tr": "يَا رَابُوتَالَا ڤْ أُوتِيلِي.",
+   "phrase_ar": "اشتغلت في فندق",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "работали",
+   "translit": "رَابُوتَالِي",
+   "audio": "/audio/w-rabotali.mp3",
+   "phrase_id": "job-interview-013",
+   "phrase_ru": "Где вы работали?",
+   "phrase_tr": "گْدْيِ ڤِى رَابُوتَالِي",
+   "phrase_ar": "اشتغلت فين؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "работают",
+   "translit": "رَابُوتَايُوتْ",
+   "audio": "/audio/w-rabotayut.mp3",
+   "phrase_id": "grammar-021",
+   "phrase_ru": "Они работают.",
+   "phrase_tr": "أَنِي رَابُوتَايُوتْ",
+   "phrase_ar": "هما بيشتغلوا",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "ранен",
+   "translit": "رَانِينْ",
+   "audio": "/audio/w-ranen.mp3",
+   "phrase_id": "emergency-041",
+   "phrase_ru": "Кто-то ранен.",
+   "phrase_tr": "كْتُو-تُو رَانِينْ",
+   "phrase_ar": "فيه حد مصاب",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "расплатиться",
+   "translit": "رَاسْپْلَاتِيتْسَا",
+   "audio": "/audio/w-rasplatitsya.mp3",
+   "phrase_id": "bank-050",
+   "phrase_ru": "Можно расплатиться картой?",
+   "phrase_tr": "مُوژْنَا رَاسْپْلَاتِيتْسَا كَارْتَيْ",
+   "phrase_ar": "أقدر أسدد بالكارت؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "расскажите",
+   "translit": "رَاسْكَژِيتِي",
+   "audio": "/audio/w-rasskazhite.mp3",
+   "phrase_id": "job-interview-012",
+   "phrase_ru": "Расскажите о себе.",
+   "phrase_tr": "رَاسْكَژِيتِي أَ سِيبِي",
+   "phrase_ar": "احكيلي عن نفسك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "раз",
+   "translit": "رَازْ",
+   "audio": "/audio/w-raz.mp3",
+   "phrase_id": "complaints-013",
+   "phrase_ru": "Ещё раз извините.",
+   "phrase_tr": "يِشُّو رَازْ إِيزْڤِينِيتِي",
+   "phrase_ar": "آسفين تاني",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "разбился",
+   "translit": "رَازْبِيلْسْيَا",
+   "audio": "/audio/w-razbilsya.mp3",
+   "phrase_id": "phone-027",
+   "phrase_ru": "Экран разбился.",
+   "phrase_tr": "إِيكْرَانْ رَازْبِيلْسْيَا",
+   "phrase_ar": "الشاشة اتكسرت",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "раздельно",
+   "translit": "رَازْدْيِلْنَا",
+   "audio": "/audio/w-razdelno.mp3",
+   "phrase_id": "waiters-sharm-047",
+   "phrase_ru": "Всё вместе или раздельно?",
+   "phrase_tr": "فْسُّو ڤْمْيِسْتِي إِيلِي رَازْدْيِلْنَا",
+   "phrase_ar": "مع بعض ولا منفصل؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "размер",
+   "translit": "رَازْمِيرْ",
+   "audio": "/audio/w-razmer.mp3",
+   "phrase_id": "shopping-013",
+   "phrase_ru": "Это не мой размер.",
+   "phrase_tr": "إِيتَا نِيِ مُويْ رَازْمِيرْ",
+   "phrase_ar": "ده مش مقاسي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "регистрация",
+   "translit": "رِيگِيسْتْرَاتْسِيَا",
+   "audio": "/audio/w-registratsiya.mp3",
+   "phrase_id": "emergency-063",
+   "phrase_ru": "Мне нужна регистрация.",
+   "phrase_tr": "مْنِيه نُوژْنَا رِيجِيسْتْرَاتْسِيَا",
+   "phrase_ar": "محتاج تسجيل إقامة.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "рекомендации",
+   "translit": "رِيكَامِينْدَاتْسِى",
+   "audio": "/audio/w-rekomendatsii.mp3",
+   "phrase_id": "job-interview-018",
+   "phrase_ru": "У меня есть рекомендации.",
+   "phrase_tr": "أُو مِينْيَا يِسْتْ رِيكَامِينْدَاتْسِى",
+   "phrase_ar": "عندي توصيات",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "рекомендую",
+   "translit": "رِيكُومِينْدُويُو",
+   "audio": "/audio/w-rekomenduyu.mp3",
+   "phrase_id": "waiters-sharm-012",
+   "phrase_ru": "Я рекомендую вот это.",
+   "phrase_tr": "يَا رِيكُومِينْدُويُو ڤُوتْ إِيتَا",
+   "phrase_ar": "أنصحك بالحاجة دي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ремонт",
+   "translit": "رِيمُونْتْ",
+   "audio": "/audio/w-remont.mp3",
+   "phrase_id": "problems-011",
+   "phrase_ru": "Мне нужен ремонт.",
+   "phrase_tr": "مْنِيه نُوژِنْ رِيمُونْت",
+   "phrase_ar": "محتاج تصليح.",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "решили",
+   "translit": "رِيشِيلِي",
+   "audio": "/audio/w-reshili.mp3",
+   "phrase_id": "taking-orders-002",
+   "phrase_ru": "Вы уже решили?",
+   "phrase_tr": "ڤِى أُوژِي رِيشِيلِي",
+   "phrase_ar": "استقريت على حاجة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "рецепт",
+   "translit": "رِيتْسِيپْتْ",
+   "audio": "/audio/w-retsept.mp3",
+   "phrase_id": "doctor-027",
+   "phrase_ru": "Вот рецепт.",
+   "phrase_tr": "ڤُوتْ رِيتْسِيپْتْ",
+   "phrase_ar": "ده الروشتة",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "рецепта",
+   "translit": "رِيتْسِيپْتَا",
+   "audio": "/audio/w-retsepta.mp3",
+   "phrase_id": "doctor-038",
+   "phrase_ru": "Это без рецепта?",
+   "phrase_tr": "إِيتَا بْيِسْ رِيتْسِيپْتَا",
+   "phrase_ar": "ده من غير روشتة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "рис",
+   "translit": "رِيسْ",
+   "audio": "/audio/w-ris.mp3",
+   "phrase_id": "taking-orders-028",
+   "phrase_ru": "Картошка, рис или овощи?",
+   "phrase_tr": "كَارْتُوشْكَا، رِيسْ إِيلِي أُوڤَاشْشِى",
+   "phrase_ar": "بطاطس ولا رز ولا خضار؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "рисом",
+   "translit": "رِيسَمْ",
+   "audio": "/audio/w-risom.mp3",
+   "phrase_id": "waiters-sharm-023",
+   "phrase_ru": "Это курица с рисом.",
+   "phrase_tr": "إِيتَا كُورِيتْسَا سْ رِيسَمْ",
+   "phrase_ar": "ده فراخ مع رز",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "рот",
+   "translit": "رُوتْ",
+   "audio": "/audio/w-rot.mp3",
+   "phrase_id": "doctor-025",
+   "phrase_ru": "Откройте рот, пожалуйста.",
+   "phrase_tr": "أَتْكْرُويْتِي رُوتْ، بَاژَالُوسْتَا",
+   "phrase_ar": "افتح بقك لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "роутер",
+   "translit": "رُوتِيرْ",
+   "audio": "/audio/w-router.mp3",
+   "phrase_id": "phone-016",
+   "phrase_ru": "Нужен роутер.",
+   "phrase_tr": "نُوژِنْ رُوتِيرْ",
+   "phrase_ar": "محتاج راوتر",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "рубль",
+   "translit": "رُوبِلْ",
+   "audio": "/audio/w-rubl.mp3",
+   "phrase_id": "numbers-032",
+   "phrase_ru": "рубль",
+   "phrase_tr": "رُوبِلْ",
+   "phrase_ar": "روبل (واحد)",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "рублей",
+   "translit": "رُوبْلِييْ",
+   "audio": "/audio/w-rubley.mp3",
+   "phrase_id": "numbers-034",
+   "phrase_ru": "рублей",
+   "phrase_tr": "رُوبْلِيِ",
+   "phrase_ar": "روبل (خمسة وأكتر)",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "рубля",
+   "translit": "رُوبْلْيَا",
+   "audio": "/audio/w-rublya.mp3",
+   "phrase_id": "numbers-033",
+   "phrase_ru": "рубля",
+   "phrase_tr": "رُوبْلْيَا",
+   "phrase_ar": "روبل (اتنين لتلاتة)",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "ручная",
+   "translit": "رُوتْشْنَايَا",
+   "audio": "/audio/w-ruchnaya.mp3",
+   "phrase_id": "airport-007",
+   "phrase_ru": "У вас есть ручная кладь?",
+   "phrase_tr": "أُو ڤَاسْ يِسْتْ رُوتْشْنَايَا كْلَادْ",
+   "phrase_ar": "معاك شنطة يد؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "русскими",
+   "translit": "رُوسْكِيمِي",
+   "audio": "/audio/w-russkimi.mp3",
+   "phrase_id": "job-interview-020",
+   "phrase_ru": "Я работал с русскими гостями.",
+   "phrase_tr": "يَا رَابُوتَالْ سْ رُوسْكِيمِي گُوسْتْيَامِي",
+   "phrase_ar": "اشتغلت مع ضيوف روس",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "рыбу",
+   "translit": "رِىبُو",
+   "audio": "/audio/w-rybu.mp3",
+   "phrase_id": "taking-orders-033",
+   "phrase_ru": "У меня аллергия на рыбу.",
+   "phrase_tr": "أُو مِينْيَا أَلِّيرْگِيَا نَا رِىبُو",
+   "phrase_ar": "عندي حساسية من السمك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "сахара",
+   "translit": "سَاخَارَا",
+   "audio": "/audio/w-sakhara.mp3",
+   "phrase_id": "grammar-014",
+   "phrase_ru": "Без сахара, пожалуйста.",
+   "phrase_tr": "بْيِسْ سَاخَارَا، بَاژَالُوسْتَا",
+   "phrase_ar": "بدون سكر لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "салат",
+   "translit": "سَالَاتْ",
+   "audio": "/audio/w-salat.mp3",
+   "phrase_id": "taking-orders-038",
+   "phrase_ru": "Значит, две порции и салат.",
+   "phrase_tr": "زْنَاتْشِيتْ، دْڤِي پُورْتْسِى إِي سَالَاتْ",
+   "phrase_ar": "يعني طبقين وسلطة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "салата",
+   "translit": "سَالَاتَا",
+   "audio": "/audio/w-salata.mp3",
+   "phrase_id": "taking-orders-014",
+   "phrase_ru": "Начнём с салата?",
+   "phrase_tr": "نَاتْشْنْيُومْ سْ سَالَاتَا",
+   "phrase_ar": "نبدأ بسلطة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "салфетки",
+   "translit": "سَالْفْيِتْكِي",
+   "audio": "/audio/w-salfetki.mp3",
+   "phrase_id": "restaurant-046",
+   "phrase_ru": "Можно ещё салфетки?",
+   "phrase_tr": "مُوژْنَا يِشُّو سَالْفْيِتْكِي",
+   "phrase_ar": "ممكن مناديل كمان؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "самое",
+   "translit": "سَامَايِه",
+   "audio": "/audio/w-samoe.mp3",
+   "phrase_id": "restaurant-018",
+   "phrase_ru": "Мне то же самое.",
+   "phrase_tr": "مْنِيِ تُو ژِ سَامَايِه",
+   "phrase_ar": "وأنا نفس الحاجة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "счастливого",
+   "translit": "شَّاسْلِيفَاگَا",
+   "audio": "/audio/w-schastlivogo.mp3",
+   "phrase_id": "waiters-sharm-055",
+   "phrase_ru": "Счастливого пути!",
+   "phrase_tr": "شَّاسْلِيفَاگَا پُوتِي",
+   "phrase_ar": "رحلة سعيدة",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "счёт",
+   "translit": "شُّوتْ",
+   "audio": "/audio/w-schyot.mp3",
+   "phrase_id": "hotel-reception-055",
+   "phrase_ru": "Вот ваш счёт.",
+   "phrase_tr": "ڤُوتْ ڤَاشْ شُّوتْ",
+   "phrase_ar": "دي فاتورتك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "счёта",
+   "translit": "شُّوتَا",
+   "audio": "/audio/w-schyota.mp3",
+   "phrase_id": "bank-036",
+   "phrase_ru": "Вот номер счёта.",
+   "phrase_tr": "ڤُوتْ نُومِيرْ شُّوتَا",
+   "phrase_ar": "ده رقم الحساب",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "сдачу",
+   "translit": "زْدَاتْشُو",
+   "audio": "/audio/w-sdachu.mp3",
+   "phrase_id": "restaurant-039",
+   "phrase_ru": "Оставьте сдачу.",
+   "phrase_tr": "أُوسْتَاڤْتِي زْدَاتْشُو",
+   "phrase_ar": "سيب الباقي",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "сделать",
+   "translit": "سْدْيِلَاتْ",
+   "audio": "/audio/w-sdelat.mp3",
+   "phrase_id": "emergency-064",
+   "phrase_ru": "Где сделать регистрацию?",
+   "phrase_tr": "گْدِيه سْدِيلَاتْ رِيگِيسْتْرَاتْسِيُو؟",
+   "phrase_ar": "فين أعمل التسجيل؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "себе",
+   "translit": "سِيبِي",
+   "audio": "/audio/w-sebe.mp3",
+   "phrase_id": "job-interview-012",
+   "phrase_ru": "Расскажите о себе.",
+   "phrase_tr": "رَاسْكَژِيتِي أَ سِيبِي",
+   "phrase_ar": "احكيلي عن نفسك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "семьдесят",
+   "translit": "سِيمْدِيسْيَتْ",
+   "audio": "/audio/w-semdesyat.mp3",
+   "phrase_id": "numbers-026",
+   "phrase_ru": "семьдесят",
+   "phrase_tr": "سِيمْدِسْيَاتْ",
+   "phrase_ar": "سبعين",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "семи",
+   "translit": "سِيمِي",
+   "audio": "/audio/w-semi.mp3",
+   "phrase_id": "hotel-reception-030",
+   "phrase_ru": "Завтрак с семи до десяти.",
+   "phrase_tr": "زَاڤْتْرَاكْ سْ سِيمِي دَا دِيسْيَاتِي",
+   "phrase_ar": "الفطار من ٧ لـ١٠",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "семьи",
+   "translit": "سِيمْيِى",
+   "audio": "/audio/w-semi-2.mp3",
+   "phrase_id": "housing-007",
+   "phrase_ru": "Я один, без семьи.",
+   "phrase_tr": "يَا أَدِينْ، بْيِسْ سِيمْيِى",
+   "phrase_ar": "أنا لوحدي من غير عيلة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "семнадцать",
+   "translit": "سِيمْنَاتْسَاتْ",
+   "audio": "/audio/w-semnadtsat.mp3",
+   "phrase_id": "numbers-018",
+   "phrase_ru": "семнадцать",
+   "phrase_tr": "سِيمْنَاتْسَاتْ",
+   "phrase_ar": "سبعتاشر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "сейчас",
+   "translit": "سِيتْشَاسْ",
+   "audio": "/audio/w-seychas.mp3",
+   "phrase_id": "complaints-008",
+   "phrase_ru": "Сейчас всё исправим.",
+   "phrase_tr": "سِيتْشَاسْ فْسُّو إِيسْپْرَاڤِيمْ",
+   "phrase_ar": "هنصلحها حالاً",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "шесть",
+   "translit": "شِيسْتْ",
+   "audio": "/audio/w-shest.mp3",
+   "phrase_id": "numbers-007",
+   "phrase_ru": "шесть",
+   "phrase_tr": "شِيسْتْ",
+   "phrase_ar": "ستة",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "шестьдесят",
+   "translit": "شِزْدِيسْيَتْ",
+   "audio": "/audio/w-shestdesyat.mp3",
+   "phrase_id": "numbers-025",
+   "phrase_ru": "шестьдесят",
+   "phrase_tr": "شِزْدِيسْيَاتْ",
+   "phrase_ar": "ستين",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "шестнадцать",
+   "translit": "شِسْنَاتْسَاتْ",
+   "audio": "/audio/w-shestnadtsat.mp3",
+   "phrase_id": "numbers-017",
+   "phrase_ru": "шестнадцать",
+   "phrase_tr": "شِسْنَاتْسَاتْ",
+   "phrase_ar": "ستاشر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "шумно",
+   "translit": "شُومْنَا",
+   "audio": "/audio/w-shumno.mp3",
+   "phrase_id": "complaints-023",
+   "phrase_ru": "В номере очень шумно.",
+   "phrase_tr": "ڤْ نُومِيرِي أُوتْشِنْ شُومْنَا",
+   "phrase_ar": "الأوضة فيها دوشة جامدة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "шумят",
+   "translit": "شُومْيَاتْ",
+   "audio": "/audio/w-shumyat.mp3",
+   "phrase_id": "housing-039",
+   "phrase_ru": "Соседи шумят.",
+   "phrase_tr": "سَاسْيِدِي شُومْيَاتْ",
+   "phrase_ar": "الجيران بيعملوا دوشة",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "сильно",
+   "translit": "سِيلْنَا",
+   "audio": "/audio/w-silno.mp3",
+   "phrase_id": "taking-orders-023",
+   "phrase_ru": "Сильно прожарить или с кровью?",
+   "phrase_tr": "سِيلْنَا پْرَاژَارِيتْ إِيلِي سْ كْرُوڤْيُو",
+   "phrase_ar": "مستوي كويس ولا دم؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "синий",
+   "translit": "سِينِى",
+   "audio": "/audio/w-siniy.mp3",
+   "phrase_id": "shopping-015",
+   "phrase_ru": "Красный, синий, чёрный, белый, зелёный.",
+   "phrase_tr": "كْرَاسْنِى، سِينِى، تشُّورْنِى، بْيِلِى، زِيلْيُونِى",
+   "phrase_ar": "أحمر، أزرق، أسود، أبيض، أخضر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "системе",
+   "translit": "سِيسْتْيِمِي",
+   "audio": "/audio/w-sisteme.mp3",
+   "phrase_id": "hotel-reception-011",
+   "phrase_ru": "Я вас вижу в системе.",
+   "phrase_tr": "يَا ڤَاسْ ڤِیژُو فْ سِيسْتْيِمِي",
+   "phrase_ar": "لقيتك في السيستم",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "скажите",
+   "translit": "سْكَژِيتِي",
+   "audio": "/audio/w-skazhite.mp3",
+   "phrase_id": "taking-orders-004",
+   "phrase_ru": "Скажите, когда будете готовы.",
+   "phrase_tr": "سْكَژِيتِي، كَاكْدَا بُودِيتِي گَاتُوڤِى",
+   "phrase_ar": "قولي لما تكون جاهز",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "скидка",
+   "translit": "سْكِيدْكَا",
+   "audio": "/audio/w-skidka.mp3",
+   "phrase_id": "taxi-061",
+   "phrase_ru": "Это студенческая скидка?",
+   "phrase_tr": "إِيتَا سْتُودْيِنْتْشِيسْكَايَا سْكِيدْكَا؟",
+   "phrase_ar": "ده خصم طلابي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "скольки",
+   "translit": "سْكُولْكِي",
+   "audio": "/audio/w-skolki.mp3",
+   "phrase_id": "shopping-008",
+   "phrase_ru": "Открыто до скольки?",
+   "phrase_tr": "أَتْكْرِىتَا دَا سْكُولْكِي",
+   "phrase_ar": "فاتح لحد كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "сколько",
+   "translit": "سْكُولْكَا",
+   "audio": "/audio/w-skolko.mp3",
+   "phrase_id": "shopping-030",
+   "phrase_ru": "Сколько с меня?",
+   "phrase_tr": "سْكُولْكَا سْ مِينْيَا",
+   "phrase_ar": "عليّ كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "скорая",
+   "translit": "سْكُورَايَا",
+   "audio": "/audio/w-skoraya.mp3",
+   "phrase_id": "doctor-042",
+   "phrase_ru": "Мне нужна скорая помощь.",
+   "phrase_tr": "مْنِيِ نُوژْنَا سْكُورَايَا پُومَاشّ",
+   "phrase_ar": "محتاج إسعاف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "скорую",
+   "translit": "سْكُورُويُو",
+   "audio": "/audio/w-skoruyu.mp3",
+   "phrase_id": "emergency-043",
+   "phrase_ru": "Я вызвал скорую.",
+   "phrase_tr": "يَا ڤِىزْڤَالْ سْكُورُويُو",
+   "phrase_ar": "أنا ناديت الإسعاف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "следующей",
+   "translit": "سْلْيِيدُويُوشِّي",
+   "audio": "/audio/w-sleduyushchey.mp3",
+   "phrase_id": "taxi-035",
+   "phrase_ru": "Я выхожу на следующей.",
+   "phrase_tr": "يَا ڤِىخَاژُو نَا سْلْيِيدُويُوشِّي",
+   "phrase_ar": "هنزل في المحطة الجاية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "слишком",
+   "translit": "سْلِيشْكُمْ",
+   "audio": "/audio/w-slishkom.mp3",
+   "phrase_id": "restaurant-041",
+   "phrase_ru": "Это слишком дорого.",
+   "phrase_tr": "إِيتَا سْلِيشْكُمْ دُورَاگُو",
+   "phrase_ar": "ده غالي أوي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "случилось",
+   "translit": "سْلُوتْشِيلَاسْ",
+   "audio": "/audio/w-sluchilos.mp3",
+   "phrase_id": "emergency-049",
+   "phrase_ru": "Это случилось здесь.",
+   "phrase_tr": "إِيتَا سْلُوتْشِيلَاسْ زْدْيِسْ",
+   "phrase_ar": "ده حصل هنا",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "смотрю",
+   "translit": "سْمَاتْرْيُو",
+   "audio": "/audio/w-smotryu.mp3",
+   "phrase_id": "shopping-002",
+   "phrase_ru": "Я просто смотрю.",
+   "phrase_tr": "يَا پْرُوسْتَا سْمَاتْرْيُو",
+   "phrase_ar": "بتفرج بس",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "снять",
+   "translit": "سْنْيَاتْ",
+   "audio": "/audio/w-snyat.mp3",
+   "phrase_id": "bank-013",
+   "phrase_ru": "Сколько можно снять?",
+   "phrase_tr": "سْكُولْكَا مُوژْنَا سْنْيَاتْ",
+   "phrase_ar": "أقدر أسحب كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "со",
+   "translit": "سُو",
+   "audio": "/audio/w-so.mp3",
+   "phrase_id": "taking-orders-008",
+   "phrase_ru": "Со льдом или без льда?",
+   "phrase_tr": "سُو لْيُودَمْ إِيلِي بْيِسْ لْيُودَا",
+   "phrase_ar": "بتلج ولا من غير تلج؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "соседи",
+   "translit": "سَاسْيِيدِي",
+   "audio": "/audio/w-sosedi.mp3",
+   "phrase_id": "complaints-024",
+   "phrase_ru": "У нас шумные соседи.",
+   "phrase_tr": "أُو نَاسْ شُومْنِيِ سَاسْيِيدِي",
+   "phrase_ar": "الجيران عندنا صوتهم عالي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "соус",
+   "translit": "سُوسْ",
+   "audio": "/audio/w-sous.mp3",
+   "phrase_id": "waiters-sharm-030",
+   "phrase_ru": "Соус отдельно, пожалуйста.",
+   "phrase_tr": "سُوسْ أَتْدْيِلْنَا، بَاژَالُوسْتَا",
+   "phrase_ar": "الصلصة لوحدها لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "спасибо",
+   "translit": "سْپَاسِيبَا",
+   "audio": "/audio/w-spasibo.mp3",
+   "phrase_id": "job-interview-053",
+   "phrase_ru": "Спасибо за время.",
+   "phrase_tr": "سْپَاسِيبَا زَا ڤْرْيِيمْيَا",
+   "phrase_ar": "شكراً على وقتك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "список",
+   "translit": "سْپِيسَاكْ",
+   "audio": "/audio/w-spisok.mp3",
+   "phrase_id": "emergency-015",
+   "phrase_ru": "Вот список вещей.",
+   "phrase_tr": "ڤُوتْ سْپِيسَاكْ ڤْيِشِّي",
+   "phrase_ar": "دي قايمة الحاجات",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "спокойной",
+   "translit": "سْپَاكُويْنُيْ",
+   "audio": "/audio/w-spokoynoy.mp3",
+   "phrase_id": "greetings-006",
+   "phrase_ru": "Спокойной ночи!",
+   "phrase_tr": "سْپَاكُويْنُيْ نُوتْشِي",
+   "phrase_ar": "تصبح على خير",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "справка",
+   "translit": "سْپْرَاڤْكَا",
+   "audio": "/audio/w-spravka.mp3",
+   "phrase_id": "doctor-050",
+   "phrase_ru": "Мне нужна справка.",
+   "phrase_tr": "مْنِيِ نُوژْنَا سْپْرَاڤْكَا",
+   "phrase_ar": "محتاج تقرير طبي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "справочная",
+   "translit": "سْپْرَاڤَاتْشْنَايَا",
+   "audio": "/audio/w-spravochnaya.mp3",
+   "phrase_id": "airport-050",
+   "phrase_ru": "Где справочная?",
+   "phrase_tr": "گْدْيِ سْپْرَاڤَاتْشْنَايَا",
+   "phrase_ar": "فين الاستعلامات؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "срочно",
+   "translit": "سْرُوتْشْنَا",
+   "audio": "/audio/w-srochno.mp3",
+   "phrase_id": "doctor-007",
+   "phrase_ru": "Это срочно.",
+   "phrase_tr": "إِيتَا سْرُوتْشْنَا",
+   "phrase_ar": "ده مستعجل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "стакан",
+   "translit": "سْتَاكَانْ",
+   "audio": "/audio/w-stakan.mp3",
+   "phrase_id": "waiters-sharm-020",
+   "phrase_ru": "Ещё один стакан, пожалуйста.",
+   "phrase_tr": "يِشُّو أَدِينْ سْتَاكَانْ، بَاژَالُوسْتَا",
+   "phrase_ar": "كباية كمان لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "станции",
+   "translit": "سْتَانْتْسِى",
+   "audio": "/audio/w-stantsii.mp3",
+   "phrase_id": "taxi-021",
+   "phrase_ru": "На какой станции мне выйти?",
+   "phrase_tr": "نَا كَاكُويْ سْتَانْتْسِى مْنِيِ ڤِىتِي",
+   "phrase_ar": "أنزل في محطة إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "станция",
+   "translit": "سْتَانْتْسِيَا",
+   "audio": "/audio/w-stantsiya.mp3",
+   "phrase_id": "taxi-020",
+   "phrase_ru": "Где ближайшая станция метро?",
+   "phrase_tr": "گْدْيِ بْلِيزَايْژَايَا سْتَانْتْسِيَا مِيتْرُو",
+   "phrase_ar": "فين أقرب محطة مترو؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "стиральная",
+   "translit": "سْتِيرَالْنَايَا",
+   "audio": "/audio/w-stiralnaya.mp3",
+   "phrase_id": "housing-013",
+   "phrase_ru": "Есть стиральная машина?",
+   "phrase_tr": "يِسْتْ سْتِيرَالْنَايَا مَاشِينَا",
+   "phrase_ar": "فيه غسالة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "стоит",
+   "translit": "سْتُوِيتْ",
+   "audio": "/audio/w-stoit.mp3",
+   "phrase_id": "doctor-051",
+   "phrase_ru": "Сколько это стоит?",
+   "phrase_tr": "سْكُولْكَا إِيتَا سْتُوِيتْ",
+   "phrase_ar": "ده بكام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "стоить",
+   "translit": "سْتُوِيتْ",
+   "audio": "/audio/w-stoit-2.mp3",
+   "phrase_id": "phone-038",
+   "phrase_ru": "Сколько будет стоить?",
+   "phrase_tr": "سْكُولْكَا بُودِيتْ سْتُوِيتْ",
+   "phrase_ar": "هيكلف كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "стоянка",
+   "translit": "سْتُويَانْكَا",
+   "audio": "/audio/w-stoyanka.mp3",
+   "phrase_id": "taxi-004",
+   "phrase_ru": "Где стоянка такси?",
+   "phrase_tr": "گْدْيِ سْتُويَانْكَا تَاكْسِي",
+   "phrase_ar": "فين موقف التاكسي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "страна",
+   "translit": "سْتْرَانَا",
+   "audio": "/audio/w-strana.mp3",
+   "phrase_id": "greetings-036",
+   "phrase_ru": "Египет — красивая страна.",
+   "phrase_tr": "يِگِيپِتْ — كْرَاسِيفَايَا سْتْرَانَا",
+   "phrase_ar": "مصر بلد جميل",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "страшного",
+   "translit": "سْتْرَاشْنَاڤَا",
+   "audio": "/audio/w-strashnogo.mp3",
+   "phrase_id": "greetings-023",
+   "phrase_ru": "Ничего страшного.",
+   "phrase_tr": "نِيتْشِيڤُو سْتْرَاشْنَاڤَا",
+   "phrase_ar": "ولا يهمك",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "стыковка",
+   "translit": "سْتِيكُوڤْكَا",
+   "audio": "/audio/w-stykovka.mp3",
+   "phrase_id": "airport-037",
+   "phrase_ru": "У меня стыковка.",
+   "phrase_tr": "أُو مِينْيَا سْتِيكُوڤْكَا",
+   "phrase_ar": "عندي ترانزيت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "сумку",
+   "translit": "سُومْكُو",
+   "audio": "/audio/w-sumku.mp3",
+   "phrase_id": "emergency-011",
+   "phrase_ru": "У меня украли сумку.",
+   "phrase_tr": "أُو مِينْيَا أُوكْرَالِي سُومْكُو",
+   "phrase_ar": "اتسرقت شنطتي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свидания",
+   "translit": "سْڤِيدَانِيَا",
+   "audio": "/audio/w-svidaniya.mp3",
+   "phrase_id": "housing-050",
+   "phrase_ru": "Спасибо, до свидания.",
+   "phrase_tr": "سْپَاسِيبَا، دَا سْڤِيدَانِيَا",
+   "phrase_ar": "شكراً، إلى اللقاء",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свидетелем",
+   "translit": "سْڤِيدِيتِيلِيمْ",
+   "audio": "/audio/w-svidetelem.mp3",
+   "phrase_id": "emergency-047",
+   "phrase_ru": "Я был свидетелем.",
+   "phrase_tr": "يَا بِلْ سْڤِيدِيتِيلِيمْ",
+   "phrase_ar": "أنا شفت الحادثة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свинина",
+   "translit": "سْڤِينِينَا",
+   "audio": "/audio/w-svinina.mp3",
+   "phrase_id": "waiters-sharm-033",
+   "phrase_ru": "Здесь есть свинина?",
+   "phrase_tr": "زْدْيِسْ يِسْتْ سْڤِينِينَا",
+   "phrase_ar": "فيه خنزير؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свинины",
+   "translit": "سْڤِينِينِى",
+   "audio": "/audio/w-svininy.mp3",
+   "phrase_id": "waiters-sharm-034",
+   "phrase_ru": "У нас нет свинины.",
+   "phrase_tr": "أُو نَاسْ نْيِتْ سْڤِينِينِى",
+   "phrase_ar": "إحنا مفيش عندنا خنزير",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свободен",
+   "translit": "سْڤَابُودِينْ",
+   "audio": "/audio/w-svoboden.mp3",
+   "phrase_id": "job-interview-034",
+   "phrase_ru": "Я свободен с понедельника.",
+   "phrase_tr": "يَا سْڤَابُودِينْ سْ پَانِيدْيِلْنِيكَا",
+   "phrase_ar": "فاضي من الاتنين",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свободно",
+   "translit": "سْڤَابُودْنَا",
+   "audio": "/audio/w-svobodno.mp3",
+   "phrase_id": "taxi-032",
+   "phrase_ru": "Это место свободно?",
+   "phrase_tr": "إِيتَا مْيِسْتَا سْڤَابُودْنَا",
+   "phrase_ar": "المكان ده فاضي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свободны",
+   "translit": "سْڤَابُودْنِى",
+   "audio": "/audio/w-svobodny.mp3",
+   "phrase_id": "taxi-001",
+   "phrase_ru": "Вы свободны?",
+   "phrase_tr": "ڤِى سْڤَابُودْنِى",
+   "phrase_ar": "إنت فاضي؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "свободных",
+   "translit": "سْڤَابُودْنِيخْ",
+   "audio": "/audio/w-svobodnykh.mp3",
+   "phrase_id": "grammar-028",
+   "phrase_ru": "Здесь нет свободных номеров.",
+   "phrase_tr": "زْدْيِسْ نْيِتْ سْڤَابُودْنِىخْ نُومِيرَڤْ",
+   "phrase_ar": "مفيش أوض فاضية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "свободный",
+   "translit": "سْڤَابُودْنِى",
+   "audio": "/audio/w-svobodnyy.mp3",
+   "phrase_id": "restaurant-002",
+   "phrase_ru": "У вас есть свободный столик?",
+   "phrase_tr": "أُو ڤَاسْ يِسْتْ سْڤَابُودْنِى سْتُولِيكْ",
+   "phrase_ar": "عندكم ترابيزة فاضية؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "такси",
+   "translit": "تَاكْسِي",
+   "audio": "/audio/w-taksi.mp3",
+   "phrase_id": "taxi-002",
+   "phrase_ru": "Мне нужно такси.",
+   "phrase_tr": "مْنِيِ نُوژْنَا تَاكْسِي",
+   "phrase_ar": "محتاج تاكسي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "тарелку",
+   "translit": "تَارْيِلْكُو",
+   "audio": "/audio/w-tarelku.mp3",
+   "phrase_id": "taking-orders-031",
+   "phrase_ru": "Ещё одну тарелку?",
+   "phrase_tr": "يِشُّو أَدْنُو تَارْيِلْكُو",
+   "phrase_ar": "طبق كمان؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "техника",
+   "translit": "تِيخْنِيكَا",
+   "audio": "/audio/w-tekhnika.mp3",
+   "phrase_id": "complaints-018",
+   "phrase_ru": "Я отправлю техника.",
+   "phrase_tr": "يَا أَتْپْرَاڤْلْيُو تِيخْنِيكَا",
+   "phrase_ar": "هبعت الفني",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "телефон",
+   "translit": "تِيلِيفُونْ",
+   "audio": "/audio/w-telefon.mp3",
+   "phrase_id": "phone-032",
+   "phrase_ru": "Я потерял телефон.",
+   "phrase_tr": "يَا پَاتْيِرْيَالْ تِيلِيفُونْ",
+   "phrase_ar": "ضاع مني التليفون",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "телефона",
+   "translit": "تِيلِيفُونَا",
+   "audio": "/audio/w-telefona.mp3",
+   "phrase_id": "emergency-053",
+   "phrase_ru": "Вот мой номер телефона.",
+   "phrase_tr": "ڤُوتْ مُويْ نُومِيرْ تِيلِيفُونَا",
+   "phrase_ar": "ده رقم تليفوني",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "телевизор",
+   "translit": "تِيلِيڤِيزُورْ",
+   "audio": "/audio/w-televizor.mp3",
+   "phrase_id": "complaints-047",
+   "phrase_ru": "В номере не работает телевизор.",
+   "phrase_tr": "ڤْ نُومِيرِي نِيِ رَابُوتَايِتْ تِيلِيڤِيزُورْ",
+   "phrase_ar": "التلفزيون في الأوضة مش شغال",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "терпение",
+   "translit": "تِيرْپِينِيِ",
+   "audio": "/audio/w-terpenie.mp3",
+   "phrase_id": "complaints-022",
+   "phrase_ru": "Спасибо за терпение.",
+   "phrase_tr": "سْپَاسِيبَا زَا تِيرْپِينِيِ",
+   "phrase_ar": "شكراً على صبرك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "то",
+   "translit": "تُو",
+   "audio": "/audio/w-to.mp3",
+   "phrase_id": "restaurant-018",
+   "phrase_ru": "Мне то же самое.",
+   "phrase_tr": "مْنِيِ تُو ژِ سَامَايِه",
+   "phrase_ar": "وأنا نفس الحاجة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "трансфер",
+   "translit": "تْرَانْسْفِيرْ",
+   "audio": "/audio/w-transfer.mp3",
+   "phrase_id": "airport-038",
+   "phrase_ru": "Где трансфер?",
+   "phrase_tr": "گْدْيِ تْرَانْسْفِيرْ",
+   "phrase_ar": "فين الترانسفير؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "третьем",
+   "translit": "تْرِيتْيِمْ",
+   "audio": "/audio/w-tretem.mp3",
+   "phrase_id": "hotel-reception-019",
+   "phrase_ru": "Номер на третьем этаже.",
+   "phrase_tr": "نُومِيرْ نَا تْرِيتْيِمْ إِيتَاژِي",
+   "phrase_ar": "الأوضة في الدور التالت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "тринадцать",
+   "translit": "تْرِينَاتْسَاتْ",
+   "audio": "/audio/w-trinadtsat.mp3",
+   "phrase_id": "numbers-014",
+   "phrase_ru": "тринадцать",
+   "phrase_tr": "تْرِينَاتْسَاتْ",
+   "phrase_ar": "تلاتاشر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "цель",
+   "translit": "تْسِيلْ",
+   "audio": "/audio/w-tsel.mp3",
+   "phrase_id": "airport-012",
+   "phrase_ru": "Цель вашей поездки?",
+   "phrase_tr": "تْسِيلْ ڤَاشِيْ پُويِيزْدْكِي",
+   "phrase_ar": "هدف الزيارة إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "цвета",
+   "translit": "تْسْڤْيِتَا",
+   "audio": "/audio/w-tsveta.mp3",
+   "phrase_id": "shopping-014",
+   "phrase_ru": "Другого цвета есть?",
+   "phrase_tr": "دْرُوگُوڤَا تْسْڤْيِتَا يِسْتْ",
+   "phrase_ar": "فيه لون تاني؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "туалет",
+   "translit": "تُوَلْيِتْ",
+   "audio": "/audio/w-tualet.mp3",
+   "phrase_id": "airport-035",
+   "phrase_ru": "Где туалет?",
+   "phrase_tr": "گْدْيِ تُوَلْيِتْ",
+   "phrase_ar": "فين الحمام؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "тут",
+   "translit": "تُوتْ",
+   "audio": "/audio/w-tut.mp3",
+   "phrase_id": "restaurant-029",
+   "phrase_ru": "Тут волос.",
+   "phrase_tr": "تُوتْ ڤُولُوسْ",
+   "phrase_ar": "فيه شعرة",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "ты",
+   "translit": "تِى",
+   "audio": "/audio/w-ty.mp3",
+   "phrase_id": "grammar-016",
+   "phrase_ru": "Ты работаешь.",
+   "phrase_tr": "تِى رَابُوتَايِشْ",
+   "phrase_ar": "إنت بتشتغل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "уборка",
+   "translit": "أُوبُورْكَا",
+   "audio": "/audio/w-uborka.mp3",
+   "phrase_id": "complaints-003",
+   "phrase_ru": "Когда будет уборка?",
+   "phrase_tr": "كَاگْدَا بُودِيتْ أُوبُورْكَا",
+   "phrase_ar": "التنضيف إمتى؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "удачи",
+   "translit": "أُودَاتْشِي",
+   "audio": "/audio/w-udachi.mp3",
+   "phrase_id": "greetings-048",
+   "phrase_ru": "Удачи!",
+   "phrase_tr": "أُودَاتْشِي",
+   "phrase_ar": "حظ سعيد",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "уезжаю",
+   "translit": "أُوِيِژَايُو",
+   "audio": "/audio/w-uezzhayu.mp3",
+   "phrase_id": "housing-046",
+   "phrase_ru": "Я уезжаю через месяц.",
+   "phrase_tr": "يَا أُوِيِژَايُو تْشِيرِيزْ مْيِسْيَتْسْ",
+   "phrase_ar": "مسافر بعد شهر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "украли",
+   "translit": "أُوكْرَالِي",
+   "audio": "/audio/w-ukrali.mp3",
+   "phrase_id": "emergency-011",
+   "phrase_ru": "У меня украли сумку.",
+   "phrase_tr": "أُو مِينْيَا أُوكْرَالِي سُومْكُو",
+   "phrase_ar": "اتسرقت شنطتي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "упаковать",
+   "translit": "أُوپَاكَاڤَاتْ",
+   "audio": "/audio/w-upakovat.mp3",
+   "phrase_id": "shopping-032",
+   "phrase_ru": "Можно упаковать?",
+   "phrase_tr": "مُوژْنَا أُوپَاكَاڤَاتْ",
+   "phrase_ar": "ممكن تغلفها؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "упал",
+   "translit": "أُوپَالْ",
+   "audio": "/audio/w-upal.mp3",
+   "phrase_id": "phone-029",
+   "phrase_ru": "Телефон упал в воду.",
+   "phrase_tr": "تِيلِيفُونْ أُوپَالْ ڤْ ڤُودُو",
+   "phrase_ar": "التليفون وقع في المية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "установить",
+   "translit": "أُوسْتَنَافِيتْ",
+   "audio": "/audio/w-ustanovit.mp3",
+   "phrase_id": "phone-008",
+   "phrase_ru": "Помогите установить.",
+   "phrase_tr": "پَامَگِيتِي أُوسْتَنَافِيتْ",
+   "phrase_ar": "ساعدني أركبها",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "уточню",
+   "translit": "أُوتَاتْشْنْيُو",
+   "audio": "/audio/w-utochnyu.mp3",
+   "phrase_id": "taking-orders-036",
+   "phrase_ru": "Я уточню у повара.",
+   "phrase_tr": "يَا أُوتَاتْشْنْيُو أُو پُوڤَارَا",
+   "phrase_ar": "هسأل الشيف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "утро",
+   "translit": "أُوتْرَا",
+   "audio": "/audio/w-utro.mp3",
+   "phrase_id": "greetings-003",
+   "phrase_ru": "Доброе утро!",
+   "phrase_tr": "دُوبْرَايِه أُوتْرَا",
+   "phrase_ar": "صباح الخير",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "уже",
+   "translit": "أُوژِي",
+   "audio": "/audio/w-uzhe.mp3",
+   "phrase_id": "taking-orders-002",
+   "phrase_ru": "Вы уже решили?",
+   "phrase_tr": "ڤِى أُوژِي رِيشِيلِي",
+   "phrase_ar": "استقريت على حاجة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "узнаю",
+   "translit": "أُزْنَايُو",
+   "audio": "/audio/w-uznayu.mp3",
+   "phrase_id": "waiters-sharm-039",
+   "phrase_ru": "Сейчас узнаю.",
+   "phrase_tr": "سِيتْشَاسْ أُزْنَايُو",
+   "phrase_ar": "هسأل حالاً",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "валюты",
+   "translit": "ڤَالْيُوتِى",
+   "audio": "/audio/w-valyuty.mp3",
+   "phrase_id": "airport-032",
+   "phrase_ru": "Где обмен валюты?",
+   "phrase_tr": "گْدْيِ أَبْمِينْ ڤَالْيُوتِى",
+   "phrase_ar": "فين الصرافة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ваш",
+   "translit": "ڤَاشْ",
+   "audio": "/audio/w-vash.mp3",
+   "phrase_id": "hotel-reception-013",
+   "phrase_ru": "Вот ваш ключ.",
+   "phrase_tr": "ڤُوتْ ڤَاشْ كْلْيُوتْشْ",
+   "phrase_ar": "ده مفتاحك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "ваше",
+   "translit": "ڤَاشِه",
+   "audio": "/audio/w-vashe.mp3",
+   "phrase_id": "hotel-reception-004",
+   "phrase_ru": "Ваше имя, пожалуйста.",
+   "phrase_tr": "ڤَاشِه إِيمْيَا، بَاژَالُوسْتَا",
+   "phrase_ar": "اسمك لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вашей",
+   "translit": "ڤَاشِيْ",
+   "audio": "/audio/w-vashey.mp3",
+   "phrase_id": "airport-012",
+   "phrase_ru": "Цель вашей поездки?",
+   "phrase_tr": "تْسِيلْ ڤَاشِيْ پُويِيزْدْكِي",
+   "phrase_ar": "هدف الزيارة إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вай-фай",
+   "translit": "ڤَايْ-فَايْ",
+   "audio": "/audio/w-vay-fay.mp3",
+   "phrase_id": "complaints-038",
+   "phrase_ru": "Вай-фай не работает.",
+   "phrase_tr": "ڤَايْ-فَايْ نِيِ رَابُوتَايِتْ",
+   "phrase_ar": "الواي فاي مش شغال",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вай-фая",
+   "translit": "ڤَايْ-فَاييَا",
+   "audio": "/audio/w-vay-faya.mp3",
+   "phrase_id": "complaints-042",
+   "phrase_ru": "Пароль от вай-фая.",
+   "phrase_tr": "پَارُولْ أَتْ ڤَايْ-فَايَا",
+   "phrase_ar": "باسورد الواي فاي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вдвоём",
+   "translit": "ڤْدْڤَايُومْ",
+   "audio": "/audio/w-vdvoyom.mp3",
+   "phrase_id": "restaurant-006",
+   "phrase_ru": "Мы будем вдвоём.",
+   "phrase_tr": "مِى بُودِيمْ ڤْدْڤَايُومْ",
+   "phrase_ar": "إحنا اتنين",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вечером",
+   "translit": "ڤْيِتْشِرَمْ",
+   "audio": "/audio/w-vecherom.mp3",
+   "phrase_id": "emergency-050",
+   "phrase_ru": "Вчера вечером.",
+   "phrase_tr": "ڤْتْشِيرَا ڤْيِتْشِرَمْ",
+   "phrase_ar": "إمبارح بالليل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "вегетарианское",
+   "translit": "ڤِيگِيتَارْيَانْسْكَايَه",
+   "audio": "/audio/w-vegetarianskoe.mp3",
+   "phrase_id": "waiters-sharm-035",
+   "phrase_ru": "Есть вегетарианское блюдо?",
+   "phrase_tr": "يِسْتْ ڤِيگِيتَارْيَانْسْكَايَه بْلْيُودَا",
+   "phrase_ar": "فيه طبق نباتي؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вернусь",
+   "translit": "ڤِيرْنُوسْ",
+   "audio": "/audio/w-vernus.mp3",
+   "phrase_id": "phone-051",
+   "phrase_ru": "Я вернусь завтра.",
+   "phrase_tr": "يَا ڤِيرْنُوسْ زَاڤْتْرَا",
+   "phrase_ar": "هرجع بكرة",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "весы",
+   "translit": "ڤْيِسِى",
+   "audio": "/audio/w-vesy.mp3",
+   "phrase_id": "airport-006",
+   "phrase_ru": "Поставьте сумку на весы.",
+   "phrase_tr": "پَاسْتَاڤْتِي سُومْكُو نَا ڤْيِسِى",
+   "phrase_ar": "حط الشنطة على الميزان",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "видел",
+   "translit": "ڤِيدِيلْ",
+   "audio": "/audio/w-videl.mp3",
+   "phrase_id": "emergency-051",
+   "phrase_ru": "Я не видел.",
+   "phrase_tr": "يَا نِيِ ڤِيدِيلْ",
+   "phrase_ar": "أنا مشفتش",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "видом",
+   "translit": "ڤِيدَمْ",
+   "audio": "/audio/w-vidom.mp3",
+   "phrase_id": "hotel-reception-018",
+   "phrase_ru": "Номер с видом на море.",
+   "phrase_tr": "نُومِيرْ سْ ڤِيدَمْ نَا مُورِي",
+   "phrase_ar": "أوضة بفيو على البحر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "включается",
+   "translit": "ڤْكْلْيُوتْشَايِتْسَا",
+   "audio": "/audio/w-vklyuchaetsya.mp3",
+   "phrase_id": "phone-026",
+   "phrase_ru": "Телефон не включается.",
+   "phrase_tr": "تِيلِيفُونْ نِيِ ڤْكْلْيُوتْشَايِتْسَا",
+   "phrase_ar": "التليفون مش بيفتح",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "включена",
+   "translit": "ڤْكْلْيُوتْشِينَا",
+   "audio": "/audio/w-vklyuchena.mp3",
+   "phrase_id": "housing-028",
+   "phrase_ru": "Вода включена?",
+   "phrase_tr": "ڤُودَا ڤْكْلْيُوتْشِينَا",
+   "phrase_ar": "المية شاملة؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "включены",
+   "translit": "ڤْكْلْيُوتْشِينِى",
+   "audio": "/audio/w-vklyucheny.mp3",
+   "phrase_id": "restaurant-040",
+   "phrase_ru": "Чаевые включены?",
+   "phrase_tr": "تشَايِڤِىِ ڤْكْلْيُوتْشِينِى",
+   "phrase_ar": "البقشيش شامل؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "вкусно",
+   "translit": "ڤْكُوسْنَا",
+   "audio": "/audio/w-vkusno.mp3",
+   "phrase_id": "restaurant-044",
+   "phrase_ru": "Всё было вкусно.",
+   "phrase_tr": "فْسُّو بِلَا ڤْكُوسْنَا",
+   "phrase_ar": "كله كان حلو",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вкусное",
+   "translit": "ڤْكُوسْنَايِه",
+   "audio": "/audio/w-vkusnoe.mp3",
+   "phrase_id": "restaurant-011",
+   "phrase_ru": "Что у вас вкусное?",
+   "phrase_tr": "شْتُو أُو ڤَاسْ ڤْكُوسْنَايِه",
+   "phrase_ar": "إيه الحلو عندكم؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "воду",
+   "translit": "ڤُودُو",
+   "audio": "/audio/w-vodu.mp3",
+   "phrase_id": "phone-029",
+   "phrase_ru": "Телефон упал в воду.",
+   "phrase_tr": "تِيلِيفُونْ أُوپَالْ ڤْ ڤُودُو",
+   "phrase_ar": "التليفون وقع في المية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вокзал",
+   "translit": "ڤَاكْزَالْ",
+   "audio": "/audio/w-vokzal.mp3",
+   "phrase_id": "taxi-029",
+   "phrase_ru": "Где вокзал?",
+   "phrase_tr": "گْدْيِ ڤَاكْزَالْ",
+   "phrase_ar": "فين محطة القطر؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "волос",
+   "translit": "ڤُولُوسْ",
+   "audio": "/audio/w-volos.mp3",
+   "phrase_id": "restaurant-029",
+   "phrase_ru": "Тут волос.",
+   "phrase_tr": "تُوتْ ڤُولُوسْ",
+   "phrase_ar": "فيه شعرة",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "восемь",
+   "translit": "ڤُوسِيمْ",
+   "audio": "/audio/w-vosem.mp3",
+   "phrase_id": "numbers-009",
+   "phrase_ru": "восемь",
+   "phrase_tr": "ڤُوسِيمْ",
+   "phrase_ar": "تمانية",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "восемьдесят",
+   "translit": "ڤُوسِيمْدِيسْيَتْ",
+   "audio": "/audio/w-vosemdesyat.mp3",
+   "phrase_id": "numbers-027",
+   "phrase_ru": "восемьдесят",
+   "phrase_tr": "ڤُوسِيمْدِسْيَاتْ",
+   "phrase_ar": "تمانين",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "восемнадцать",
+   "translit": "ڤَاسِيمْنَاتْسَاتْ",
+   "audio": "/audio/w-vosemnadtsat.mp3",
+   "phrase_id": "numbers-019",
+   "phrase_ru": "восемнадцать",
+   "phrase_tr": "ڤُسِيمْنَاتْسَاتْ",
+   "phrase_ar": "تمنتاشر",
+   "phrase_kind": "gloss"
+  },
+  {
+   "word": "вот",
+   "translit": "ڤُوتْ",
+   "audio": "/audio/w-vot.mp3",
+   "phrase_id": "airport-019",
+   "phrase_ru": "Вот моя виза.",
+   "phrase_tr": "ڤُوتْ مَايَا ڤِيزَا",
+   "phrase_ar": "دي تأشيرتي",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "возьму",
+   "translit": "ڤُوزْمُو",
+   "audio": "/audio/w-vozmu.mp3",
+   "phrase_id": "shopping-024",
+   "phrase_ru": "Я возьму это.",
+   "phrase_tr": "يَا ڤُوزْمُو إِيتَا",
+   "phrase_ar": "هاخد ده",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "возвращается",
+   "translit": "ڤُزْڤْرَاشَّايِتْسَا",
+   "audio": "/audio/w-vozvrashchaetsya.mp3",
+   "phrase_id": "housing-020",
+   "phrase_ru": "Залог возвращается?",
+   "phrase_tr": "زَالُوكْ ڤُزْڤْرَاشَّايِتْسَا",
+   "phrase_ar": "التأمين بيرجع؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "врач",
+   "translit": "ڤْرَاتْشْ",
+   "audio": "/audio/w-vrach.mp3",
+   "phrase_id": "doctor-001",
+   "phrase_ru": "Мне нужен врач.",
+   "phrase_tr": "مْنِيِ نُوژِنْ ڤْرَاتْشْ",
+   "phrase_ar": "محتاج دكتور",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "врача",
+   "translit": "ڤْرَاتْشَا",
+   "audio": "/audio/w-vracha.mp3",
+   "phrase_id": "doctor-002",
+   "phrase_ru": "Вызовите врача, пожалуйста.",
+   "phrase_tr": "ڤِىزَاڤِيتِي ڤْرَاتْشَا، بَاژَالُوسْتَا",
+   "phrase_ar": "نادي دكتور لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "времени",
+   "translit": "ڤْرْيِيمِينِي",
+   "audio": "/audio/w-vremeni.mp3",
+   "phrase_id": "phone-039",
+   "phrase_ru": "Сколько времени?",
+   "phrase_tr": "سْكُولْكَا ڤْرْيِيمِينِي",
+   "phrase_ar": "الوقت قد إيه؟",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "всего",
+   "translit": "ڤْسِيڤُو",
+   "audio": "/audio/w-vsego.mp3",
+   "phrase_id": "greetings-046",
+   "phrase_ru": "Всего доброго!",
+   "phrase_tr": "ڤْسِيڤُو دُوبْرَاڤَا",
+   "phrase_ar": "كل الخير",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "всех",
+   "translit": "فْسْيِخْ",
+   "audio": "/audio/w-vsekh.mp3",
+   "phrase_id": "restaurant-035",
+   "phrase_ru": "Я плачу за всех.",
+   "phrase_tr": "يَا پْلَاتْشُو زَا فْسْيِخْ",
+   "phrase_ar": "أنا بدفع للكل",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вставьте",
+   "translit": "ڤْسْتَاڤْتِي",
+   "audio": "/audio/w-vstavte.mp3",
+   "phrase_id": "hotel-reception-025",
+   "phrase_ru": "Вставьте карту в замок.",
+   "phrase_tr": "ڤْسْتَاڤْتِي كَارْتُو ڤْ زَامُوكْ",
+   "phrase_ar": "حط الكارت في القفل",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "встречи",
+   "translit": "ڤْسْتْرْيِتْشِي",
+   "audio": "/audio/w-vstrechi.mp3",
+   "phrase_id": "greetings-044",
+   "phrase_ru": "До встречи!",
+   "phrase_tr": "دَا ڤْسْتْرْيِتْشِي",
+   "phrase_ar": "نتلاقى",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "вы",
+   "translit": "ڤِى",
+   "audio": "/audio/w-vy.mp3",
+   "phrase_id": "taking-orders-002",
+   "phrase_ru": "Вы уже решили?",
+   "phrase_tr": "ڤِى أُوژِي رِيشِيلِي",
+   "phrase_ar": "استقريت على حاجة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "выезд",
+   "translit": "ڤِيِيزْدْ",
+   "audio": "/audio/w-vyezd.mp3",
+   "phrase_id": "hotel-reception-041",
+   "phrase_ru": "Можно поздний выезд?",
+   "phrase_tr": "مُوژْنَا پُوزْنِيْ ڤِيِيزْدْ",
+   "phrase_ar": "ممكن خروج متأخر؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "выезжаете",
+   "translit": "ڤِيِيزْژَايِتِي",
+   "audio": "/audio/w-vyezzhaete.mp3",
+   "phrase_id": "hotel-reception-053",
+   "phrase_ru": "Вы выезжаете сегодня?",
+   "phrase_tr": "ڤِى ڤِيِيزْژَايِتِي سِڤُودْنِيَا",
+   "phrase_ar": "هتخرج النهاردة؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "выходные",
+   "translit": "ڤِىخَادْنِىِ",
+   "audio": "/audio/w-vykhodnye.mp3",
+   "phrase_id": "job-interview-035",
+   "phrase_ru": "Я могу работать в выходные.",
+   "phrase_tr": "يَا مَاگُو رَابُوتَاتْ ڤْ ڤِىخَادْنِىِ",
+   "phrase_ar": "أقدر أشتغل في الويك إند",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "выхожу",
+   "translit": "ڤِىخَاژُو",
+   "audio": "/audio/w-vykhozhu.mp3",
+   "phrase_id": "taxi-035",
+   "phrase_ru": "Я выхожу на следующей.",
+   "phrase_tr": "يَا ڤِىخَاژُو نَا سْلْيِيدُويُوشِّي",
+   "phrase_ar": "هنزل في المحطة الجاية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вылет",
+   "translit": "ڤِيلِيتْ",
+   "audio": "/audio/w-vylet.mp3",
+   "phrase_id": "airport-031",
+   "phrase_ru": "Во сколько вылет?",
+   "phrase_tr": "ڤَاسْكُولْكَا ڤِىلْيِتْ",
+   "phrase_ar": "الطيارة بتقوم كام؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "выписка",
+   "translit": "ڤِىپِيسْكَا",
+   "audio": "/audio/w-vypiska.mp3",
+   "phrase_id": "bank-029",
+   "phrase_ru": "Мне нужна выписка.",
+   "phrase_tr": "مْنِيِ نُوژْنَا ڤِىپِيسْكَا",
+   "phrase_ar": "محتاج كشف حساب",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "выпить",
+   "translit": "ڤِىپِيتْ",
+   "audio": "/audio/w-vypit.mp3",
+   "phrase_id": "taking-orders-006",
+   "phrase_ru": "Что вам принести выпить?",
+   "phrase_tr": "شْتُو ڤَامْ پْرِينِيسْتِي ڤِىپِيتْ",
+   "phrase_ar": "أجيبلك تشرب إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "высокая",
+   "translit": "ڤِىسُوكَايَا",
+   "audio": "/audio/w-vysokaya.mp3",
+   "phrase_id": "doctor-006",
+   "phrase_ru": "У меня высокая температура.",
+   "phrase_tr": "أُو مِينْيَا ڤِىسُوكَايَا تِيمْپِيرَاتُورَا",
+   "phrase_ar": "عندي حرارة عالية",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "выйти",
+   "translit": "ڤِىتِي",
+   "audio": "/audio/w-vyyti.mp3",
+   "phrase_id": "taxi-021",
+   "phrase_ru": "На какой станции мне выйти?",
+   "phrase_tr": "نَا كَاكُويْ سْتَانْتْسِى مْنِيِ ڤِىتِي",
+   "phrase_ar": "أنزل في محطة إيه؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вызову",
+   "translit": "ڤِيزَاڤُو",
+   "audio": "/audio/w-vyzovu.mp3",
+   "phrase_id": "complaints-028",
+   "phrase_ru": "Я вызову охрану.",
+   "phrase_tr": "يَا ڤِيزَاڤُو أُوخْرَانُو",
+   "phrase_ar": "هطلب الأمن",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "вызвал",
+   "translit": "ڤِىزْڤَالْ",
+   "audio": "/audio/w-vyzval.mp3",
+   "phrase_id": "emergency-043",
+   "phrase_ru": "Я вызвал скорую.",
+   "phrase_tr": "يَا ڤِىزْڤَالْ سْكُورُويُو",
+   "phrase_ar": "أنا ناديت الإسعاف",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "взять",
+   "translit": "ڤْزْيَاتْ",
+   "audio": "/audio/w-vzyat.mp3",
+   "phrase_id": "doctor-062",
+   "phrase_ru": "Где взять талон?",
+   "phrase_tr": "گْدِيه ڤْزيَاتْ تَالُون؟",
+   "phrase_ar": "من فين آخد ورقة الدور؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "заблокировали",
+   "translit": "زَابْلَاكِيرَڤَالِي",
+   "audio": "/audio/w-zablokirovali.mp3",
+   "phrase_id": "bank-020",
+   "phrase_ru": "Карту заблокировали.",
+   "phrase_tr": "كَارْتُو زَابْلَاكِيرَڤَالِي",
+   "phrase_ar": "الكارت اتقفل",
+   "phrase_kind": "two-word"
+  },
+  {
+   "word": "заблокируйте",
+   "translit": "زَابْلَاكِيرُويْتِي",
+   "audio": "/audio/w-zablokiruyte.mp3",
+   "phrase_id": "bank-023",
+   "phrase_ru": "Заблокируйте карту, пожалуйста.",
+   "phrase_tr": "زَابْلَاكِيرُويْتِي كَارْتُو، بَاژَالُوسْتَا",
+   "phrase_ar": "اقفل الكارت لو سمحت",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "заказ",
+   "translit": "زَاكَاسْ",
+   "audio": "/audio/w-zakaz.mp3",
+   "phrase_id": "taking-orders-046",
+   "phrase_ru": "Я добавлю в заказ.",
+   "phrase_tr": "يَا دَابَاڤْلْيُو ڤْ زَاكَاسْ",
+   "phrase_ar": "هزوّد في الطلب",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "замок",
+   "translit": "زَامُوكْ",
+   "audio": "/audio/w-zamok.mp3",
+   "phrase_id": "hotel-reception-025",
+   "phrase_ru": "Вставьте карту в замок.",
+   "phrase_tr": "ڤْسْتَاڤْتِي كَارْتُو ڤْ زَامُوكْ",
+   "phrase_ar": "حط الكارت في القفل",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "заселиться",
+   "translit": "زَاسِيلِيتْسَا",
+   "audio": "/audio/w-zaselitsya.mp3",
+   "phrase_id": "hotel-reception-003",
+   "phrase_ru": "Вы хотите заселиться?",
+   "phrase_tr": "ڤِى خَاتِيتِي زَاسِيلِيتْسَا",
+   "phrase_ar": "عايز تعمل شيك إن؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "здесь",
+   "translit": "زْدِيسْ",
+   "audio": "/audio/w-zdes.mp3",
+   "phrase_id": "greetings-016",
+   "phrase_ru": "Я здесь работаю.",
+   "phrase_tr": "يَا زْدْيِسْ رَابُوتَايُو",
+   "phrase_ar": "أنا بشتغل هنا",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "зелёный",
+   "translit": "زِيلْيُونِى",
+   "audio": "/audio/w-zelyonyy.mp3",
+   "phrase_id": "shopping-015",
+   "phrase_ru": "Красный, синий, чёрный, белый, зелёный.",
+   "phrase_tr": "كْرَاسْنِى، سِينِى، تشُّورْنِى، بْيِلِى، زِيلْيُونِى",
+   "phrase_ar": "أحمر، أزرق، أسود، أبيض، أخضر",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "жалобу",
+   "translit": "ژَالَابُو",
+   "audio": "/audio/w-zhalobu.mp3",
+   "phrase_id": "complaints-082",
+   "phrase_ru": "Я записал вашу жалобу.",
+   "phrase_tr": "يَا زَاپِيسَالْ ڤَاشُو ژَالَابُو",
+   "phrase_ar": "سجلت شكوتك",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "жить",
+   "translit": "ژِيتْ",
+   "audio": "/audio/w-zhit.mp3",
+   "phrase_id": "airport-017",
+   "phrase_ru": "Где вы будете жить?",
+   "phrase_tr": "گْدْيِ ڤِى بُودِيتِي ژِيتْ",
+   "phrase_ar": "هتقعد فين؟",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "живу",
+   "translit": "ژِڤُو",
+   "audio": "/audio/w-zhivu.mp3",
+   "phrase_id": "job-interview-038",
+   "phrase_ru": "Я живу рядом.",
+   "phrase_tr": "يَا ژِڤُو رْيَادَمْ",
+   "phrase_ar": "ساكن قريب",
+   "phrase_kind": "sentence"
+  },
+  {
+   "word": "знаю",
+   "translit": "زْنَايُو",
+   "audio": "/audio/w-znayu.mp3",
+   "phrase_id": "grammar-029",
+   "phrase_ru": "Я не знаю.",
+   "phrase_tr": "يَا نِيِ زْنَايُو",
+   "phrase_ar": "معرفش",
+   "phrase_kind": "sentence"
+  }
+ ],
+ "translit_cleanup": {
+  "rows_fixed": 28,
+  "rule": "stripped trailing punctuation inherited from source data",
+  "still_internal": 0
+ }
+}

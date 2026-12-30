@@ -1,0 +1,11 @@
+/* صف الكلمة في صفحة الحرف (٣٠ ديسمبر ٢٠٢٦): كلمة + لفظ + سماع + عبارة مترجمة. */
+.wrow { display: flex; flex-direction: column; gap: 6px; }
+.wrow__top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.wrow__word { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; font-weight: 600; }
+.wrow__tr { color: var(--ink-2, #5b6472); font-weight: 500; }
+.wrow__ph { display: flex; flex-direction: column; gap: 2px; margin: 0; font-size: .95em; line-height: 1.5; }
+.wrow__ru { color: var(--ink, #1b2330); }
+.wrow__phtr { color: var(--ink-2, #5b6472); }
+.wrow__ar { color: var(--ink, #1b2330); }
+.wrow__more { align-self: flex-start; font-size: .82em; color: var(--ink-2, #5b6472); text-decoration: underline; text-underline-offset: 3px; }
+.wrow__more:hover { color: var(--ink, #1b2330); }
