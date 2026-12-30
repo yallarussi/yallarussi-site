@@ -28,3 +28,8 @@
 /* صف الكلمة اللي مالوش عبارة (عنده صفحة كلمة كاملة): الشريحة والزرار في سطر، واللينك تحتها. */
 .cards--links li:has(> .wrow__more) { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .3rem .5rem; }
 .cards--links li > .wrow__more { grid-column: 1 / -1; justify-self: start; }
+/* الصف اللي بلينك بس بياخد حدود الكارت هو نفسه، فالزرار والشريحة يبقوا جوّه صندوق واحد. */
+.cards--links li:has(> .wrow__more) {
+  border: 1px solid var(--line); border-radius: 14px; background: var(--surface); padding: .6rem .75rem;
+}
+.cards--links li:has(> .wrow__more) > a { border: 0; background: none; padding: 0; }
