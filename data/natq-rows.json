@@ -29,7 +29,7 @@
   },
   {
    "word": "аллергия",
-   "translit": "أَلْلِيرْگِيييَا",
+   "translit": "أَلِّرْگِيَا",
    "audio": "/audio/w-allergiya.mp3",
    "phrase_id": "waiters-sharm-031",
    "phrase_ru": "У вас есть аллергия?",
@@ -1019,7 +1019,7 @@
   },
   {
    "word": "комиссия",
-   "translit": "كَامِيسْسِيييَا",
+   "translit": "كَامِيسِيَا",
    "audio": "/audio/w-komissiya.mp3",
    "phrase_id": "university-001",
    "phrase_ru": "Где приёмная комиссия?",
@@ -1899,7 +1899,7 @@
   },
   {
    "word": "полиция",
-   "translit": "پَالِيتسِيييَا",
+   "translit": "پُلِيتسِيَا",
    "audio": "/audio/w-politsiya.mp3",
    "phrase_id": "emergency-013",
    "phrase_ru": "Где полиция?",
@@ -1909,7 +1909,7 @@
   },
   {
    "word": "полицию",
-   "translit": "پَالِيتسِيييُو",
+   "translit": "پُلِيتسِيُو",
    "audio": "/audio/w-politsiyu.mp3",
    "phrase_id": "airport-044",
    "phrase_ru": "Вызовите полицию.",
@@ -2059,7 +2059,7 @@
   },
   {
    "word": "порция",
-   "translit": "پَارْتسِيييَا",
+   "translit": "پُورْتسِيَا",
    "audio": "/audio/w-portsiya.mp3",
    "phrase_id": "waiters-sharm-027",
    "phrase_ru": "Порция большая.",
@@ -2469,7 +2469,7 @@
   },
   {
    "word": "приёмное",
-   "translit": "پْرِيييُومْنَايِي",
+   "translit": "پْرِيُومْنَايَا",
    "audio": "/audio/w-priyomnoe.mp3",
    "phrase_id": "doctor-047",
    "phrase_ru": "Где приёмное отделение?",
@@ -2729,7 +2729,7 @@
   },
   {
    "word": "регистрация",
-   "translit": "رِيگِيسْتْرَاتسِيييَا",
+   "translit": "رِگِيسْتْرَاتسِيَا",
    "audio": "/audio/w-registratsiya.mp3",
    "phrase_id": "emergency-063",
    "phrase_ru": "Мне нужна регистрация.",
@@ -3359,7 +3359,7 @@
   },
   {
    "word": "станция",
-   "translit": "سْتَانْتسِيييَا",
+   "translit": "سْتَانْتسِيَا",
    "audio": "/audio/w-stantsiya.mp3",
    "phrase_id": "taxi-020",
    "phrase_ru": "Где ближайшая станция метро?",
@@ -3449,7 +3449,7 @@
   },
   {
    "word": "свидания",
-   "translit": "سْڤِيدَانِيييَا",
+   "translit": "سْڤِيدَانِيَه",
    "audio": "/audio/w-svidaniya.mp3",
    "phrase_id": "housing-050",
    "phrase_ru": "Спасибо, до свидания.",

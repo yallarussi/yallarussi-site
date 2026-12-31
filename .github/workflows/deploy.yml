@@ -236,6 +236,12 @@ jobs:
         # ads.txt بيفضل زي ما هو.
         run: python3 scripts/ad-slot.py check dist --key cdc55be282990331532c8097cbfca736
 
+      - name: No word is broken in three ways
+        # ٣١ ديسمبر: ٢٧٦ صفحة كان فيها «ييي» — بقايا ٦٣ كلمة رجعت لصيغتها القديمة في نشر
+        # ٥:٢٨ص. الشرط الأول بيمنع رجوعها، والتاني بيمنع لفظ ساقط أول حرف، والتالت بيمنع
+        # حركتين على ساكن. الشدّة مع أي حركة مسموحة. اتجرّبت سلبية: لفظ واحد بـ«ييي» = فشل.
+        run: python3 scripts/gate_broken_translit.py dist
+
       - name: The build changed generated files only, and nothing else
         # ٣١ ديسمبر: الـCI بيعيد توليد الـsitemap (وbanner بيكتب index.html) وقت البناء
         # ومش بيكومّت — فالريبو بيفضل ورا اللايف بعد كل كوميت، والانحراف صامت.
@@ -262,6 +268,11 @@ jobs:
           accountId: 8c551e84b4d76e31e0f0634dee2ad4a7
           command: pages deploy dist --project-name=rossi-lel-shoghl --branch=main
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: No broken word on the live site
+        # عدّاد بعد النشر على الصفحات اللي كان فيها العيب (data/translit-live-check.json).
+        # صفر لفظ مكسور، وإلا النشر فاشل. مش زحف: القايمة مقاسة، ومفيش طلبات على غيرها.
+        run: python3 scripts/gate_broken_translit.py --live
 
       - name: The live site is the tree that was just uploaded
         # بعد النشر: صفحة لايف بتطابق ملفها في dist، وكل ملف بتحيل عليه صفحة لايف
