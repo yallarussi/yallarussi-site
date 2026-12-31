@@ -29,6 +29,7 @@ DICT = os.path.join(ROOT, 'data', 'translit-words.json')
 EXTRA = os.path.join(ROOT, 'data', 'translit-extra.json')
 ROWS = os.path.join(ROOT, 'data', 'natq-rows.json')
 PAGES = os.path.join(ROOT, 'نطق')
+LETTERS = os.path.join(ROOT, 'كل-الكلمات-الروسية')
 
 # حروف عربية + حركات: الكلمة المستقلة = أطول تتابع منهم
 AR = '\u0621-\u064A\u0671-\u06D3\u064B-\u0652'
@@ -38,6 +39,9 @@ NOTE = ('اللفظ مكتوب بالحروف العربية: الحركة ال�
         'في الروسي، والقصيرة على غير المشدّد.')
 NOTE_HTML = ('    <p class="section__intro" style="font-size:.85rem;opacity:.85;'
              'margin:.2rem 0 0">%s</p>' % NOTE)
+# صفحة الحرف: نفس السطر تحت جدول الكلمات — ٤٣٨ كلمة بتوصل لها بالتحويل
+NOTE_HTML_LETTER = ('    <p class="section__intro" style="font-size:.85rem;opacity:.85;'
+                    'margin:.6rem 0 0">%s</p>' % NOTE)
 
 PRON = re.compile(r'(<p class="phrase__tr" lang="ar" dir="rtl" style="font-size:1\.6rem">)([^<]*)(</p>)')
 H1 = re.compile(r'<h1>.*?<span lang="ru" dir="ltr"[^>]*>([^<]+)</span>', re.S)
@@ -47,6 +51,10 @@ SKIP_DIRS = ('dist', '.git', 'node_modules', 'scripts', 'docs')
 
 def load_map():
     return json.load(open(MAP, encoding='utf-8'))['rows']
+
+
+def letter_pages():
+    return sorted(glob.glob(os.path.join(LETTERS, '*.html')))
 
 
 def word_pages():
@@ -187,7 +195,11 @@ def apply_mode(rows, pages):
     print('كلمات متغيّرة: %d · ألفاظ محتاجة سياق: %d' % (len(changed), len(amb)))
 
     # ١) الاستبدال النصّي في الصفحات والملفات
-    mapping = {r['old']: r['new'] for r in changed if r['old'] not in amb}
+    # لفظ قديم بقى هو نفسه لفظ جديد لكلمة تانية (семьи ← سِيمِي) ميتلمسش،
+    # وإلا التشغيل التاني بيكسر اللي الأول ظبطه.
+    newvals = {r['new'] for r in rows}
+    mapping = {r['old']: r['new'] for r in changed
+               if r['old'] not in amb and r['old'] not in newvals}
     targets = {r['word']: (r['old'], r['new']) for r in changed if r['old'] in amb}
     # صفحة الكلمة الملتبسة نفسها: كل لفظها القديم بيتغيّر (الصفحة دي عنها)
     own = {pages[r['word']]: r for r in changed if r['old'] in amb and r['word'] in pages}
@@ -230,7 +242,21 @@ def apply_mode(rows, pages):
             t = t[:m.end()] + '\n' + NOTE_HTML + t[m.end():]
             open(p, 'w', encoding='utf-8').write(t)
             notes += 1
-    print('  سطر الاصطلاح: %d صفحة' % notes)
+    # ٣ب) صفحة الحرف: تحت جدول الكلمات
+    lnotes = 0
+    for p in letter_pages():
+        t = open(p, encoding='utf-8').read()
+        if t.count(NOTE):
+            continue
+        i = t.find('</ul></section>')
+        if i < 0:
+            print('  ⚠ صفحة حرف من غير قائمة:', os.path.relpath(p, ROOT))
+            continue
+        t = (t[:i] + '</ul>\n' + NOTE_HTML_LETTER + '\n  </section>'
+             + t[i + len('</ul></section>'):])
+        open(p, 'w', encoding='utf-8').write(t)
+        lnotes += 1
+    print('  سطر الاصطلاح: %d صفحة كلمة + %d صفحة حرف' % (notes, lnotes))
     return 0
 
 
@@ -284,6 +310,10 @@ def check_mode(rows, pages):
     for w, rel in pages.items():
         if open(os.path.join(ROOT, rel), encoding='utf-8').read().count(NOTE) != 1:
             nonote.append(rel)
+    letters = letter_pages()
+    for p in letters:
+        if open(p, encoding='utf-8').read().count(NOTE) != 1:
+            nonote.append(os.path.relpath(p, ROOT))
     for rel in nonote[:10]:
         bad.append('سطر الاصطلاح مش مرة واحدة: ' + rel)
 
@@ -293,8 +323,8 @@ def check_mode(rows, pages):
         print('FAIL: %d مشكلة (صفحات اتفحصت: %d · صفحات من غير سطر: %d · ألفاظ قديمة فاضلة: %d)'
               % (len(bad), checked, len(nonote), left), file=sys.stderr)
         return 1
-    print('OK: %d صفحة كلمة · قاموس %d · إضافات %d · ألفاظ قديمة فاضلة 0 · سطر الاصطلاح على %d صفحة'
-          % (checked, len(d), len(e), len(pages)))
+    print('OK: %d صفحة كلمة + %d صفحة حرف · قاموس %d · إضافات %d · ألفاظ قديمة فاضلة 0 · سطر الاصطلاح على الكل'
+          % (checked, len(letters), len(d), len(e)))
     print('  ملاحظة: %d لفظ ملتبس (شكل قديم مشترك بين كلمتين) لسه في الشجرة — '
           'مقصود: ده التوأم اللي مخرجُه ما اتغيّرش (زي рис مقابل рейс).' % amb_left)
     return 0
