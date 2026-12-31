@@ -17,7 +17,7 @@
                                                      # data/translit-live-check.json
 Exit 0 = صفر لفظ مكسور · Exit 1 = فيه، وباسم الملف واللفظ.
 """
-import glob, json, os, re, sys, urllib.parse, urllib.request
+import glob, json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -118,8 +118,21 @@ def live(paths):
             except Exception:
                 pass
         return p, None
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        res = list(ex.map(one, paths))
+    # الصفحات بتلحق الديبلويم الجديد بعد ثواني على الـPoPs. أول عدّاد بعد النشر على طول
+    # قرا ٣٢٣ لفظ مكسور وهو منشور سليم، وبعد دقيقتين صفر. فالصفحات اللي فيها عيب بس
+    # بتتعاد ٣ مرات بـ٢٠ ثانية، والشرط النهائي زي ما هو: صفر أو فشل.
+    def read(subset):
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            return list(ex.map(one, subset))
+    res = read(paths)
+    for attempt in range(1, 4):
+        if not any(check_text(h).values() for _, h in res if h):
+            break
+        again = [p for p, h in res if h and check_text(h)]
+        print('  إعادة فحص %d/3 بعد 20s (اللي فيه لفظ مكسور: %d)' % (attempt, len(again)))
+        time.sleep(20)
+        fresh = {p: h for p, h in read(again)}
+        res = [(p, fresh.get(p, h)) for p, h in res]
     hits, bad, seen = {}, [], 0
     for p, html in res:
         if html is None:
