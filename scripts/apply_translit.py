@@ -20,6 +20,11 @@
 
 الترتيب في --apply مهم: الاستبدال النصّي الأول، وبعده الكتابة بالكلمة، لأن
 الكتابة بالكلمة هي اللي بتحكم في الآخر.
+
+قاعدة الـidempotency (٣١ ديسمبر): أي لفظ قديم بقى هو نفسه لفظ جديد لكلمة تانية
+(семьи ← سِيمِي، وсеми القديم سِيمِي) ميتلمسش في الاستبدال النصّي. من غير القاعدة
+دي، تشغيل --apply تاني بيكسر اللي التشغيل الأول ظبطه. البوابة بتفشل لو ده حصل،
+و--apply التاني لازم يطلّع صفر تغيير.
 """
 import glob, json, os, re, sys
 
@@ -42,6 +47,8 @@ NOTE_HTML = ('    <p class="section__intro" style="font-size:.85rem;opacity:.85;
 # صفحة الحرف: نفس السطر تحت جدول الكلمات — ٤٣٨ كلمة بتوصل لها بالتحويل
 NOTE_HTML_LETTER = ('    <p class="section__intro" style="font-size:.85rem;opacity:.85;'
                     'margin:.6rem 0 0">%s</p>' % NOTE)
+NOTE_HTML_PHRASE = ('    <p class="section__intro" style="font-size:.85rem;opacity:.85;'
+                    'margin:.2rem 0 0">%s</p>' % NOTE)
 
 PRON = re.compile(r'(<p class="phrase__tr" lang="ar" dir="rtl" style="font-size:1\.6rem">)([^<]*)(</p>)')
 H1 = re.compile(r'<h1>.*?<span lang="ru" dir="ltr"[^>]*>([^<]+)</span>', re.S)
@@ -55,6 +62,57 @@ def load_map():
 
 def letter_pages():
     return sorted(glob.glob(os.path.join(LETTERS, '*.html')))
+
+
+SCRIPT = re.compile(r'<script\b.*?</script>', re.S)
+
+
+def displays_translit(t, vals):
+    """لفظ عربي ظاهر للقارئ — مش جوه <script> (بيانات ويدجت مش نص على الصفحة)."""
+    body = SCRIPT.sub('', t)
+    return any(m.group(0) in vals for m in TOKEN.finditer(body))
+
+
+def phrase_pages(rows):
+    vals = {r['old'] for r in rows} | {r['new'] for r in rows}
+    out = []
+    for p in sorted(glob.glob(os.path.join(ROOT, 'عبارات', '*.html'))):
+        if displays_translit(open(p, encoding='utf-8').read(), vals):
+            out.append(p)
+    return out
+
+
+def insert_after_first_translit(t):
+    """مفيش قائمة عبارات؟ السطر بيتحط تحت أول لفظ عربي على الصفحة."""
+    m = re.search(r'<p class="phrase__tr"[^>]*>[^<]*</p>', t)
+    if m:
+        return t[:m.end()] + '\n' + NOTE_HTML_PHRASE + t[m.end():]
+    for cls in ('top__tr', 'pair__ar', 'wrow__tr', 'letter__tr'):
+        m = re.search(r'<(?:p|span) class="%s"[^>]*>[^<]*</(?:p|span)>' % cls, t)
+        if m:
+            return t[:m.end()] + '\n' + NOTE_HTML_PHRASE + t[m.end():]
+    # آخر حل: أول لفظ ظاهر، وبعده قفل العنصر اللي شايله
+    body = SCRIPT.sub(lambda m: ' ' * len(m.group(0)), t)
+    m = re.search(r'<p class="[a-z]+__ar"[^>]*>[^<]*</p>', body)
+    if m:
+        return t[:m.end()] + '\n' + NOTE_HTML_PHRASE + t[m.end():]
+    for m in TOKEN.finditer(body):
+        tail = body[m.end():m.end() + 220]
+        e = re.search(r'</(p|a|span|li)>', tail)
+        if e:
+            cut = m.end() + e.end()
+            return t[:cut] + '\n' + NOTE_HTML_PHRASE + t[cut:]
+    return None
+
+
+def root_pages(rows):
+    """صفحات الجذر اللي بتعرض لفظ عربي — بنفس مقاس العدّاد اللي في التقرير."""
+    vals = {r['old'] for r in rows} | {r['new'] for r in rows}
+    out = []
+    for p in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+        if displays_translit(open(p, encoding='utf-8').read(), vals):
+            out.append(p)
+    return out
 
 
 def word_pages():
@@ -256,7 +314,41 @@ def apply_mode(rows, pages):
              + t[i + len('</ul></section>'):])
         open(p, 'w', encoding='utf-8').write(t)
         lnotes += 1
-    print('  سطر الاصطلاح: %d صفحة كلمة + %d صفحة حرف' % (notes, lnotes))
+    # ٣ج) صفحات العبارات: تحت سطر النطق الكامل
+    pnotes = pskip = 0
+    for p in phrase_pages(rows):
+        t = open(p, encoding='utf-8').read()
+        if t.count(NOTE):
+            continue
+        m = re.search(r'<p class="phrase__tr"[^>]*style="font-size:1\.5rem"[^>]*>[^<]*</p>', t)
+        if m:
+            t2 = t[:m.end()] + '\n' + NOTE_HTML_PHRASE + t[m.end():]
+        else:
+            t2 = insert_after_first_translit(t)
+        if t2 is None:
+            pskip += 1
+            continue
+        open(p, 'w', encoding='utf-8').write(t2)
+        pnotes += 1
+
+    # ٣د) صفحات الجذر: فوق أول قائمة عبارات (مفيش جدول واحد هناك)
+    rnotes = rskip = 0
+    for p in root_pages(rows):
+        t = open(p, encoding='utf-8').read()
+        if t.count(NOTE):
+            continue
+        m = re.search(r'<(ul|ol) class="phrases"', t)
+        if m:
+            t2 = t[:m.start()] + NOTE_HTML_PHRASE + '\n    ' + t[m.start():]
+        else:
+            t2 = insert_after_first_translit(t)
+        if t2 is None:
+            rskip += 1
+            continue
+        open(p, 'w', encoding='utf-8').write(t2)
+        rnotes += 1
+    print('  سطر الاصطلاح: %d صفحة كلمة + %d صفحة حرف + %d عبارات + %d جذر (متخطّي: %d عبارات · %d جذر)'
+          % (notes, lnotes, pnotes, rnotes, pskip, rskip))
     return 0
 
 
@@ -314,6 +406,14 @@ def check_mode(rows, pages):
     for p in letters:
         if open(p, encoding='utf-8').read().count(NOTE) != 1:
             nonote.append(os.path.relpath(p, ROOT))
+    phrases = phrase_pages(rows)
+    for p in phrases:
+        if open(p, encoding='utf-8').read().count(NOTE) != 1:
+            nonote.append(os.path.relpath(p, ROOT))
+    roots = root_pages(rows)
+    for p in roots:
+        if open(p, encoding='utf-8').read().count(NOTE) != 1:
+            nonote.append(os.path.relpath(p, ROOT))
     for rel in nonote[:10]:
         bad.append('سطر الاصطلاح مش مرة واحدة: ' + rel)
 
@@ -323,8 +423,9 @@ def check_mode(rows, pages):
         print('FAIL: %d مشكلة (صفحات اتفحصت: %d · صفحات من غير سطر: %d · ألفاظ قديمة فاضلة: %d)'
               % (len(bad), checked, len(nonote), left), file=sys.stderr)
         return 1
-    print('OK: %d صفحة كلمة + %d صفحة حرف · قاموس %d · إضافات %d · ألفاظ قديمة فاضلة 0 · سطر الاصطلاح على الكل'
-          % (checked, len(letters), len(d), len(e)))
+    print('OK: %d صفحة كلمة + %d صفحة حرف + %d عبارات + %d جذر · قاموس %d · إضافات %d · '
+          'ألفاظ قديمة فاضلة 0 · سطر الاصطلاح على الكل'
+          % (checked, len(letters), len(phrases), len(roots), len(d), len(e)))
     print('  ملاحظة: %d لفظ ملتبس (شكل قديم مشترك بين كلمتين) لسه في الشجرة — '
           'مقصود: ده التوأم اللي مخرجُه ما اتغيّرش (زي рис مقابل рейс).' % amb_left)
     return 0
