@@ -175,8 +175,35 @@ verify() {
   return 0
 }
 
+# ---------- ٦ب) كوميت المخرجات المولَّدة (نفس قاعدة الـCI بالحرف) ----------
+commit_generated() {
+  git -c core.quotePath=false status --porcelain | sed 's/^...//' > /tmp/drift.txt || true
+  if [ ! -s /tmp/drift.txt ]; then say "   مفيش انحراف — مفيش كوميت"; return 0; fi
+  bad=$(grep -vE '^(sitemap[^/]*\.xml|index\.html)$' /tmp/drift.txt || true)
+  if [ -n "$bad" ]; then
+    say "   FAIL: الانحراف فيه ملفات مش من المخرجات:"; printf '%s\n' "$bad"; return 1
+  fi
+  git add sitemap*.xml
+  git add index.html 2>/dev/null || true
+  staged=$(git -c core.quotePath=false diff --cached --name-only | sort)
+  want=$(sort /tmp/drift.txt)
+  if [ "$staged" != "$want" ]; then
+    say "   FAIL: اللي اتجهّز للكوميت مش هو الانحراف"; return 1
+  fi
+  git commit -q -m "build: المخرجات المولَّدة (sitemap · banner) [skip ci]"
+  for i in 1 2; do
+    if git push origin HEAD:main; then say "   اتدفع — الريبو بقى مطابق لللايف"; return 0; fi
+    say "   محاولة push $i فشلت — استنى وأعيد"
+    git pull --rebase origin main || true
+    sleep 10
+  done
+  say "   FAIL: كوميت المخرجات ماتدفعش بعد محاولتين — الريبو هيفضل ورا اللايف"
+  return 1
+}
+
 if [ "$deployed" -eq 1 ] && verify; then
-  say "خلص: نُشر $LOCAL واللايف مطابق للشجرة"
+  commit_generated || { say "⚠️ الموقع اتنشر، بس الريبو مش مطابق — شوف الرسالة فوق"; exit 1; }
+  say "خلص: نُشر $LOCAL واللايف مطابق للشجرة، والريبو مطابق لللايف"
   exit 0
 fi
 
