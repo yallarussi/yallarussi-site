@@ -145,14 +145,26 @@ for i in 1 2 3; do
 done
 
 # ---------- ٦) التحقق بعد النشر ----------
+# المسارات العربية لازم تتبعت مشفّرة، وإلا كلاودفلير بيرد ٤٠٠ (مقيس ٣١ ديسمبر).
+mapfile -t VERIFY_URLS < <(DOMAIN="$DOMAIN" python3 -c '
+import os, urllib.parse
+b = os.environ["DOMAIN"].rstrip("/") + "/"
+for p in ("", "كل-الكلمات-الروسية/а", "نطق/adres"):
+    print(b + urllib.parse.quote(p))
+')
+LETTER_URL="$(DOMAIN="$DOMAIN" python3 -c '
+import os, urllib.parse
+print(os.environ["DOMAIN"].rstrip("/") + "/" + urllib.parse.quote("كل-الكلمات-الروسية/а"))
+')"
 verify() {
   sleep 8
-  for u in "$DOMAIN/" "$DOMAIN/كل-الكلمات-الروسية/а" "$DOMAIN/نطق/adres" "${EXTRA_URLS[@]:-}"; do
+  for u in "${VERIFY_URLS[@]}" "${EXTRA_URLS[@]:-}"; do
     [ -n "$u" ] || continue
     code=$(curl -sS -L -o /tmp/verify.html -w '%{http_code}' "$u?cb=$RANDOM" || echo 000)
     [ "$code" = "200" ] || { say "   FAIL $u → $code"; return 1; }
     say "   ok   $u → 200"
   done
+  curl -sS -L -o /tmp/verify.html "$LETTER_URL?cb=$RANDOM"
   grep -q 'اللفظ مكتوب بالحروف العربية' /tmp/verify.html || { say "   FAIL سطر الاصطلاح مش على صفحة الحرف"; return 1; }
   say "   ok   سطر الاصطلاح موجود"
   if python3 scripts/check_live_tree.py "$DOMAIN" dist 20; then
