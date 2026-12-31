@@ -21,6 +21,9 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    # حارس اللوب الثاني (الأول هو [skip ci] في رسالة كوميت المخرجات):
+    # كوميت البوت ميعملش نشر تاني حتى لو [skip ci] اتجاهل يوم.
+    if: github.actor != 'github-actions[bot]'
     steps:
       - uses: actions/checkout@v4
         with:
@@ -233,6 +236,25 @@ jobs:
         # ads.txt بيفضل زي ما هو.
         run: python3 scripts/ad-slot.py check dist --key cdc55be282990331532c8097cbfca736
 
+      - name: The build changed generated files only, and nothing else
+        # ٣١ ديسمبر: الـCI بيعيد توليد الـsitemap (وbanner بيكتب index.html) وقت البناء
+        # ومش بيكومّت — فالريبو بيفضل ورا اللايف بعد كل كوميت، والانحراف صامت.
+        # البوابة دي بتقارن الشجرة المبنيّة بالمتكومّتة: أي ملف مش من المخرجات
+        # اتغيّر = فشل بالاسم قبل النشر. والمخرجات بيكومّتها job تاني
+        # (commit-generated) بعد النشر، بـ[skip ci] عشان ميعملش run تاني.
+        run: |
+          set -e
+          git -c core.quotePath=false status --porcelain | sed 's/^...//' > /tmp/drift.txt || true
+          echo "الملفات اللي التوليد غيّرها: $(wc -l < /tmp/drift.txt)"
+          cat /tmp/drift.txt
+          bad=$(grep -vE '^(sitemap[^/]*\.xml|index\.html)$' /tmp/drift.txt || true)
+          if [ -n "$bad" ]; then
+            echo "FAIL: التوليد غيّر ملفات مش من المخرجات:"
+            printf '%s\n' "$bad"
+            exit 1
+          fi
+          echo "ok: الانحراف في المخرجات بس"
+
       - name: Publish to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
         with:
@@ -270,3 +292,64 @@ jobs:
         # تحقق بعد النشر على اللي بيتخدم فعلًا: الإعلان موجود مرة واحدة وظاهر، ads.txt مش ٤٠٤،
         # البيكن موجود، والستايل بيتحمّل. أي فشل بيوقف الـworkflow.
         run: python3 scripts/preflight.py yallarussi.com
+
+  # ٣١ ديسمبر: المخرجات المولَّدة بتتكمّت هنا، مش بإيد حد.
+  # الصلاحية محصورة على الـjob ده (contents: write) — الـdeploy job بيفضل read.
+  # الكوميت بـ[skip ci] عشان ميعملش run تاني ويدخل في لوب.
+  commit-generated:
+    needs: deploy
+    if: needs.deploy.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # نفس سبب الـdeploy: lastmod بيتحسب من تاريخ كل ملف.
+          fetch-depth: 0
+
+      - name: Regenerate exactly what the deploy regenerated
+        run: |
+          python3 scripts/banner.py
+          python3 scripts/fix_sitemap_lastmod.py --apply
+          python3 scripts/build_sitemaps.py
+
+      - name: Commit the generated files, and only them
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -c core.quotePath=false status --porcelain | sed 's/^...//' > /tmp/drift.txt || true
+          if [ ! -s /tmp/drift.txt ]; then
+            echo "مفيش انحراف — الريبو مطابق لللايف، مفيش كوميت"
+            exit 0
+          fi
+          echo "الانحراف:"; cat /tmp/drift.txt
+          bad=$(grep -vE '^(sitemap[^/]*\.xml|index\.html)$' /tmp/drift.txt || true)
+          if [ -n "$bad" ]; then
+            echo "FAIL: الانحراف فيه ملفات مش من المخرجات — مفيش كوميت:"
+            printf '%s\n' "$bad"
+            exit 1
+          fi
+          git add sitemap*.xml
+          git add index.html 2>/dev/null || true
+          staged=$(git -c core.quotePath=false diff --cached --name-only | sort)
+          want=$(sort /tmp/drift.txt)
+          if [ "$staged" != "$want" ]; then
+            echo "FAIL: اللي اتجهّز للكوميت مش هو الانحراف بالحرف"
+            echo "متجهّز: $staged"
+            echo "مطلوب: $want"
+            exit 1
+          fi
+          git commit -m "build: المخرجات المولَّدة (sitemap · banner) [skip ci]"
+          for i in 1 2; do
+            if git push origin HEAD:main; then
+              echo "اتدفع — الريبو بقى مطابق لللايف"
+              exit 0
+            fi
+            echo "محاولة push $i فشلت (تصادم مع push تاني) — استنى وأعيد"
+            git pull --rebase origin main || true
+            sleep 10
+          done
+          echo "FAIL: كوميت المخرجات ماتدفعش بعد محاولتين — الريبو هيفضل ورا اللايف"
+          exit 1
