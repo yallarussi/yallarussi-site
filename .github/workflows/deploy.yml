@@ -50,6 +50,14 @@ jobs:
           python3 scripts/fix_sitemap_lastmod.py --apply
           python3 scripts/gate_sitemap_lastmod.py
 
+      - name: One Arabic transliteration per word, from one file
+        # ٣١ ديسمبر: الصفحة كانت بتعرض لفظ من مولّد، وdata/translit-words.json فيه
+        # لفظ تاني — الاتنين مختلفين في ٧٠٪ من الكلمات (٥٥٥ من ٧٩٤).
+        # المصدر الوحيد بقى data/translit-map.json (٨١٠ كلمة)، والبوابة بتفشل لو
+        # أي صفحة كلمة أو قاموس أو إضافات المحرر أو سطور الحروف انحرفت عنه،
+        # أو لو رجع لفظ قديم، أو لو سطر الاصطلاح مش موجود على كل صفحة كلمة.
+        run: python3 scripts/apply_translit.py --check
+
       - name: Rebuild the English sitemaps from sitemap.xml
         # ٢٨ ديسمبر: sitemap-en.xml وsitemap-letters-en.xml كانوا مسجّلين في Search
         # Console وبيرجعوا ٤٠٤. بيتولّدوا من sitemap.xml كل نشر.
