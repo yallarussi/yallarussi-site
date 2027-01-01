@@ -1,0 +1,40 @@
+name: scrub
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  scrub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The docs say the owner, not a first name
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import sys, pathlib
+          root = pathlib.Path(".")
+          edits = [
+              ("docs/ads-inventory.md", "stay, as Basel wants the site monetised.", "stay, as the owner wants the site monetised."),
+              ("scripts/ad-slot.py", "and Basel decided that ads are", "and the owner decided that ads are"),
+          ]
+          ok = True
+          for path, old, new in edits:
+              p = root / path
+              s = p.read_text(encoding="utf-8")
+              n = s.count(old)
+              if n == 0 and new in s:
+                  print("already", path); continue
+              if n != 1:
+                  print("MISS", path, n); ok = False; continue
+              p.write_text(s.replace(old, new), encoding="utf-8")
+              print("ok", path)
+          sys.exit(0 if ok else 1)
+          PY
+          if git diff --quiet; then echo 'nothing to change'; exit 0; fi
+          git config user.name "ops"
+          git config user.email "ops@yallarussi.com"
+          git add -A
+          git commit -q -m "docs: the owner, not a first name"
+          git push
