@@ -23,7 +23,7 @@ so it came in with the page build, before the repo was connected to Cloudflare P
 
 Removed from every page: the `abscloud.org` popunder script and both ad-domain `preconnect`
 hints. Also dropped `abscloud.org` from the CSP in `_headers`. The two Adsterra banners above
-stay, as Basel wants the site monetised.
+stay, as the owner wants the site monetised.
 
 The pronunciation coach page (`/مدرب-النطق`) ships with no ad markup at all, by design: it
 uses the microphone and an overlay would break it.

@@ -17,7 +17,7 @@ per site (decision of 26 December 2026):
                       notice, and a Safe Browsing flag would take the whole January window down.
   - mintkash.com    : popunder BANNED (no popunder unit exists for it on the account).
 
-Why the old rule changed: the AdSense appeal is closed for good, and Basel decided that ads are
+Why the old rule changed: the AdSense appeal is closed for good, and the owner decided that ads are
 an income source on every site, with no category blocking "whatever they are". The earlier
 "No popunder, ever" line here recorded the AdSense objection; that objection no longer applies.
 
